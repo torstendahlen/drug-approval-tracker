@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:52:42Z",
+  "generated_at": "2026-11-29T00:08:36Z",
   "counts": {
     "total": 977,
     "ema": 802,
@@ -12513,26 +12513,6 @@
           "indication": "Rybrevant is indicated:  in combination with lazertinib for the first line treatment of adult patients with advanced non small cell lung cancer (NSCLC) with EGFR Exon 19 deletions or Exon 21 L858R substitution mutations. in combination with carboplatin and pemetrexed for the treatment of adult patients with advanced NSCLC with EGFR Exon&nbsp;19 deletions or Exon&nbsp;21 L858R substitution mutations after failure of prior therapy including an EGFR tyrosine kinase inhibitor (TKI). in combination with carboplatin and pemetrexed for the first line treatment of adult patients with advanced NSCLC wi",
           "summary": "EMA status: Authorised. MA date: 2021-12-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rybrevant"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2025-11-28",
-          "update_type": "new_indication",
-          "status": "Använd inte",
-          "title": "Rybrevant – Använd inte",
-          "indication": "lungcancer, icke-småcellig, mutation i EGFR exon 20, 2:a linjen",
-          "summary": "NT-rådet: Använd inte. lungcancer, icke-småcellig, mutation i EGFR exon 20, 2:a linjen",
-          "url": "https://samverkanlakemedel.se/download/18.6606d7f919a7bd890c72b675/1764329902940/Rybrevant%20Andra%20linjen%20exon%2020%202024-09-12%20uppdaterad%202025-11-28.pdf"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2025-11-28",
-          "update_type": "new_indication",
-          "status": "Bör användas",
-          "title": "Rybrevant – Bör användas",
-          "indication": "lungcancer, icke-småcellig, mutation i EGFR exon 20, 1:a linjen",
-          "summary": "NT-rådet: Bör användas. lungcancer, icke-småcellig, mutation i EGFR exon 20, 1:a linjen",
-          "url": "https://samverkanlakemedel.se/download/18.6606d7f919a7bd890c72b656/1764331428042/Rybrevant%20F%C3%B6rsta%20linjen%20exon%2020%202025-11-28.pdf"
         }
       ]
     },
