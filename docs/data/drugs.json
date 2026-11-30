@@ -1,12 +1,774 @@
 {
-  "generated_at": "2026-11-30T00:56:39Z",
+  "generated_at": "2026-11-30T19:47:46Z",
   "counts": {
-    "total": 977,
+    "total": 978,
     "ema": 802,
-    "tlv": 148,
+    "tlv": 149,
     "nt_radet": 50
   },
   "drugs": [
+    {
+      "id": "sub-denosumab",
+      "drug_name": "Bildyos",
+      "active_substance": "denosumab",
+      "atc_code": "M05BX04",
+      "therapeutic_area": "Drugs for treatment of bone diseases",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zvogra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osenvelt (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bildyos (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. Inpostmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hipfractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased riskof fractures. In men with prostate cancer receiving hormone ablation, denosumabsignificantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients atincreased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Jubereq (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp;Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jubereq"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yaxwer (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yaxwer"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Prolia (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Prolia significantly reduces the risk of vertebral, non vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Prolia significantly reduces the risk of vertebral fractures.",
+          "summary": "EMA status: Authorised. MA date: 2010-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vevzuo (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevzuo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wyost (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (SREs) (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp; Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2024-05-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wyost"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Denosumab Ascend (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-08-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denosumab-ascend"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Degevma (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/degevma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Denbrayce (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denbrayce"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xbryk (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbryk"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xbonzy (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osenvelt (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Enwylma (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enwylma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bilprevda (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zadenvi (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, ZADENVI significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zadenvi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Izamby (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Izamby significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bomyntra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone. Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bomyntra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Junod (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Junod significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Junod significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/junod"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Conexxence (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-07-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/conexxence"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Obodence (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/obodence"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kefdensis (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Kefdensis significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures&nbsp;(see section 5.1). In men with prostate cancer receiving hormone ablation, Kefdensis significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sec",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Acvybra (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Acvybra significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Acvybra significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/acvybra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xgeva (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2011-07-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xgeva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Evfraxy (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Evfraxy significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Evfraxy significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1)",
+          "summary": "EMA status: Authorised. MA date: 2025-06-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evfraxy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osvyrti (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osvyrti"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vysribli (previously Denosumab Intas) (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vysribli"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osqay (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-08.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osqay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ponlimsi (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Ponlimsi significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Ponlimsi significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ponlimsi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zvogra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stoboclo (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo"
+        }
+      ]
+    },
+    {
+      "id": "name-beslut",
+      "drug_name": "Beslut",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 18 november, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 3 läkemedelsföretag.",
+          "summary": "TLV har den 18 november, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 3 läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-11-30-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-10",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 15 oktober 2026, efter utredning och kommunikation med apoteksföretaget, tagit beslut i ett tillsynsärende omfattande ett apoteksföretag.",
+          "summary": "TLV har den 15 oktober 2026, efter utredning och kommunikation med apoteksföretaget, tagit beslut i ett tillsynsärende omfattande ett apoteksföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-11-10-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-10-15",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 1 oktober 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande ett apotek.",
+          "summary": "TLV har den 1 oktober 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande ett apotek.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-15-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-10-02",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 1 oktober, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
+          "summary": "TLV har den 1 oktober, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-02-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-10-01",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 23 september, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 4 sanktionsärenden omfattande 3 läkemedelsföretag.",
+          "summary": "TLV har den 23 september, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 4 sanktionsärenden omfattande 3 läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-09-25",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 2 september, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "summary": "TLV har den 2 september, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-25-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-09-11",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 10 september 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fyra sanktionsärenden omfattande fyra läkemedelsföretag.",
+          "summary": "TLV har den 10 september 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fyra sanktionsärenden omfattande fyra läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-11-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-09-02",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 19 augusti 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "summary": "TLV har den 19 augusti 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-02-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-07-01",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 30 juni, efter utredning och kommunikation med läkemedelsföretaget, tagit beslut i ett sanktionsärenden omfattande ett läkemedelsföretag.",
+          "summary": "TLV har den 30 juni, efter utredning och kommunikation med läkemedelsföretaget, tagit beslut i ett sanktionsärenden omfattande ett läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-07-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-06-04",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 26 maj 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "summary": "TLV har den 26 maj 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-04-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-06-02",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 26 maj 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fem sanktionsärenden omfattande tre läkemedelsföretag.",
+          "summary": "TLV har den 26 maj 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fem sanktionsärenden omfattande tre läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-02-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-06-01",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 21 maj, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
+          "summary": "TLV har den 21 maj, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-25",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 30 april och 21 maj , efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 8 sanktionsärenden omfattande 6 läkemedelsföretag.",
+          "summary": "TLV har den 30 april och 21 maj , efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 8 sanktionsärenden omfattande 6 läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-25-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-22",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 26 mars 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande två apotek.",
+          "summary": "TLV har den 26 mars 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande två apotek.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-22-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-21",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 5 februari 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i sex sanktionsärenden omfattande fyra läkemedelsföretag.",
+          "summary": "TLV har den 5 februari 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i sex sanktionsärenden omfattande fyra läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-21-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-21",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
+          "indication": "TLV har den 11 september 2025, efter utredning och kommunikation med apoteksföretagen, tagit beslut i fyra tillsynsärenden omfattande fyra apoteksföretag.",
+          "summary": "TLV har den 11 september 2025, efter utredning och kommunikation med apoteksföretagen, tagit beslut i fyra tillsynsärenden omfattande fyra apoteksföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-21-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-04-23",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
+          "indication": "TLV har den 30 oktober 2025, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i två sanktionsärenden omfattande två läkemedelsföretag.",
+          "summary": "TLV har den 30 oktober 2025, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i två sanktionsärenden omfattande två läkemedelsföretag.",
+          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-04-23-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-lumasiran-sodium",
+      "drug_name": "Oxlumo",
+      "active_substance": "Lumasiran sodium",
+      "atc_code": "A16AX18",
+      "therapeutic_area": "Other alimentary tract and metabolism products",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Oxlumo (Lumasiran sodium) – Authorised",
+          "indication": "Treatment of primary hyperoxaluria type 1 (PH1) in all age groups.",
+          "summary": "EMA status: Authorised. MA date: 2020-11-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxlumo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Oxlumo (Lumasiran sodium) – Authorised",
+          "indication": "Treatment of primary hyperoxaluria type 1 (PH1) in all age groups.",
+          "summary": "EMA status: Authorised. MA date: 2020-11-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxlumo"
+        }
+      ]
+    },
+    {
+      "id": "sub-colchicine",
+      "drug_name": "Colchicine Agepha Pharma",
+      "active_substance": "colchicine",
+      "atc_code": "M04AC01",
+      "therapeutic_area": "Antigout preparations",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Colchicine Agepha Pharma (colchicine) – Authorised",
+          "indication": "Colchicine AGEPHA Pharma is indicated for secondary prevention of atherothrombotic events in adult patients with coronary disease stable for at least 6 months.",
+          "summary": "EMA status: Authorised. MA date: 2026-07-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Colchicine Agepha Pharma (colchicine) – Authorised",
+          "indication": "Colchicine AGEPHA Pharma is indicated for secondary prevention of atherothrombotic events in adult patients with coronary disease stable for at least 6 months.",
+          "summary": "EMA status: Authorised. MA date: 2026-07-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma"
+        }
+      ]
+    },
+    {
+      "id": "name-novalife",
+      "drug_name": "NovaLife",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NovaLife 1 TRE tömbar 1-dels Soft Convex och NovaLife 1 TRE tömbar 1-dels Convex ingår i högkostnadsskyddet",
+          "indication": "NovaLife 1 TRE tömbar 1-dels Soft Convex och NovaLife 1 TRE tömbar 1-dels Convex är tömbara endelsbandage (stomipåsar) med konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2026.",
+          "summary": "NovaLife 1 TRE tömbar 1-dels Soft Convex och NovaLife 1 TRE tömbar 1-dels Convex är tömbara endelsbandage (stomipåsar) med konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-30-novalife-1-tre-tombar-1-dels-soft-convex-och-novalife-1-tre-tombar-1-dels-convex-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NovaLife 1 TRE sluten 1-dels Soft Convex och NovaLife 1 TRE sluten 1-dels Convex ingår i högkostnadsskyddet",
+          "indication": "NovaLife 1 TRE sluten 1-dels Soft Convex och NovaLife 1 TRE sluten 1-dels Convex är slutna endelsbandage (stomipåsar) med konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2026.",
+          "summary": "NovaLife 1 TRE sluten 1-dels Soft Convex och NovaLife 1 TRE sluten 1-dels Convex är slutna endelsbandage (stomipåsar) med konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-30-novalife-1-tre-sluten-1-dels-soft-convex-och-novalife-1-tre-sluten-1-dels-convex-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-08-31",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro ingår i läkemedelsförmånerna",
+          "indication": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro är tömbara endelsbandage avsedda för små barn med stomi. Produkterna har plan hudskyddsplatta och uppklippbara hål. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 14 september 2026.",
+          "summary": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro är tömbara endelsbandage avsedda för små barn med stomi. Produkterna har plan hudskyddsplatta och uppklippbara hål. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 14 september 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-08-31-novalife-1-tre-tombar-infant-och-novalife-1-tre-tombar-micro-ingar-i-lakemedelsformanerna.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-belumosudil-mesilate",
+      "drug_name": "Rezurock",
+      "active_substance": "belumosudil mesilate",
+      "atc_code": "L04AA48",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rezurock (belumosudil mesilate) – Authorised",
+          "indication": "Rezurock is indicated for the treatment of adults and paediatric patients (12 years and older with a body weight of at least 40 kg) with chronic graft-versus-host disease (cGVHD) when other treatment options provide limited clinical benefit, are not suitable, or have been exhausted.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezurock"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-25",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rezurock (belumosudil mesilate) – Authorised",
+          "indication": "Rezurock is indicated for the treatment of adults and paediatric patients (12 years and older with a body weight of at least 40 kg) with chronic graft-versus-host disease (cGVHD) when other treatment options provide limited clinical benefit, are not suitable, or have been exhausted.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezurock"
+        }
+      ]
+    },
+    {
+      "id": "name-se",
+      "drug_name": "Se",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Se avslagsbeslutet.",
+          "indication": "Inolaxol, Vi-Siblin och Vi-Siblin S i storlekarna 50 dospåsar och 450 gram får ett högre pris Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning. Storlekarna 50 dospåsar och 450 gram får ett högre pris från och med 1 december 2026. Detta beslut innehåller också beslut om avslag för vissa förpackningar, Se avslagsbeslutet.",
+          "summary": "Inolaxol, Vi-Siblin och Vi-Siblin S i storlekarna 50 dospåsar och 450 gram får ett högre pris Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning. Storlekarna 50 dospåsar och 450 gram får ett högre pris från och med 1 december 2026. Detta beslut innehåller också beslut om avslag för vissa förpackningar, Se avslagsbeslutet.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2026-11-30-inolaxol-vi-siblin-och-vi-siblin-s-i-storleken-100-dospasar-far-inte-ett-hogre-pris.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Se bifallsbeslutet",
+          "indication": "Inolaxol, Vi-Siblin och Vi-Siblin S i storleken 100 dospåsar får inte ett högre pris Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda. Detta beslut innehåller också beslut om bifall för vissa förpackningar. Se bifallsbeslutet .",
+          "summary": "Inolaxol, Vi-Siblin och Vi-Siblin S i storleken 100 dospåsar får inte ett högre pris Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda. Detta beslut innehåller också beslut om bifall för vissa förpackningar. Se bifallsbeslutet .",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-bifall/arkiv/2026-11-30-inolaxol-vi-siblin-och-vi-siblin-s-i-storlekarna-50-dospasar-och-450-gram-far-ett-hogre-pris.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-04-09",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "Se beslut med dnr: 708/2026",
+          "indication": "CeraRing Hudskyddsring ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CeraRingTM Hudskyddsring ingår i läkemedelsförmånerna från och med den 11 juni 2024. Observera att det finns ett ändringsbeslut fattat 2026-04-09. Se beslut med dnr: 708/2026 . 2024-05-29",
+          "summary": "CeraRing Hudskyddsring ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CeraRingTM Hudskyddsring ingår i läkemedelsförmånerna från och med den 11 juni 2024. Observera att det finns ett ändringsbeslut fattat 2026-04-09. Se beslut med dnr: 708/2026 . 2024-05-29",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-04-13-andring-av-produktnamn.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-03-25",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "Se beslut med dnr: 709/2026",
+          "indication": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
+          "summary": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-25-andring-av-marknadsforande-foretag.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2025-12-18",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "Se beslut med dnr: 3071/2025",
+          "indication": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
+          "summary": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-04-andring-av-marknadsforande-foretag.html"
+        }
+      ]
+    },
+    {
+      "id": "name-inolaxol",
+      "drug_name": "Inolaxol",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-30",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Inolaxol, Vi-Siblin och Vi-Siblin S i storlekarna 50 dospåsar och 450 gram får ett högre pris",
+          "indication": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning. Storlekarna 50 dospåsar och 450 gram får ett högre pris från och med 1 december 2026.",
+          "summary": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning. Storlekarna 50 dospåsar och 450 gram får ett högre pris från och med 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-bifall/arkiv/2026-11-30-inolaxol-vi-siblin-och-vi-siblin-s-i-storlekarna-50-dospasar-och-450-gram-far-ett-hogre-pris.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Inolaxol, Vi-Siblin och Vi-Siblin S i storleken 100 dospåsar får inte ett högre pris",
+          "indication": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
+          "summary": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2026-11-30-inolaxol-vi-siblin-och-vi-siblin-s-i-storleken-100-dospasar-far-inte-ett-hogre-pris.html"
+        }
+      ]
+    },
     {
       "id": "name-nordicmed",
       "drug_name": "NordicMed",
@@ -654,330 +1416,6 @@
           "indication": "Trixeo Aerosphere is indicated as a maintenance treatment of asthma in patients 12 years of age and older who are not adequately controlled by a combination of a medium dose inhaled corticosteroid and a long-acting beta2-agonist.&nbsp;   Trixeo Aerosphere is indicated as a maintenance treatment in adult patients with moderate to severe chronic obstructive pulmonary disease (COPD) who are not adequately treated by a combination of an inhaled corticosteroid and a long acting beta2 agonist or combination of a long-acting beta2 agonist and a long acting muscarinic antagonist.&nbsp;",
           "summary": "EMA status: Authorised. MA date: 2020-12-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trixeo-aerosphere"
-        }
-      ]
-    },
-    {
-      "id": "sub-denosumab",
-      "drug_name": "Bildyos",
-      "active_substance": "denosumab",
-      "atc_code": "M05BX04",
-      "therapeutic_area": "Drugs for treatment of bone diseases",
-      "latest_date": "2026-11-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osenvelt (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bildyos (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. Inpostmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hipfractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased riskof fractures. In men with prostate cancer receiving hormone ablation, denosumabsignificantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients atincreased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Jubereq (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp;Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jubereq"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yaxwer (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yaxwer"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Prolia (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Prolia significantly reduces the risk of vertebral, non vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Prolia significantly reduces the risk of vertebral fractures.",
-          "summary": "EMA status: Authorised. MA date: 2010-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vevzuo (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevzuo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Wyost (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (SREs) (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp; Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2024-05-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wyost"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Denosumab Ascend (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-08-28.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denosumab-ascend"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Degevma (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/degevma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Denbrayce (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denbrayce"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xbryk (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbryk"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xbonzy (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osenvelt (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Enwylma (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enwylma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bilprevda (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zadenvi (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, ZADENVI significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zadenvi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Izamby (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Izamby significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bomyntra (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone. Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bomyntra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Junod (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Junod significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Junod significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/junod"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Conexxence (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-07-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/conexxence"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Obodence (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/obodence"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kefdensis (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Kefdensis significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures&nbsp;(see section 5.1). In men with prostate cancer receiving hormone ablation, Kefdensis significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sec",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Acvybra (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Acvybra significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Acvybra significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/acvybra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xgeva (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2011-07-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xgeva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Evfraxy (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Evfraxy significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Evfraxy significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1)",
-          "summary": "EMA status: Authorised. MA date: 2025-06-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evfraxy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osvyrti (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osvyrti"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vysribli (previously Denosumab Intas) (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vysribli"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osqay (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2026-01-08.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osqay"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ponlimsi (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Ponlimsi significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Ponlimsi significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ponlimsi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zvogra (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Stoboclo (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo"
         }
       ]
     },
@@ -5616,180 +6054,6 @@
       ]
     },
     {
-      "id": "name-beslut",
-      "drug_name": "Beslut",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-11-10",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-11-10",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 15 oktober 2026, efter utredning och kommunikation med apoteksföretaget, tagit beslut i ett tillsynsärende omfattande ett apoteksföretag.",
-          "summary": "TLV har den 15 oktober 2026, efter utredning och kommunikation med apoteksföretaget, tagit beslut i ett tillsynsärende omfattande ett apoteksföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-11-10-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-10-15",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 1 oktober 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande ett apotek.",
-          "summary": "TLV har den 1 oktober 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande ett apotek.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-15-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-10-02",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 1 oktober, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
-          "summary": "TLV har den 1 oktober, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-02-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-10-01",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 23 september, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 4 sanktionsärenden omfattande 3 läkemedelsföretag.",
-          "summary": "TLV har den 23 september, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 4 sanktionsärenden omfattande 3 läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-10-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-09-25",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 2 september, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "summary": "TLV har den 2 september, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-25-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-09-11",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 10 september 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fyra sanktionsärenden omfattande fyra läkemedelsföretag.",
-          "summary": "TLV har den 10 september 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fyra sanktionsärenden omfattande fyra läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-11-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-09-02",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 19 augusti 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "summary": "TLV har den 19 augusti 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-09-02-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-07-01",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 30 juni, efter utredning och kommunikation med läkemedelsföretaget, tagit beslut i ett sanktionsärenden omfattande ett läkemedelsföretag.",
-          "summary": "TLV har den 30 juni, efter utredning och kommunikation med läkemedelsföretaget, tagit beslut i ett sanktionsärenden omfattande ett läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-07-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-06-04",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 26 maj 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "summary": "TLV har den 26 maj 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i ett tillsynsärende omfattande ett apotek.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-04-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-06-02",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 26 maj 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fem sanktionsärenden omfattande tre läkemedelsföretag.",
-          "summary": "TLV har den 26 maj 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i fem sanktionsärenden omfattande tre läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-02-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-06-01",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 21 maj, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
-          "summary": "TLV har den 21 maj, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 3 sanktionsärenden omfattande 2 läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-06-01-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-25",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 30 april och 21 maj , efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 8 sanktionsärenden omfattande 6 läkemedelsföretag.",
-          "summary": "TLV har den 30 april och 21 maj , efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i 8 sanktionsärenden omfattande 6 läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-25-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-22",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 26 mars 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande två apotek.",
-          "summary": "TLV har den 26 mars 2026, efter utredning och kommunikation med aktuellt apoteksföretag, tagit beslut i två tillsynsärenden omfattande två apotek.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-22-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-21",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 5 februari 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i sex sanktionsärenden omfattande fyra läkemedelsföretag.",
-          "summary": "TLV har den 5 februari 2026, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i sex sanktionsärenden omfattande fyra läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-21-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-21",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgift för felaktigt utbyte av läkemedel",
-          "indication": "TLV har den 11 september 2025, efter utredning och kommunikation med apoteksföretagen, tagit beslut i fyra tillsynsärenden omfattande fyra apoteksföretag.",
-          "summary": "TLV har den 11 september 2025, efter utredning och kommunikation med apoteksföretagen, tagit beslut i fyra tillsynsärenden omfattande fyra apoteksföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-05-21-beslut-om-sanktionsavgift-for-felaktigt-utbyte-av-lakemedel.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-04-23",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Beslut om sanktionsavgifter efter bristande tillhandahållande",
-          "indication": "TLV har den 30 oktober 2025, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i två sanktionsärenden omfattande två läkemedelsföretag.",
-          "summary": "TLV har den 30 oktober 2025, efter utredning och kommunikation med respektive läkemedelsföretag, tagit beslut i två sanktionsärenden omfattande två läkemedelsföretag.",
-          "url": "https://www.tlv.se/beslut/beslut-tillsyn/arkiv/2026-04-23-beslut-om-sanktionsavgifter-efter-bristande-tillhandahallande.html"
-        }
-      ]
-    },
-    {
       "id": "sub-avapritinib",
       "drug_name": "Ayvakyt",
       "active_substance": "avapritinib",
@@ -6878,30 +7142,6 @@
           "indication": "Lemtrada is indicated for adult patients with relapsing-remitting multiple sclerosis (RRMS) with active disease defined by clinical or imaging features.",
           "summary": "EMA status: Authorised. MA date: 2013-09-12.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lemtrada"
-        }
-      ]
-    },
-    {
-      "id": "sub-lumasiran-sodium",
-      "drug_name": "Oxlumo",
-      "active_substance": "Lumasiran sodium",
-      "atc_code": "A16AX18",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2026-10-30",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Oxlumo (Lumasiran sodium) – Authorised",
-          "indication": "Treatment of primary hyperoxaluria type 1 (PH1) in all age groups.",
-          "summary": "EMA status: Authorised. MA date: 2020-11-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxlumo"
         }
       ]
     },
@@ -13486,30 +13726,6 @@
       ]
     },
     {
-      "id": "sub-colchicine",
-      "drug_name": "Colchicine Agepha Pharma",
-      "active_substance": "colchicine",
-      "atc_code": "M04AC01",
-      "therapeutic_area": "Antigout preparations",
-      "latest_date": "2026-09-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Colchicine Agepha Pharma (colchicine) – Authorised",
-          "indication": "Colchicine AGEPHA Pharma is indicated for secondary prevention of atherothrombotic events in adult patients with coronary disease stable for at least 6 months.",
-          "summary": "EMA status: Authorised. MA date: 2026-07-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma"
-        }
-      ]
-    },
-    {
       "id": "sub-tedizolid",
       "drug_name": "Sivextro",
       "active_substance": "tedizolid",
@@ -14074,30 +14290,6 @@
           "indication": "Prophylaxis of influenza in adults 50 years of age and older. Aujemflu should be used in accordance with official recommendations.",
           "summary": "EMA status: Authorised. MA date: 2026-08-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aujemflu"
-        }
-      ]
-    },
-    {
-      "id": "name-novalife",
-      "drug_name": "NovaLife",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-08-31",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-08-31",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro ingår i läkemedelsförmånerna",
-          "indication": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro är tömbara endelsbandage avsedda för små barn med stomi. Produkterna har plan hudskyddsplatta och uppklippbara hål. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 14 september 2026.",
-          "summary": "NovaLife 1 TRE tömbar Infant och NovaLife 1 TRE tömbar Micro är tömbara endelsbandage avsedda för små barn med stomi. Produkterna har plan hudskyddsplatta och uppklippbara hål. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 14 september 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-08-31-novalife-1-tre-tombar-infant-och-novalife-1-tre-tombar-micro-ingar-i-lakemedelsformanerna.html"
         }
       ]
     },
@@ -14686,30 +14878,6 @@
           "indication": "Early Breast Cancer Verzenios in combination with endocrine therapy is indicated for the adjuvant treatment of adult patients with hormone receptor (HR) positive, human epidermal growth factor receptor 2 (HER2) negative, node positive early breast cancer at high risk of recurrence (see section 5.1). In pre or perimenopausal women, aromatase inhibitor endocrine therapy should be combined with a luteinising hormone-releasing hormone (LHRH) agonist. Advanced or Metastatic Breast Cancer Verzenios is indicated for the treatment of women with hormone receptor (HR) positive, human epidermal growth fa",
           "summary": "EMA status: Authorised. MA date: 2018-09-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verzenios"
-        }
-      ]
-    },
-    {
-      "id": "sub-belumosudil-mesilate",
-      "drug_name": "Rezurock",
-      "active_substance": "belumosudil mesilate",
-      "atc_code": "L04AA48",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-08-25",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-25",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rezurock (belumosudil mesilate) – Authorised",
-          "indication": "Rezurock is indicated for the treatment of adults and paediatric patients (12 years and older with a body weight of at least 40 kg) with chronic graft-versus-host disease (cGVHD) when other treatment options provide limited clinical benefit, are not suitable, or have been exhausted.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-03-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezurock"
         }
       ]
     },
@@ -22874,50 +23042,6 @@
           "indication": "Hormone replacement therapy (HRT) for oestrogen deficiency symptoms in hysterectomised postmenopausal womenHormone replacement therapy (HRT) for oestrogen deficiency symptoms in non-hysterectomised postmenopausal women with at least 12 months since last menses.",
           "summary": "EMA status: Authorised. MA date: 2026-03-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fylrevy"
-        }
-      ]
-    },
-    {
-      "id": "name-se",
-      "drug_name": "Se",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-04-09",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-04-09",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Se beslut med dnr: 708/2026",
-          "indication": "CeraRing Hudskyddsring ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CeraRingTM Hudskyddsring ingår i läkemedelsförmånerna från och med den 11 juni 2024. Observera att det finns ett ändringsbeslut fattat 2026-04-09. Se beslut med dnr: 708/2026 . 2024-05-29",
-          "summary": "CeraRing Hudskyddsring ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CeraRingTM Hudskyddsring ingår i läkemedelsförmånerna från och med den 11 juni 2024. Observera att det finns ett ändringsbeslut fattat 2026-04-09. Se beslut med dnr: 708/2026 . 2024-05-29",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-04-13-andring-av-produktnamn.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-03-25",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Se beslut med dnr: 709/2026",
-          "indication": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
-          "summary": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-25-andring-av-marknadsforande-foretag.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-18",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Se beslut med dnr: 3071/2025",
-          "indication": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
-          "summary": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-04-andring-av-marknadsforande-foretag.html"
         }
       ]
     },
