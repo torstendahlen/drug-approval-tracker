@@ -1,12 +1,46 @@
 {
-  "generated_at": "2026-11-30T19:47:46Z",
+  "generated_at": "2026-12-02T03:44:15Z",
   "counts": {
-    "total": 978,
-    "ema": 802,
+    "total": 1011,
+    "ema": 838,
     "tlv": 149,
-    "nt_radet": 50
+    "nt_radet": 51
   },
   "drugs": [
+    {
+      "id": "sub-l-acetylleucine",
+      "drug_name": "Aqneursa",
+      "active_substance": "L-acetylleucine",
+      "atc_code": "N07XX27",
+      "therapeutic_area": "Other nervous system drugs",
+      "latest_date": "2026-12-01",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Aqneursa (L-acetylleucine) – Authorised",
+          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Aqneursa (L-acetylleucine) – Authorised",
+          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
+        }
+      ]
+    },
     {
       "id": "sub-denosumab",
       "drug_name": "Bildyos",
@@ -3087,6 +3121,41 @@
       ]
     },
     {
+      "id": "name-truqap",
+      "drug_name": "Truqap",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-23",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Truqap () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/truqap"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-08-24",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Truqap ingår i högkostnadsskyddet",
+          "indication": "Truqap (kapivasertib) är avsett för behandling av patienter med bröstcancer som har spridit sig till andra delar av kroppen och som har kommit tillbaka eller förvärrats efter annan etablerad behandling. Truqap ingår i högkostnadsskyddet från och med den 1 september 2026.",
+          "summary": "Truqap (kapivasertib) är avsett för behandling av patienter med bröstcancer som har spridit sig till andra delar av kroppen och som har kommit tillbaka eller förvärrats efter annan etablerad behandling. Truqap ingår i högkostnadsskyddet från och med den 1 september 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2026-08-24-truqap-ingar-i-hogkostnadsskyddet.html"
+        }
+      ]
+    },
+    {
       "id": "sub-sonidegib-diphosphate",
       "drug_name": "Odomzo",
       "active_substance": "sonidegib diphosphate",
@@ -3448,6 +3517,30 @@
           "indication": "bröstcancer, HER2-positiv, adjuvant behandling",
           "summary": "NT-rådet: Kan användas. bröstcancer, HER2-positiv, adjuvant behandling",
           "url": "https://samverkanlakemedel.se/download/18.463ec4c01a1f873d73b788/1795178910548/Kadcyla%20HER2%20positiv%20br%C3%B6stcancer%20_reviderad%202026-11-20.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sub-pegcetakoplan",
+      "drug_name": "Aspaveli",
+      "active_substance": "pegcetakoplan",
+      "atc_code": "L04AJ03",
+      "therapeutic_area": "Antineoplastic & immunomodulating",
+      "latest_date": "2026-11-20",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-11-20",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Aspaveli – Använd inte",
+          "indication": "paroxysmal nokturn hemoglobinuri",
+          "summary": "NT-rådet: Använd inte. paroxysmal nokturn hemoglobinuri",
+          "url": "https://samverkanlakemedel.se/download/18.64cb9ee01a217e6061616f92/1796145923785/Aspaveli%20C5-%20och%20C3-h%C3%A4mmare%20vid%20paroxysmal%20nokturn%20hemoglobinuri%20(PNH)%202026-11-20.pdf"
         }
       ]
     },
@@ -4099,6 +4192,30 @@
           "indication": "Ibrance is indicated for the treatment of hormone receptor (HR) positive, human epidermal growth factor receptor 2 (HER2) negative locally advanced or metastatic breast cancer:  in combination with an aromatase inhibitor; in combination with fulvestrant in women who have received prior endocrine therapy.  In pre- or perimenopausal women, the endocrine therapy should be combined with a luteinizing hormone releasing hormone (LHRH) agonist.",
           "summary": "EMA status: Authorised. MA date: 2016-11-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ibrance"
+        }
+      ]
+    },
+    {
+      "id": "name-ibrance",
+      "drug_name": "Ibrance",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-17",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-17",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Ibrance () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/ibrance"
         }
       ]
     },
@@ -5086,6 +5203,222 @@
           "indication": "B-cellslymfom, diffust storcelligt, tredje linjen",
           "summary": "NT-rådet: Använd inte. B-cellslymfom, diffust storcelligt, tredje linjen",
           "url": "https://samverkanlakemedel.se/download/18.492049ac1a1ce64f6584e5f/1794561530979/Kymriah%20DLBCL%202026-11-12.pdf"
+        }
+      ]
+    },
+    {
+      "id": "name-isturisa",
+      "drug_name": "Isturisa",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Isturisa () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/isturisa"
+        }
+      ]
+    },
+    {
+      "id": "name-bexsero",
+      "drug_name": "Bexsero",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Bexsero () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/bexsero"
+        }
+      ]
+    },
+    {
+      "id": "name-gazyvaro",
+      "drug_name": "Gazyvaro",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Gazyvaro () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/gazyvaro-0"
+        }
+      ]
+    },
+    {
+      "id": "name-sunlenca",
+      "drug_name": "Sunlenca",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sunlenca () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca"
+        }
+      ]
+    },
+    {
+      "id": "name-dovato",
+      "drug_name": "Dovato",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Dovato () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/dovato"
+        }
+      ]
+    },
+    {
+      "id": "name-tivicay",
+      "drug_name": "Tivicay",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Tivicay () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/tivicay"
+        }
+      ]
+    },
+    {
+      "id": "name-cosentyx",
+      "drug_name": "Cosentyx",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Cosentyx () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/cosentyx"
+        }
+      ]
+    },
+    {
+      "id": "name-steglatro",
+      "drug_name": "Steglatro",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Steglatro () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/steglatro"
+        }
+      ]
+    },
+    {
+      "id": "name-talzenna",
+      "drug_name": "Talzenna",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-12",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Talzenna () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/talzenna"
         }
       ]
     },
@@ -6324,6 +6657,41 @@
           "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
           "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2025-12-08-uttraden-ur-lakemedelsformanerna-den-1-januari-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "name-dupixent",
+      "drug_name": "Dupixent",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-11-09",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Dupixent () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/dupixent"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-07-07",
+          "update_type": "new_indication",
+          "status": "TLV Beslut",
+          "title": "Dupixent får utökad subvention",
+          "indication": "Dupixent (dupilumab) för behandling av patienter med KOL (kroniskt obstruktiv lungsjukdom) som har tecken på inflammation i lungorna och en fortskridande KOL-sjukdom trots behandling med olika läkemedel ingår nu i högkostnadsskyddet. Subventionen av Dupixent för tidigare användningsområden kvarstår. Beslutet gäller från och med den 7 juli 2026.",
+          "summary": "Dupixent (dupilumab) för behandling av patienter med KOL (kroniskt obstruktiv lungsjukdom) som har tecken på inflammation i lungorna och en fortskridande KOL-sjukdom trots behandling med olika läkemedel ingår nu i högkostnadsskyddet. Subventionen av Dupixent för tidigare användningsområden kvarstår. Beslutet gäller från och med den 7 juli 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2026-07-07-dupixent-far-utokad-subvention.html"
         }
       ]
     },
@@ -9441,6 +9809,30 @@
       ]
     },
     {
+      "id": "name-kaftrio",
+      "drug_name": "Kaftrio",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-20",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-20",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Kaftrio () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/kaftrio"
+        }
+      ]
+    },
+    {
       "id": "sub-asparaginase",
       "drug_name": "Spectrila",
       "active_substance": "asparaginase",
@@ -10197,6 +10589,78 @@
       ]
     },
     {
+      "id": "name-tukysa",
+      "drug_name": "Tukysa",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-15",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Tukysa () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/tukysa"
+        }
+      ]
+    },
+    {
+      "id": "name-pandemic-influenza-vaccine-h5n1-astrazeneca",
+      "drug_name": "Pandemic influenza vaccine H5N1 AstraZeneca (previously Pandemic influenza vaccine H5N1 Medimmune)",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-15",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Pandemic influenza vaccine H5N1 AstraZeneca (previously Pandemic influenza vaccine H5N1 Medimmune) () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pandemic-influenza-vaccine-h5n1-astrazeneca-previously-pandemic-influenza-vaccine-h5n1-medimmune"
+        }
+      ]
+    },
+    {
+      "id": "name-talvey",
+      "drug_name": "Talvey",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-15",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Talvey () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/talvey"
+        }
+      ]
+    },
+    {
       "id": "sub-pretomanid",
       "drug_name": "Dovprela (previously Pretomanid FGK)",
       "active_substance": "pretomanid",
@@ -10912,6 +11376,30 @@
       ]
     },
     {
+      "id": "name-kalydeco",
+      "drug_name": "Kalydeco",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-09",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-09",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Kalydeco () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/kalydeco"
+        }
+      ]
+    },
+    {
       "id": "sub-serplulimab",
       "drug_name": "Hetronifly",
       "active_substance": "serplulimab",
@@ -11530,6 +12018,30 @@
       ]
     },
     {
+      "id": "name-imfinzi",
+      "drug_name": "Imfinzi",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-10-06",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-10-06",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Imfinzi () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/imfinzi"
+        }
+      ]
+    },
+    {
       "id": "sub-ertapenem",
       "drug_name": "Ertapenem SUN",
       "active_substance": "ertapenem",
@@ -11862,6 +12374,7 @@
       "latest_date": "2026-10-02",
       "latest_update_type": "new_indication",
       "sources_present": [
+        "EMA",
         "TLV"
       ],
       "events": [
@@ -11874,6 +12387,16 @@
           "indication": "Alhemo (koncizumab) subventioneras nu även för patienter med hemofili (blödarsjuka) B som inte har utvecklat antikroppar mot tidigare behandling. Beslutet gäller från och med 1 oktober 2026.",
           "summary": "Alhemo (koncizumab) subventioneras nu även för patienter med hemofili (blödarsjuka) B som inte har utvecklat antikroppar mot tidigare behandling. Beslutet gäller från och med 1 oktober 2026.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2026-10-02-alhemo-ingar-i-hogkostnadsskyddet-med-utokad-subvention.html"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-18",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Alhemo () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/alhemo"
         }
       ]
     },
@@ -12186,6 +12709,7 @@
       "latest_date": "2026-09-28",
       "latest_update_type": "new_drug",
       "sources_present": [
+        "EMA",
         "TLV"
       ],
       "events": [
@@ -12198,6 +12722,16 @@
           "indication": "Kerendia (finerenon) subventioneras nu även för behandling av symtomatisk kronisk hjärtsvikt med vänster kammares ejektionsfraktion (LVEF) på 40 procent eller mer hos vuxna. Det innebär att hjärtat har en långvarigt nedsatt eller bevarad pumpfunktion med antingen minskad förmåga att pumpa ut blod eller att fylla vänster hjärtkammare med blod. Beslutet gäller från och med den 29 september 2026.",
           "summary": "Kerendia (finerenon) subventioneras nu även för behandling av symtomatisk kronisk hjärtsvikt med vänster kammares ejektionsfraktion (LVEF) på 40 procent eller mer hos vuxna. Det innebär att hjärtat har en långvarigt nedsatt eller bevarad pumpfunktion med antingen minskad förmåga att pumpa ut blod eller att fylla vänster hjärtkammare med blod. Beslutet gäller från och med den 29 september 2026.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2026-09-28-kerendia-ingar-i-hogkostnadsskyddet-for-ytterligare-ett-anvandningsomrade.html"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-29",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Kerendia () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/kerendia"
         }
       ]
     },
@@ -13051,6 +13585,112 @@
           "indication": "Zensiv sluten 1-dels är endelsbandage med en plan hudskyddsplatta, avsedda för stomiopererade personer. Produkten tillhandahålls i ett antal olika varianter med olika funktioner och egenskaper, exempelvis extra tunn, med luftningsventil eller med extra häftkant. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 29 september 2026.",
           "summary": "Zensiv sluten 1-dels är endelsbandage med en plan hudskyddsplatta, avsedda för stomiopererade personer. Produkten tillhandahålls i ett antal olika varianter med olika funktioner och egenskaper, exempelvis extra tunn, med luftningsventil eller med extra häftkant. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 29 september 2026.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-09-17-zensiv-sluten-1-dels-ultra-light-med-luftningsventil-zensiv-sluten-1-dels-ultra-light-zensiv-sluten-1-dels-med-luftningsventil-zensiv-sluten-1-dels-extra-haftkant-och-zensiv-sluten-1-dels-extra-haftkant-med-luftningsventil-ingar-i-hogkostnadsskyddet.html"
+        }
+      ]
+    },
+    {
+      "id": "name-enhertu",
+      "drug_name": "Enhertu",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-09-17",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Enhertu () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/enhertu-0"
+        }
+      ]
+    },
+    {
+      "id": "name-pradaxa",
+      "drug_name": "Pradaxa",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-09-17",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Pradaxa () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pradaxa"
+        }
+      ]
+    },
+    {
+      "id": "name-keytruda",
+      "drug_name": "Keytruda",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-09-17",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-2"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-1"
+        }
+      ]
+    },
+    {
+      "id": "name-sogroya",
+      "drug_name": "Sogroya",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-09-17",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
         }
       ]
     },
@@ -15128,30 +15768,6 @@
           "indication": "TLV har gjort en översyn och omprövat förmånsbegränsningar inom det generiska utbytet (periodens vara-systemet) för ett stort antal läkemedel som omfattats av läkemedelsförmånerna för att se om begränsningarna fortfarande är relevanta. Omprövningen resulterade i att 27 substanser i stället omfattas av generell subvention i läkemedelsförmånerna.",
           "summary": "TLV har gjort en översyn och omprövat förmånsbegränsningar inom det generiska utbytet (periodens vara-systemet) för ett stort antal läkemedel som omfattats av läkemedelsförmånerna för att se om begränsningarna fortfarande är relevanta. Omprövningen resulterade i att 27 substanser i stället omfattas av generell subvention i läkemedelsförmånerna.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2026-07-07-efter-omprovning-ingar-nu-flera-lakemedel-inom-det-generiska-utbytet-i-hogkostnadsskyddet-med-generell-subvention.html"
-        }
-      ]
-    },
-    {
-      "id": "name-truqap",
-      "drug_name": "Truqap",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-08-24",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-08-24",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Truqap ingår i högkostnadsskyddet",
-          "indication": "Truqap (kapivasertib) är avsett för behandling av patienter med bröstcancer som har spridit sig till andra delar av kroppen och som har kommit tillbaka eller förvärrats efter annan etablerad behandling. Truqap ingår i högkostnadsskyddet från och med den 1 september 2026.",
-          "summary": "Truqap (kapivasertib) är avsett för behandling av patienter med bröstcancer som har spridit sig till andra delar av kroppen och som har kommit tillbaka eller förvärrats efter annan etablerad behandling. Truqap ingår i högkostnadsskyddet från och med den 1 september 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2026-08-24-truqap-ingar-i-hogkostnadsskyddet.html"
         }
       ]
     },
@@ -17234,6 +17850,54 @@
       ]
     },
     {
+      "id": "name-riltrava-aerosphere",
+      "drug_name": "Riltrava Aerosphere",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-07-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-07-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Riltrava Aerosphere () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/riltrava-aerosphere"
+        }
+      ]
+    },
+    {
+      "id": "name-trodelvy",
+      "drug_name": "Trodelvy",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-07-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-07-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Trodelvy () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/trodelvy"
+        }
+      ]
+    },
+    {
       "id": "sub-vigabatrin",
       "drug_name": "Kigabeq",
       "active_substance": "vigabatrin",
@@ -18295,30 +18959,6 @@
       ]
     },
     {
-      "id": "name-dupixent",
-      "drug_name": "Dupixent",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-07-07",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-07-07",
-          "update_type": "new_indication",
-          "status": "TLV Beslut",
-          "title": "Dupixent får utökad subvention",
-          "indication": "Dupixent (dupilumab) för behandling av patienter med KOL (kroniskt obstruktiv lungsjukdom) som har tecken på inflammation i lungorna och en fortskridande KOL-sjukdom trots behandling med olika läkemedel ingår nu i högkostnadsskyddet. Subventionen av Dupixent för tidigare användningsområden kvarstår. Beslutet gäller från och med den 7 juli 2026.",
-          "summary": "Dupixent (dupilumab) för behandling av patienter med KOL (kroniskt obstruktiv lungsjukdom) som har tecken på inflammation i lungorna och en fortskridande KOL-sjukdom trots behandling med olika läkemedel ingår nu i högkostnadsskyddet. Subventionen av Dupixent för tidigare användningsområden kvarstår. Beslutet gäller från och med den 7 juli 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2026-07-07-dupixent-far-utokad-subvention.html"
-        }
-      ]
-    },
-    {
       "id": "name-nucala",
       "drug_name": "Nucala",
       "active_substance": "",
@@ -18749,16 +19389,6 @@
           "indication": "Rheumatoid arthritisFubelv in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate.Fubelv can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.Fubelv is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.Fubelv, alone or in combination wit",
           "summary": "EMA status: Authorised. MA date: 2026-04-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fubelv"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Benepali (etanercept) – Authorised",
-          "indication": "Rheumatoid arthritis Benepali in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate. Benepali can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Benepali is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Benepali, alone or in com",
-          "summary": "EMA status: Authorised. MA date: 2016-01-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali"
         }
       ]
     },
@@ -18941,6 +19571,54 @@
       ]
     },
     {
+      "id": "name-duoresp-spiromax",
+      "drug_name": "DuoResp Spiromax",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-06-26",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-06-26",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "DuoResp Spiromax () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/duoresp-spiromax"
+        }
+      ]
+    },
+    {
+      "id": "name-biresp-spiromax",
+      "drug_name": "BiResp Spiromax",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-06-26",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-06-26",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "BiResp Spiromax () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/biresp-spiromax"
+        }
+      ]
+    },
+    {
       "id": "sub-ferric-maltol",
       "drug_name": "Feraccru",
       "active_substance": "ferric maltol",
@@ -19019,6 +19697,30 @@
           "indication": "Trajenta is indicated in the treatment of type 2 diabetes mellitus to improve glycaemic control in adults: as monotherapy  in patients inadequately controlled by diet and exercise alone and for whom metformin is inappropriate due to intolerance, or contraindicated due to renal impairment.  as combination therapy  in combination with metformin when diet and exercise plus metformin alone do not provide adequate glycaemic control. in combination with a sulphonylurea and metformin when diet and exercise plus dual therapy with these medicinal products do not provide adequate glycaemic control. in c",
           "summary": "EMA status: Authorised. MA date: 2011-08-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trajenta"
+        }
+      ]
+    },
+    {
+      "id": "name-stelara",
+      "drug_name": "Stelara",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-06-25",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-06-25",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Stelara () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
         }
       ]
     },
@@ -19991,6 +20693,30 @@
           "indication": "Type 2 diabetes mellitus Forxiga is indicated in adults and children aged 10 years and above for the treatment of insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise  as monotherapy when metformin is considered inappropriate due to intolerance. in addition to other medicinal products for the treatment of type 2 diabetes.  For study results with respect to combination of therapies, effects on glycaemic control, cardiovascular and renal events, and the populations studied, see sections 4.4, 4.5 and 5.1. Heart failure Forxiga is indicated in adults for the treatm",
           "summary": "EMA status: Authorised. MA date: 2012-11-11.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forxiga"
+        }
+      ]
+    },
+    {
+      "id": "name-pluvicto",
+      "drug_name": "Pluvicto",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-06-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-06-11",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Pluvicto () – Application withdrawn",
+          "indication": "",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pluvicto"
         }
       ]
     },
@@ -21357,6 +22083,54 @@
       ]
     },
     {
+      "id": "name-fasenra",
+      "drug_name": "Fasenra",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-05-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Fasenra () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/fasenra"
+        }
+      ]
+    },
+    {
+      "id": "name-padcev",
+      "drug_name": "Padcev",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-05-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Padcev () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/padcev"
+        }
+      ]
+    },
+    {
       "id": "sub-recombinant-human-c1-inhibitor",
       "drug_name": "Ruconest",
       "active_substance": "recombinant human C1-inhibitor",
@@ -22652,6 +23426,78 @@
       ]
     },
     {
+      "id": "name-crysvita",
+      "drug_name": "Crysvita",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-04-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-04-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Crysvita () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/crysvita"
+        }
+      ]
+    },
+    {
+      "id": "name-venclyxto",
+      "drug_name": "Venclyxto",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-04-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-04-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Venclyxto () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/venclyxto-0"
+        }
+      ]
+    },
+    {
+      "id": "name-agamree",
+      "drug_name": "Agamree",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-04-23",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-04-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Agamree () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/agamree"
+        }
+      ]
+    },
+    {
       "id": "sub-apalutamide",
       "drug_name": "Erleada",
       "active_substance": "apalutamide",
@@ -23454,6 +24300,30 @@
           "indication": "Lenvima&nbsp;is indicated as monotherapy for the treatment of adult patients with progressive, locally advanced or metastatic, differentiated (papillary/follicular/Hürthle cell) thyroid carcinoma (DTC), refractory to radioactive iodine (RAI). Lenvima&nbsp;is indicated as monotherapy for the treatment of adult patients with advanced or unresectable hepatocellular carcinoma (HCC) who have received no prior systemic therapy.",
           "summary": "EMA status: Authorised. MA date: 2015-05-28.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenvima"
+        }
+      ]
+    },
+    {
+      "id": "name-lojuxta",
+      "drug_name": "Lojuxta",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-03-26",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-03-26",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Lojuxta () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/lojuxta"
         }
       ]
     },
@@ -24445,30 +25315,6 @@
           "indication": "Multiple sclerosis  Zeposia is indicated for the treatment of adult patients with relapsing remitting multiple sclerosis (RRMS) with active disease as defined by clinical or imaging features.  Ulcerative colitis  Zeposia is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis (UC) who have had an inadequate response, lost response, or were intolerant to either conventional therapy or a biologic agent.",
           "summary": "EMA status: Authorised. MA date: 2020-05-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zeposia"
-        }
-      ]
-    },
-    {
-      "id": "sub-l-acetylleucine",
-      "drug_name": "Aqneursa",
-      "active_substance": "L-acetylleucine",
-      "atc_code": "N07XX27",
-      "therapeutic_area": "Other nervous system drugs",
-      "latest_date": "2026-03-03",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-03-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Aqneursa (L-acetylleucine) – Authorised",
-          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
-          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
         }
       ]
     },
@@ -25863,6 +26709,54 @@
           "indication": "Zykadia is indicated for the treatment of adult patients with anaplastic lymphoma kinase (ALK) positive advanced non small cell lung cancer (NSCLC) previously treated with crizotinib.",
           "summary": "EMA status: Authorised. MA date: 2015-05-06.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zykadia"
+        }
+      ]
+    },
+    {
+      "id": "name-zynyz",
+      "drug_name": "Zynyz",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-01-29",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-01-29",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Zynyz () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/zynyz"
+        }
+      ]
+    },
+    {
+      "id": "name-efmody",
+      "drug_name": "Efmody",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-01-29",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-01-29",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Efmody () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/efmody"
         }
       ]
     },
@@ -27831,6 +28725,54 @@
       ]
     },
     {
+      "id": "name-uplizna",
+      "drug_name": "Uplizna",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2025-12-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2025-12-11",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Uplizna () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/uplizna"
+        }
+      ]
+    },
+    {
+      "id": "name-vfend",
+      "drug_name": "Vfend",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2025-12-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2025-12-11",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Vfend () – Positive",
+          "indication": "",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/vfend"
+        }
+      ]
+    },
+    {
       "id": "sub-naldemedine-tosilate",
       "drug_name": "Rizmoic",
       "active_substance": "naldemedine tosilate",
@@ -28313,122 +29255,6 @@
           "indication": "Opsite Flexifix Gentle är ett filmförband med silikonhäfta avsedd att skydda huden runt stomin. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2025.",
           "summary": "Opsite Flexifix Gentle är ett filmförband med silikonhäfta avsedd att skydda huden runt stomin. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 11 december 2025.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-02-opsite-flexifix-gentle-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-rasagiline-tartrate",
-      "drug_name": "Rasagiline Viatris (previously Rasagiline Mylan)",
-      "active_substance": "rasagiline tartrate",
-      "atc_code": "N04BD02",
-      "therapeutic_area": "Anti-Parkinson drugs",
-      "latest_date": "2025-12-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rasagiline Viatris (previously Rasagiline Mylan) (rasagiline tartrate) – Authorised",
-          "indication": "Rasagiline Viatris is indicated for the treatment of idiopathic Parkinson’s disease (PD) as monotherapy (without levodopa) or as adjunct therapy (with levodopa) in patients with end of dose fluctuations.",
-          "summary": "EMA status: Authorised. MA date: 2016-04-04.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasagiline-viatris"
-        }
-      ]
-    },
-    {
-      "id": "sub-sitagliptin",
-      "drug_name": "Xelevia",
-      "active_substance": "sitagliptin",
-      "atc_code": "A10BH01",
-      "therapeutic_area": "Drugs used in diabetes",
-      "latest_date": "2025-12-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xelevia (sitagliptin) – Authorised",
-          "indication": "For adult patients with type-2 diabetes mellitus, Xelevia is indicated to improve glycaemic control:  as monotherapy:  in patients inadequately controlled by diet and exercise alone and for whom metformin is inappropriate due to contraindications or intolerance;   as dual oral therapy in combination with:  metformin when diet and exercise plus metformin alone do not provide adequate glycaemic control; a sulphonylurea when diet and exercise plus maximal tolerated dose of a sulphonylurea alone do not provide adequate glycaemic control and when metformin is inappropriate due to contraindications ",
-          "summary": "EMA status: Authorised. MA date: 2007-03-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xelevia"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tesavel (sitagliptin) – Authorised",
-          "indication": "For patients with type-2 diabetes mellitus, Tesavel is indicated to improve glycaemic control:  as monotherapy:  in patients inadequately controlled by diet and exercise alone and for whom metformin is inappropriate due to contraindications or intolerance;   as dual oral therapy in combination with:  metformin when diet and exercise plus metformin alone do not provide adequate glycaemic control; a sulphonylurea when diet and exercise plus maximal tolerated dose of a sulphonylurea alone do not provide adequate glycaemic control and when metformin is inappropriate due to contraindications or int",
-          "summary": "EMA status: Authorised. MA date: 2008-01-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tesavel"
-        }
-      ]
-    },
-    {
-      "id": "sub-imiglucerase",
-      "drug_name": "Cerezyme",
-      "active_substance": "imiglucerase",
-      "atc_code": "A16AB02",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2025-12-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cerezyme (imiglucerase) – Authorised",
-          "indication": "Cerezyme (imiglucerase) is indicated for use as longterm enzyme replacement therapy in patients with a confirmed diagnosis of non-neuronopathic (Type 1) or chronic neuronopathic (Type 3) Gaucher disease who exhibit clinically significant nonneurological manifestations of the disease. The non-neurological manifestations of Gaucher disease include one or more of the following conditions:  anaemia after exclusion of other causes, such as iron deficiency Thrombocytopenia Bone disease after exclusion of other causes such as Vitamin D deficiency hepatomegaly or splenomegaly",
-          "summary": "EMA status: Authorised. MA date: 1997-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerezyme"
-        }
-      ]
-    },
-    {
-      "id": "sub-sitagliptin-metformin-hydrochloride",
-      "drug_name": "Velmetia",
-      "active_substance": "sitagliptin;metformin hydrochloride",
-      "atc_code": "A10BD07",
-      "therapeutic_area": "Drugs used in diabetes",
-      "latest_date": "2025-12-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Velmetia (sitagliptin;metformin hydrochloride) – Authorised",
-          "indication": "For patients with type-2 diabetes mellitus:  Velmetia is indicated as an adjunct to diet and exercise to improve glycaemic control in patients inadequately controlled on their maximal tolerated dose of metformin alone or those already being treated with the combination of sitagliptin and metformin. Velmetia is indicated in combination with a sulphonylurea (i.e. triple combination therapy) as an adjunct to diet and exercise in patients inadequately controlled on their maximal tolerated dose of metformin and a sulphonylurea. Velmetia is indicated as triple combination therapy with a PPAR agonist",
-          "summary": "EMA status: Authorised. MA date: 2008-07-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/velmetia"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Efficib (sitagliptin;metformin hydrochloride) – Authorised",
-          "indication": "For patients with type-2 diabetes mellitus:  Efficib is indicated as an adjunct to diet and exercise to improve glycaemic control in patients inadequately controlled on their maximal tolerated dose of metformin alone or those already being treated with the combination of sitagliptin and metformin. Efficib is indicated in combination with a sulphonylurea (i.e. triple combination therapy) as an adjunct to diet and exercise in patients inadequately controlled on their maximal tolerated dose of metformin and a sulphonylurea. Efficib is indicated as triple combination therapy with a PPAR agonist (i",
-          "summary": "EMA status: Authorised. MA date: 2008-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efficib"
         }
       ]
     }
