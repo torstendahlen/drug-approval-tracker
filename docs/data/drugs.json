@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T09:50:44Z",
+  "generated_at": "2026-12-05T01:26:57Z",
   "counts": {
-    "total": 1018,
-    "ema": 845,
+    "total": 1019,
+    "ema": 846,
     "tlv": 149,
     "nt_radet": 51
   },
@@ -170,6 +170,296 @@
           "indication": "Octostim (desmopressin) är en nässpray som bland annat används för att förebygga och kontrollera blödning hos patienter med milda former av hemofili A och von Willebrands sjukdom. Octostim får inte ett högre pris eftersom villkoren för prishöjning inte är uppfyllda.",
           "summary": "Octostim (desmopressin) är en nässpray som bland annat används för att förebygga och kontrollera blödning hos patienter med milda former av hemofili A och von Willebrands sjukdom. Octostim får inte ett högre pris eftersom villkoren för prishöjning inte är uppfyllda.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2026-12-04-octostim-far-inte-ett-hogre-pris.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-lenacapavir-sodium",
+      "drug_name": "Sunlenca",
+      "active_substance": "lenacapavir sodium",
+      "atc_code": "J05AX",
+      "therapeutic_area": "HIV Infections",
+      "latest_date": "2026-12-04",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sunlenca (lenacapavir sodium) – Authorised",
+          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sunlenca (lenacapavir sodium) – Positive",
+          "indication": "HIV Infections",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yeytuo (lenacapavir sodium) – Authorised",
+          "indication": "Yeytuo tablet is indicated in combination with safer sex practices for pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection in adults and adolescents with increased HIV 1 acquisition risk, weighing at least 35 kg for:  oral loading oral bridging  (see sections 4.2, 4.4 and 5.1)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yeytuo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sunlenca (lenacapavir sodium) – Authorised",
+          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
+        }
+      ]
+    },
+    {
+      "id": "sub-dabigatran-etexilate-mesilate",
+      "drug_name": "Pradaxa",
+      "active_substance": "dabigatran etexilate mesilate",
+      "atc_code": "B01AE07",
+      "therapeutic_area": "Antithrombotic agents",
+      "latest_date": "2026-12-04",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pradaxa (dabigatran etexilate mesilate) – Authorised",
+          "indication": "Pradaxa 75 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery.  Pradaxa 110 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery. Prevention of stroke and systemic embolism in adult patients with non-valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischemic attack (TIA); age ≥ 75 years; heart failure (NYHA Class ≥ II); ",
+          "summary": "EMA status: Authorised. MA date: 2008-03-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pradaxa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pradaxa (dabigatran etexilate mesilate) – Authorised",
+          "indication": "Pradaxa 75 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery.  Pradaxa 110 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery. Prevention of stroke and systemic embolism in adult patients with non-valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischemic attack (TIA); age ≥ 75 years; heart failure (NYHA Class ≥ II); ",
+          "summary": "EMA status: Authorised. MA date: 2008-03-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pradaxa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Pradaxa (dabigatran etexilate mesilate) – Positive",
+          "indication": "Arthroplasty, Replacement;Venous Thromboembolism",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pradaxa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Dabigatran Etexilate Accord (dabigatran etexilate mesilate) – Authorised",
+          "indication": "Prevention of venous thromboembolic events",
+          "summary": "EMA status: Authorised. MA date: 2023-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dabigatran-etexilate-accord"
+        }
+      ]
+    },
+    {
+      "id": "sub-ranibizumab",
+      "drug_name": "Lucentis",
+      "active_substance": "ranibizumab",
+      "atc_code": "S01LA04",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-04",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Lucentis (ranibizumab) – Authorised",
+          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
+          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Byooviz (ranibizumab) – Authorised",
+          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ximluci (ranibizumab) – Authorised",
+          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Susvimo (ranibizumab) – Authorised",
+          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-31",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rimmyrah (ranibizumab) – Authorised",
+          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        }
+      ]
+    },
+    {
+      "id": "sub-corifollitropin-alfa",
+      "drug_name": "Elonva",
+      "active_substance": "corifollitropin alfa",
+      "atc_code": "G03GA09",
+      "therapeutic_area": "Sex hormones and modulators of the genital system",
+      "latest_date": "2026-12-04",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Elonva (corifollitropin alfa) – Authorised",
+          "indication": "Controlled Ovarian Stimulation (COS) in combination with a GnRH antagonist for the development of multiple follicles in women participating in an Assisted Reproductive Technology (ART) program. Elonva is indicated for the treatment of adolescent males (14 to less than 18 years and older) with hypogonadotropic hypogonadism, in combination with human Chorionic Gonadotropin (hCG).",
+          "summary": "EMA status: Authorised. MA date: 2010-01-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elonva"
+        }
+      ]
+    },
+    {
+      "id": "sub-zuranolone",
+      "drug_name": "Zurzuvae",
+      "active_substance": "zuranolone",
+      "atc_code": "N06A",
+      "therapeutic_area": "Psychoanaleptics",
+      "latest_date": "2026-12-04",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Zurzuvae (zuranolone) – Authorised",
+          "indication": "Zurzuvae is indicated for the treatment of postpartum depression (PPD) in adults following childbirth (see section 5.1).&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-12-04.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zurzuvae"
         }
       ]
     },
@@ -2684,16 +2974,6 @@
           "indication": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
           "summary": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-03-02-sensura-mio-2-delspase-sluten-i-atta-olika-utforanden-ingar-i-lakemedelsformanerna.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-04",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Sensura Mio 1-dels Convex sluten stomipåse ingår i läkemedelsförmånerna",
-          "indication": "TLV bedömer att förutsättningarna för subvention är uppfyllda. Sensura Mio 1-dels Convex sluten stomipåse med uppklippbart respektive förstansat hål ingår i läkemedelsförmånerna från och med den 17 december 2025.",
-          "summary": "TLV bedömer att förutsättningarna för subvention är uppfyllda. Sensura Mio 1-dels Convex sluten stomipåse med uppklippbart respektive förstansat hål ingår i läkemedelsförmånerna från och med den 17 december 2025.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-04-sensura-mio-1-dels-convex-sluten-stomipase-ingar-i-lakemedelsformanerna.html"
         }
       ]
     },
@@ -5489,50 +5769,6 @@
           "indication": "Chronic lymphocytic leukaemia (CLL)&nbsp;Gazyvaro in combination with chlorambucil is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL) and with comorbidities making them unsuitable for full-dose fludarabine based therapy.&nbsp;&nbsp;Follicular Lymphoma (FL)&nbsp;&nbsp;Gazyvaro in combination with chemotherapy, followed by Gazyvaro maintenance therapy in patients achieving a response, is indicated for the treatment of patients with previously untreated advanced follicular lymphoma.&nbsp;&nbsp;&nbsp;Gazyvaro in combination with bendamust",
           "summary": "EMA status: Authorised. MA date: 2014-07-22.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro"
-        }
-      ]
-    },
-    {
-      "id": "sub-lenacapavir-sodium",
-      "drug_name": "Sunlenca",
-      "active_substance": "lenacapavir sodium",
-      "atc_code": "J05AX",
-      "therapeutic_area": "HIV Infections",
-      "latest_date": "2026-11-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sunlenca (lenacapavir sodium) – Positive",
-          "indication": "HIV Infections",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yeytuo (lenacapavir sodium) – Authorised",
-          "indication": "Yeytuo tablet is indicated in combination with safer sex practices for pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection in adults and adolescents with increased HIV 1 acquisition risk, weighing at least 35 kg for:  oral loading oral bridging  (see sections 4.2, 4.4 and 5.1)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yeytuo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sunlenca (lenacapavir sodium) – Authorised",
-          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
         }
       ]
     },
@@ -8406,50 +8642,6 @@
           "indication": "Takhzyro is indicated for routine prevention of recurrent attacks of hereditary angioedema (HAE) in patients aged 2 years and older.",
           "summary": "EMA status: Authorised. MA date: 2018-11-22.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/takhzyro"
-        }
-      ]
-    },
-    {
-      "id": "sub-dabigatran-etexilate-mesilate",
-      "drug_name": "Pradaxa",
-      "active_substance": "dabigatran etexilate mesilate",
-      "atc_code": "B01AE07",
-      "therapeutic_area": "Antithrombotic agents",
-      "latest_date": "2026-10-28",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pradaxa (dabigatran etexilate mesilate) – Authorised",
-          "indication": "Pradaxa 75 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery.  Pradaxa 110 mg  Primary prevention of venous thromboembolic events in adult patients who have undergone elective total hip replacement surgery or total knee replacement surgery. Prevention of stroke and systemic embolism in adult patients with non-valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischemic attack (TIA); age ≥ 75 years; heart failure (NYHA Class ≥ II); ",
-          "summary": "EMA status: Authorised. MA date: 2008-03-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pradaxa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Pradaxa (dabigatran etexilate mesilate) – Positive",
-          "indication": "Arthroplasty, Replacement;Venous Thromboembolism",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pradaxa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Dabigatran Etexilate Accord (dabigatran etexilate mesilate) – Authorised",
-          "indication": "Prevention of venous thromboembolic events",
-          "summary": "EMA status: Authorised. MA date: 2023-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dabigatran-etexilate-accord"
         }
       ]
     },
@@ -12110,120 +12302,6 @@
           "indication": "Tepmetko&nbsp;as monotherapy is indicated for the treatment of adult patients with advanced non-small cell lung cancer (NSCLC) harbouring alterations leading to mesenchymal-epithelial transition factor gene exon 14 (METex14) skipping, who require systemic therapy following prior treatment with immunotherapy and/or platinum-based chemotherapy.",
           "summary": "EMA status: Authorised. MA date: 2022-02-16.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepmetko"
-        }
-      ]
-    },
-    {
-      "id": "sub-ranibizumab",
-      "drug_name": "Lucentis",
-      "active_substance": "ranibizumab",
-      "atc_code": "S01LA04",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-10-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Lucentis (ranibizumab) – Authorised",
-          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
-          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Byooviz (ranibizumab) – Authorised",
-          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
-          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ximluci (ranibizumab) – Authorised",
-          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Susvimo (ranibizumab) – Authorised",
-          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
-          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-31",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranivisio (ranibizumab) – Authorised",
-          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rimmyrah (ranibizumab) – Authorised",
-          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rexatilux (ranibizumab) – Authorised",
-          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
         }
       ]
     },
@@ -29509,30 +29587,6 @@
           "indication": "Epstein-Barrvirus-positiv post-transplantation lymfoproliferativ sjukdom",
           "summary": "NT-rådet: Bör användas. Epstein-Barrvirus-positiv post-transplantation lymfoproliferativ sjukdom",
           "url": "https://samverkanlakemedel.se/download/18.9bab5ef19ae7d3307c569a/1764922187359/Ebvallo%20vid%20EBV+%20PTLD%202025-12-05.pdf"
-        }
-      ]
-    },
-    {
-      "id": "sub-tasimelteon",
-      "drug_name": "Hetlioz",
-      "active_substance": "tasimelteon",
-      "atc_code": "N05CH",
-      "therapeutic_area": "Psycholeptics",
-      "latest_date": "2025-12-04",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Hetlioz (tasimelteon) – Authorised",
-          "indication": "Hetlioz is indicated for the treatment of Non-24-Hour Sleep-Wake Disorder (Non-24) in totally blind adults.",
-          "summary": "EMA status: Authorised. MA date: 2015-07-03.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hetlioz"
         }
       ]
     }
