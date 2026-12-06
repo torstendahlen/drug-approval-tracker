@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T15:58:34Z",
+  "generated_at": "2026-12-06T00:39:57Z",
   "counts": {
-    "total": 1019,
-    "ema": 846,
+    "total": 1017,
+    "ema": 845,
     "tlv": 149,
-    "nt_radet": 51
+    "nt_radet": 49
   },
   "drugs": [
     {
@@ -14661,8 +14661,7 @@
       "latest_date": "2026-09-11",
       "latest_update_type": "new_indication",
       "sources_present": [
-        "EMA",
-        "NT_RADET"
+        "EMA"
       ],
       "events": [
         {
@@ -14674,16 +14673,6 @@
           "indication": "Vyloy, in combination with fluoropyrimidine- and platinum-containing chemotherapy, is indicated for the first line treatment of adult patients with locally advanced unresectable or metastatic HER2 negative gastric or gastro-oesophageal junction (GEJ) adenocarcinoma whose tumours are Claudin (CLDN) 18.2 positive (see section 4.2).",
           "summary": "EMA status: Authorised. MA date: 2024-09-19.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyloy"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2025-12-05",
-          "update_type": "new_drug",
-          "status": "Kan användas",
-          "title": "Vyloy – Kan användas",
-          "indication": "ventrikelcancer",
-          "summary": "NT-rådet: Kan användas. ventrikelcancer",
-          "url": "https://samverkanlakemedel.se/download/18.9bab5ef19ae7d3307c56c2/1764923040746/Vyloy%20vid%20mags%C3%A4ckscancer%202025-12-05.pdf"
         }
       ]
     },
@@ -29437,26 +29426,6 @@
           "indication": "Eucreas is indicated as an adjunct to diet and exercise to improve glycaemic control in adults with type 2 diabetes mellitus:  in patients who are inadequately controlled with metformin hydrochloride alone. in patients who are already being treated with the combination of vildagliptin and metformin hydrochloride, as separate tablets. in combination with other medicinal products for the treatment of diabetes, including insulin, when these do not provide adequate glycaemic control",
           "summary": "EMA status: Authorised. MA date: 2007-11-14.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eucreas"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Icandra (previously Vildagliptin / metformin hydrochloride Novartis) (vildagliptin;metformin hydrochloride) – Authorised",
-          "indication": "Icandra is indicated as an adjunct to diet and exercise to improve glycaemic control in adults with type 2 diabetes mellitus:  in patients who are inadequately controlled with metformin hydrochloride alone. in patients who are already being treated with the combination of vildagliptin and metformin hydrochloride, as separate tablets. in combination with other medicinal products for the treatment of diabetes, including insulin, when these do not provide adequate glycaemic control (see sections 4.4, 4.5 and 5.1 for available data on different combinations).",
-          "summary": "EMA status: Authorised. MA date: 2008-11-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/icandra"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zomarist (vildagliptin;metformin hydrochloride) – Authorised",
-          "indication": "Zomarist is indicated as an adjunct to diet and exercise to improve glycaemic control in adults with type 2 diabetes mellitus:  in patients who are inadequately controlled with metformin hydrochloride alone. in patients who are already being treated with the combination of vildagliptin and metformin hydrochloride, as separate tablets. in combination with other medicinal products for the treatment of diabetes, including insulin, when these do not provide adequate.",
-          "summary": "EMA status: Authorised. MA date: 2008-11-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zomarist"
         }
       ]
     },
@@ -29539,54 +29508,6 @@
           "indication": "Vortex med mask är andningsbehållare med tillhörande ansiktsmask avsedda att användas tillsammans med läkemedelssprayer för att behandla de nedre luftvägarna. TLV bedömer att förutsättningarna för subvention är uppfyllda. Vortex med mask ingår i läkemedelsförmånerna från och med den 17 december 2025.",
           "summary": "Vortex med mask är andningsbehållare med tillhörande ansiktsmask avsedda att användas tillsammans med läkemedelssprayer för att behandla de nedre luftvägarna. TLV bedömer att förutsättningarna för subvention är uppfyllda. Vortex med mask ingår i läkemedelsförmånerna från och med den 17 december 2025.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-08-vortex-med-babymask-vortex-med-barnmask-och-vortex-med-vuxenmask-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-glycerol-phenylbutyrate",
-      "drug_name": "Ravicti",
-      "active_substance": "glycerol phenylbutyrate",
-      "atc_code": "A16AX09",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2025-12-05",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ravicti (glycerol phenylbutyrate) – Authorised",
-          "indication": "Ravicti is indicated for use as adjunctive therapy for chronic management of patients&nbsp;with urea cycle disorders (UCDs) including deficiencies of carbamoyl phosphate-synthase-I (CPS), ornithine carbamoyltransferase (OTC), argininosuccinate synthetase (ASS), argininosuccinate lyase (ASL), arginase I (ARG) and ornithine translocase deficiency hyperornithinaemia-hyperammonaemia homocitrullinuria syndrome (HHH) who cannot be managed by dietary protein restriction and/or amino acid supplementation alone. Ravicti must be used with dietary protein restriction and, in some cases, dietary supplemen",
-          "summary": "EMA status: Authorised. MA date: 2015-11-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ravicti"
-        }
-      ]
-    },
-    {
-      "id": "sub-tabelekleucel",
-      "drug_name": "Ebvallo",
-      "active_substance": "tabelekleucel",
-      "atc_code": "L01XL09",
-      "therapeutic_area": "Antineoplastic & immunomodulating",
-      "latest_date": "2025-12-05",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2025-12-05",
-          "update_type": "new_drug",
-          "status": "Bör användas",
-          "title": "Ebvallo – Bör användas",
-          "indication": "Epstein-Barrvirus-positiv post-transplantation lymfoproliferativ sjukdom",
-          "summary": "NT-rådet: Bör användas. Epstein-Barrvirus-positiv post-transplantation lymfoproliferativ sjukdom",
-          "url": "https://samverkanlakemedel.se/download/18.9bab5ef19ae7d3307c569a/1764922187359/Ebvallo%20vid%20EBV+%20PTLD%202025-12-05.pdf"
         }
       ]
     }
