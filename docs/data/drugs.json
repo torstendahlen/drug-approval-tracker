@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-07T00:45:57Z",
+  "generated_at": "2026-12-07T20:18:47Z",
   "counts": {
-    "total": 1017,
-    "ema": 845,
+    "total": 1018,
+    "ema": 846,
     "tlv": 149,
     "nt_radet": 49
   },
   "drugs": [
+    {
+      "id": "sub-gefurulimab",
+      "drug_name": "Klygefa",
+      "active_substance": "gefurulimab",
+      "atc_code": "L04AJ12",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-07",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-07",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Klygefa (gefurulimab) – Authorised",
+          "indication": "Treatment of adult patients with generalised myasthemia gravis (gMG)",
+          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/klygefa"
+        }
+      ]
+    },
     {
       "id": "name-novalife",
       "drug_name": "NovaLife",
