@@ -1,12 +1,815 @@
 {
-  "generated_at": "2026-12-07T20:18:47Z",
+  "generated_at": "2026-12-08T19:10:12Z",
   "counts": {
-    "total": 1018,
-    "ema": 846,
+    "total": 1020,
+    "ema": 848,
     "tlv": 149,
     "nt_radet": 49
   },
   "drugs": [
+    {
+      "id": "sub-aflibercept",
+      "drug_name": "Mynzepli",
+      "active_substance": "aflibercept",
+      "atc_code": "S01LA05",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Opuviz (aflibercept) – Authorised",
+          "indication": "Opuviz is indicated for adults for the treatment of:  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) visual impairment due to diabetic macular oedema (DME) visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-11-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opuviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mynzepli (aflibercept) – Authorised",
+          "indication": "Mynzepli is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO),- visual impairment due to diabetic macular oedema (DME),- visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
+          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mynzepli"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eydenzelt (aflibercept) – Authorised",
+          "indication": "Eydenzelt is indicated for adults for the treatment of:  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eydenzelt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ahzantive (aflibercept) – Authorised",
+          "indication": "Ahzantive is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-01-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ahzantive"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Baiama (aflibercept) – Authorised",
+          "indication": "Baiama is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-01-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baiama"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Afqlir (aflibercept) – Authorised",
+          "indication": "Afqlir is indicated for adults for the treatment of • neovascular (wet) age-related macular degeneration (AMD) • visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • visual impairment due to diabetic macular oedema (DME) • visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-11-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afqlir"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Opuviz (aflibercept) – Authorised",
+          "indication": "Opuviz is indicated for adults for the treatment of:  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) visual impairment due to diabetic macular oedema (DME) visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-11-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opuviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yesafili (aflibercept) – Authorised",
+          "indication": "Yesafili is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2023-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesafili"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vgenfli (aflibercept) – Authorised",
+          "indication": "Vgenfli is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO),- visual impairment due to diabetic macular oedema (DME),- visual impairment due to myopic choroidal neovascularisation (myopic CNV).",
+          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vgenfli"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Pavblu (aflibercept) – Authorised",
+          "indication": "Pavblu is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD)&nbsp;(see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)&nbsp;(see section 5.1), visual impairment due to diabetic macular oedema (DME)&nbsp;(see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV)&nbsp;(see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2026-10-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pavblu"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eyluxvi (aflibercept) – Authorised",
+          "indication": "Eyluxvi is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD) (see section 5.1),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1),- visual impairment due to diabetic macular oedema (DME) (see section 5.1),- visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eyluxvi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eylea (aflibercept) – Authorised",
+          "indication": "Eylea 114.3 mg/ml solution for injection and Eylea 114.3 mg/ml solution for injection in pre-filled syringe Eylea is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to diabetic macular oedema (DME) visual impairment due to macular oedema secondary to retinal vein occlusion (branch, central and hemiretinal RVO)  Eylea 40&nbsp;mg/mL&nbsp;solution for injection in pre-filled syringe Eylea is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to macular o",
+          "summary": "EMA status: Authorised. MA date: 2012-11-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eylea"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eiyzey (aflibercept) – Authorised",
+          "indication": "Eiyzey is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD) (see section 5.1),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1),- visual impairment due to diabetic macular oedema (DME) (see section 5.1),- visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1)s.",
+          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eiyzey"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Afiveg (aflibercept) – Authorised",
+          "indication": "Afiveg is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afiveg"
+        }
+      ]
+    },
+    {
+      "id": "name-beg-rda",
+      "drug_name": "Begärda",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-08",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna november 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-12-08-begarda-uttraden-ur-lakemedelsformanerna-november-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-13",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna oktober 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i oktober 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i oktober 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-11-13-begarda-uttraden-ur-lakemedelsformanerna-oktober-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-10-12",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna september 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i september 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i september 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-10-12-begarda-uttraden-ur-lakemedelsformanerna-september-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-09-08",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna augusti 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i augusti 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i augusti 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-09-08-begarda-uttraden-ur-lakemedelsformanerna-augusti-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-08-13",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna juli 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i juli 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i juli 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-08-13-begarda-uttraden-ur-lakemedelsformanerna-juli-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-07-13",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna juni 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i juni 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i juni 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-07-13-begarda-uttraden-ur-lakemedelsformanerna-juni-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-06-09",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna maj 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i maj 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i maj 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-06-09-begarda-uttraden-ur-lakemedelsformanerna-maj-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-12",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna april 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i april 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i april 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-05-12-begarda-uttraden-ur-lakemedelsformanerna-april-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-04-14",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna mars 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i mars 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i mars 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-04-14-begarda-uttraden-ur-lakemedelsformanerna-mars-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-03-10",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna februari 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i februari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i februari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-03-10-begarda-uttraden-ur-lakemedelsformanerna-februari-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-02-10",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna januari 2026 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i januari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i januari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-02-10-begarda-uttraden-ur-lakemedelsformanerna-januari-2026---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-01-13",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna december 2025 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-01-13-begarda-uttraden-ur-lakemedelsformanerna-december-2025---forbrukningsartiklar.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2025-12-09",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Begärda utträden ur läkemedelsförmånerna november 2025 - förbrukningsartiklar",
+          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2025-12-09-begarda-uttraden-ur-lakemedelsformanerna-november-2025---forbrukningsartiklar.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-osilodrostat-phosphate",
+      "drug_name": "Isturisa",
+      "active_substance": "osilodrostat phosphate",
+      "atc_code": "H02CA02",
+      "therapeutic_area": "Cushing Syndrome",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Isturisa (osilodrostat phosphate) – Authorised",
+          "indication": "Isturisa is indicated for the treatment of endogenous Cushing’s syndrome in adults.",
+          "summary": "EMA status: Authorised. MA date: 2020-01-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/isturisa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Isturisa (osilodrostat phosphate) – Positive",
+          "indication": "Cushing Syndrome",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/isturisa"
+        }
+      ]
+    },
+    {
+      "id": "sub-infliximab",
+      "drug_name": "Flixabi",
+      "active_substance": "infliximab",
+      "atc_code": "L04AB02",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zessly (infliximab) – Authorised",
+          "indication": "Treatment of rheumatoid arthritis, Crohn’s disease, ulcerative colitis, ankylosing spondylitis, psoriatic arthritis and psoriasis.",
+          "summary": "EMA status: Authorised. MA date: 2018-05-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zessly"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Remicade (infliximab) – Authorised",
+          "indication": "Rheumatoid arthritis Remicade, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate; adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X-ray, has been demonstrated. Adult Crohn's disease Remic",
+          "summary": "EMA status: Authorised. MA date: 1999-08-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Flixabi (infliximab) – Authorised",
+          "indication": "Rheumatoid arthritis Flixabi, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate. dult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X-ray, has been demonstrated (see section 5.1). Adult Crohn",
+          "summary": "EMA status: Authorised. MA date: 2016-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flixabi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Remicade (infliximab) – Authorised",
+          "indication": "Rheumatoid arthritis Remicade, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate; adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X-ray, has been demonstrated. Adult Crohn's disease Remic",
+          "summary": "EMA status: Authorised. MA date: 1999-08-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Remsima (infliximab) – Authorised",
+          "indication": "Rheumatoid arthritis Remsima, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease?modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate; adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X?ray, has been demonstrated. Adult Crohn’s disease Remsim",
+          "summary": "EMA status: Authorised. MA date: 2013-09-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remsima"
+        }
+      ]
+    },
+    {
+      "id": "name-uttr-den",
+      "drug_name": "Utträden",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-08",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 januari 2027",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2027",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2027",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-12-08-uttraden-ur-lakemedelsformanerna-den-1-januari-2027.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-09",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 december 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 december 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-11-09-uttraden-ur-lakemedelsformanerna-den-1-december-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-10-08",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 november 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 november 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 november 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-10-08-uttraden-ur-lakemedelsformanerna-den-1-november-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-09-08",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 oktober 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 oktober 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 oktober 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-09-08-uttraden-ur-lakemedelsformanerna-den-1-oktober-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-08-10",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 september 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 september 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 september 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-08-10-uttraden-ur-lakemedelsformanerna-den-1-september-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-07-08",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 augusti 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 augusti 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 augusti 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-07-08-uttraden-ur-lakemedelsformanerna-den-1-augusti-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-06-09",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 juli 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juli 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juli 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-06-09-uttraden-ur-lakemedelsformanerna-den-1-juli-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-05-11",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 juni 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juni 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juni 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-05-11-uttraden-ur-lakemedelsformanerna-den-1-juni-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-04-14",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 maj 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 maj 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 maj 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-04-14-uttraden-ur-lakemedelsformanerna-den-1-maj-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-03-11",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 april 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 april 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 april 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-03-11-uttraden-ur-lakemedelsformanerna-den-1-april-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-02-09",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 mars 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 mars 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 mars 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-02-09-uttraden-ur-lakemedelsformanerna-den-1-mars-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-01-12",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 februari 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 februari 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 februari 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-01-12-uttraden-ur-lakemedelsformanerna-den-1-februari-2026.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2025-12-08",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Utträden ur läkemedelsförmånerna den 1 januari 2026",
+          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
+          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2025-12-08-uttraden-ur-lakemedelsformanerna-den-1-januari-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-rilzabrutinib",
+      "drug_name": "Wayrilz",
+      "active_substance": "rilzabrutinib",
+      "atc_code": "Not yet assigned",
+      "therapeutic_area": "Not assigned yet",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wayrilz (rilzabrutinib) – Authorised",
+          "indication": "Wayrilz is indicated for the treatment of immune thrombocytopenia (ITP) in adult patients who are refractory to other treatments (see section 5.1)",
+          "summary": "EMA status: Authorised. MA date: 2025-12-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wayrilz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wayrilz (rilzabrutinib) – Authorised",
+          "indication": "Wayrilz is indicated for the treatment of immune thrombocytopenia (ITP) in adult patients who are refractory to other treatments (see section 5.1)",
+          "summary": "EMA status: Authorised. MA date: 2025-12-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wayrilz"
+        }
+      ]
+    },
+    {
+      "id": "sub-avelumab",
+      "drug_name": "Bavencio",
+      "active_substance": "avelumab",
+      "atc_code": "L01FF04",
+      "therapeutic_area": "Other antineoplastic agents;Monoclonal antibodies",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bavencio (avelumab) – Authorised",
+          "indication": "Bavencio is indicated as monotherapy for the treatment of adult patients with metastatic Merkel cell carcinoma (MCC). Bavencio in combination with axitinib is indicated for the first-line treatment of adult patients with advanced renal cell carcinoma (RCC). Bavencio is indicated as monotherapy for the first?line maintenance treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC) who are progression-free following platinum?based chemotherapy.",
+          "summary": "EMA status: Authorised. MA date: 2017-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bavencio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bavencio (avelumab) – Authorised",
+          "indication": "Bavencio is indicated as monotherapy for the treatment of adult patients with metastatic Merkel cell carcinoma (MCC). Bavencio in combination with axitinib is indicated for the first-line treatment of adult patients with advanced renal cell carcinoma (RCC). Bavencio is indicated as monotherapy for the first?line maintenance treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC) who are progression-free following platinum?based chemotherapy.",
+          "summary": "EMA status: Authorised. MA date: 2017-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bavencio"
+        }
+      ]
+    },
+    {
+      "id": "sub-single-stranded-5-capped-messenger-rna-produced-using-a-cell-free-in-vitro-transcription-from-the-corresponding-dna-template-encoding-the-n-terminal-domain-and-receptor-binding-domain-of-the-viral-spike-protein-of-sars-cov-2",
+      "drug_name": "mNexspike",
+      "active_substance": "single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2",
+      "atc_code": "J07BN01",
+      "therapeutic_area": "Vaccines",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "mNexspike (single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2) – Authorised",
+          "indication": "mNEXSPIKE is indicated for active immunisation to prevent COVID-19 caused by SARS-CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mnexspike"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "mNexspike (single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2) – Authorised",
+          "indication": "mNEXSPIKE is indicated for active immunisation to prevent COVID-19 caused by SARS-CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mnexspike"
+        }
+      ]
+    },
+    {
+      "id": "sub-gemtuzumab-ozogamicin",
+      "drug_name": "Mylotarg",
+      "active_substance": "gemtuzumab ozogamicin",
+      "atc_code": "",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mylotarg (gemtuzumab ozogamicin) – Authorised",
+          "indication": "Mylotarg is indicated for combination therapy with daunorubicin (DNR) and cytarabine (AraC) for the treatment of patients age 15 years and above with previously untreated, de novo CD33-positive acute myeloid leukaemia (AML), except acute promyelocytic leukaemia (APL).",
+          "summary": "EMA status: Authorised. MA date: 2018-04-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mylotarg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mylotarg (gemtuzumab ozogamicin) – Authorised",
+          "indication": "Mylotarg is indicated for combination therapy with daunorubicin (DNR) and cytarabine (AraC) for the treatment of patients age 15 years and above with previously untreated, de novo CD33-positive acute myeloid leukaemia (AML), except acute promyelocytic leukaemia (APL).",
+          "summary": "EMA status: Authorised. MA date: 2018-04-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mylotarg"
+        }
+      ]
+    },
+    {
+      "id": "sub-atezolizumab",
+      "drug_name": "Tecentriq",
+      "active_substance": "atezolizumab",
+      "atc_code": "L01XC32",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_drug",
+          "status": "Avvakta",
+          "title": "Tecentriq – Avvakta",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        }
+      ]
+    },
+    {
+      "id": "sub-nirmatrelvir-ritonavir",
+      "drug_name": "Paxlovid",
+      "active_substance": "nirmatrelvir;ritonavir",
+      "atc_code": "J05AE30",
+      "therapeutic_area": "COVID-19 virus infection",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Paxlovid (nirmatrelvir;ritonavir) – Authorised",
+          "indication": "Paxlovid is indicated for the treatment of coronavirus disease 2019 (COVID-19) in adults and paediatric patients 6 years of age and older weighing at least 20 kg who do not require supplemental oxygen and who are at increased risk for progressing to severe COVID 19 (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-01-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/paxlovid"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-13",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Paxlovid (nirmatrelvir;ritonavir) – Authorised",
+          "indication": "Paxlovid is indicated for the treatment of coronavirus disease 2019 (COVID-19) in adults and paediatric patients 6 years of age and older weighing at least 20 kg who do not require supplemental oxygen and who are at increased risk for progressing to severe COVID 19 (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-01-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/paxlovid"
+        }
+      ]
+    },
+    {
+      "id": "sub-temsirolimus",
+      "drug_name": "Torisel",
+      "active_substance": "temsirolimus",
+      "atc_code": "L01XE09",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Torisel (temsirolimus) – Authorised",
+          "indication": "Renal-cell carcinoma Torisel is indicated for the first-line treatment of adult patients with advanced renal-cell carcinoma (RCC) who have at least three of six prognostic risk factors. Mantle-cell lymphoma Torisel is indicated for the treatment of adult patients with relapsed and / or refractory mantle-cell lymphoma (MCL).",
+          "summary": "EMA status: Authorised. MA date: 2007-11-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/torisel"
+        }
+      ]
+    },
+    {
+      "id": "sub-verteporfin",
+      "drug_name": "Visudyne",
+      "active_substance": "verteporfin",
+      "atc_code": "S01LA01",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-08",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Visudyne (verteporfin) – Authorised",
+          "indication": "Visudyne is indicated for the treatment of:  adults with exudative (wet) age-related macular degeneration (AMD) with predominantly classic subfoveal choroidal neovascularisation (CNV) or; adults with subfoveal choroidal neovascularisation secondary to pathological myopia.",
+          "summary": "EMA status: Authorised. MA date: 2000-07-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/visudyne"
+        }
+      ]
+    },
     {
       "id": "sub-gefurulimab",
       "drug_name": "Klygefa",
@@ -3511,150 +4314,6 @@
       ]
     },
     {
-      "id": "sub-aflibercept",
-      "drug_name": "Mynzepli",
-      "active_substance": "aflibercept",
-      "atc_code": "S01LA05",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-11-24",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Mynzepli (aflibercept) – Authorised",
-          "indication": "Mynzepli is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO),- visual impairment due to diabetic macular oedema (DME),- visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
-          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mynzepli"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eydenzelt (aflibercept) – Authorised",
-          "indication": "Eydenzelt is indicated for adults for the treatment of:  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eydenzelt"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ahzantive (aflibercept) – Authorised",
-          "indication": "Ahzantive is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-01-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ahzantive"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Baiama (aflibercept) – Authorised",
-          "indication": "Baiama is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-01-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baiama"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Afqlir (aflibercept) – Authorised",
-          "indication": "Afqlir is indicated for adults for the treatment of • neovascular (wet) age-related macular degeneration (AMD) • visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • visual impairment due to diabetic macular oedema (DME) • visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-11-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afqlir"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Opuviz (aflibercept) – Authorised",
-          "indication": "Opuviz is indicated for adults for the treatment of:  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) visual impairment due to diabetic macular oedema (DME) visual impairment due to myopic choroidal neovascularisation (myopic CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-11-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opuviz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yesafili (aflibercept) – Authorised",
-          "indication": "Yesafili is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2023-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesafili"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vgenfli (aflibercept) – Authorised",
-          "indication": "Vgenfli is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO),- visual impairment due to diabetic macular oedema (DME),- visual impairment due to myopic choroidal neovascularisation (myopic CNV).",
-          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vgenfli"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_drug",
-          "status": "Authorised",
-          "title": "Pavblu (aflibercept) – Authorised",
-          "indication": "Pavblu is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD)&nbsp;(see section 5.1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)&nbsp;(see section 5.1), visual impairment due to diabetic macular oedema (DME)&nbsp;(see section 5.1), visual impairment due to myopic choroidal neovascularisation (myopic CNV)&nbsp;(see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2026-10-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pavblu"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eyluxvi (aflibercept) – Authorised",
-          "indication": "Eyluxvi is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD) (see section 5.1),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1),- visual impairment due to diabetic macular oedema (DME) (see section 5.1),- visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eyluxvi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eylea (aflibercept) – Authorised",
-          "indication": "Eylea 114.3 mg/ml solution for injection and Eylea 114.3 mg/ml solution for injection in pre-filled syringe Eylea is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to diabetic macular oedema (DME) visual impairment due to macular oedema secondary to retinal vein occlusion (branch, central and hemiretinal RVO)  Eylea 40&nbsp;mg/mL&nbsp;solution for injection in pre-filled syringe Eylea is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) visual impairment due to macular o",
-          "summary": "EMA status: Authorised. MA date: 2012-11-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eylea"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eiyzey (aflibercept) – Authorised",
-          "indication": "Eiyzey is indicated for adults for the treatment of- neovascular (wet) age-related macular degeneration (AMD) (see section 5.1),- visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1),- visual impairment due to diabetic macular oedema (DME) (see section 5.1),- visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1)s.",
-          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eiyzey"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Afiveg (aflibercept) – Authorised",
-          "indication": "Afiveg is indicated for adults for the treatment of  neovascular (wet) age-related macular degeneration (AMD) (see section 1), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) (see section 5.1), visual impairment due to diabetic macular oedema (DME) (see section1), visual impairment due to myopic choroidal neovascularisation (myopic CNV) (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/afiveg"
-        }
-      ]
-    },
-    {
       "id": "name-filspari",
       "drug_name": "Filspari",
       "active_substance": "",
@@ -5469,140 +6128,6 @@
       ]
     },
     {
-      "id": "name-beg-rda",
-      "drug_name": "Begärda",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-11-13",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-11-13",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna oktober 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i oktober 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i oktober 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-11-13-begarda-uttraden-ur-lakemedelsformanerna-oktober-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-10-12",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna september 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i september 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i september 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-10-12-begarda-uttraden-ur-lakemedelsformanerna-september-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-09-08",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna augusti 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i augusti 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i augusti 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-09-08-begarda-uttraden-ur-lakemedelsformanerna-augusti-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-08-13",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna juli 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i juli 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i juli 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-08-13-begarda-uttraden-ur-lakemedelsformanerna-juli-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-07-13",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna juni 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i juni 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i juni 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-07-13-begarda-uttraden-ur-lakemedelsformanerna-juni-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-06-09",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna maj 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i maj 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i maj 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-06-09-begarda-uttraden-ur-lakemedelsformanerna-maj-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-12",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna april 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i april 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i april 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-05-12-begarda-uttraden-ur-lakemedelsformanerna-april-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-04-14",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna mars 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i mars 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i mars 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-04-14-begarda-uttraden-ur-lakemedelsformanerna-mars-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-03-10",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna februari 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i februari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i februari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-03-10-begarda-uttraden-ur-lakemedelsformanerna-februari-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-02-10",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna januari 2026 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i januari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i januari 2026. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-02-10-begarda-uttraden-ur-lakemedelsformanerna-januari-2026---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-01-13",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna december 2025 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-01-13-begarda-uttraden-ur-lakemedelsformanerna-december-2025---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-09",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna november 2025 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2025-12-09-begarda-uttraden-ur-lakemedelsformanerna-november-2025---forbrukningsartiklar.html"
-        }
-      ]
-    },
-    {
       "id": "sub-rituximab",
       "drug_name": "Riximyo",
       "active_substance": "rituximab",
@@ -5977,30 +6502,6 @@
           "indication": "Enflonsia is indicated for the prevention of respiratory syncytial virus (RSV) lower respiratory tract disease in neonates and infants during their first RSV season.Enflonsia should be used in accordance with official recommendations.",
           "summary": "EMA status: Authorised. MA date: 2026-04-15.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enflonsia"
-        }
-      ]
-    },
-    {
-      "id": "sub-osilodrostat-phosphate",
-      "drug_name": "Isturisa",
-      "active_substance": "osilodrostat phosphate",
-      "atc_code": "H02CA02",
-      "therapeutic_area": "Cushing Syndrome",
-      "latest_date": "2026-11-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Isturisa (osilodrostat phosphate) – Positive",
-          "indication": "Cushing Syndrome",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/isturisa"
         }
       ]
     },
@@ -6473,50 +6974,6 @@
           "indication": "Myclausen is indicated in combination with ciclosporin and corticosteroids for the prophylaxis of acute transplant rejection in patients receiving allogeneic renal, cardiac or hepatic transplants.",
           "summary": "EMA status: Authorised. MA date: 2010-10-07.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/myclausen"
-        }
-      ]
-    },
-    {
-      "id": "sub-infliximab",
-      "drug_name": "Flixabi",
-      "active_substance": "infliximab",
-      "atc_code": "L04AB02",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-11-11",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Flixabi (infliximab) – Authorised",
-          "indication": "Rheumatoid arthritis Flixabi, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate. dult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X-ray, has been demonstrated (see section 5.1). Adult Crohn",
-          "summary": "EMA status: Authorised. MA date: 2016-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flixabi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Remicade (infliximab) – Authorised",
-          "indication": "Rheumatoid arthritis Remicade, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease-modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate; adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X-ray, has been demonstrated. Adult Crohn's disease Remic",
-          "summary": "EMA status: Authorised. MA date: 1999-08-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Remsima (infliximab) – Authorised",
-          "indication": "Rheumatoid arthritis Remsima, in combination with methotrexate, is indicated for the reduction of signs and symptoms as well as the improvement in physical function in:  adult patients with active disease when the response to disease?modifying antirheumatic drugs (DMARDs), including methotrexate, has been inadequate; adult patients with severe, active and progressive disease not previously treated with methotrexate or other DMARDs.  In these patient populations, a reduction in the rate of the progression of joint damage, as measured by X?ray, has been demonstrated. Adult Crohn’s disease Remsim",
-          "summary": "EMA status: Authorised. MA date: 2013-09-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remsima"
         }
       ]
     },
@@ -7373,140 +7830,6 @@
       ]
     },
     {
-      "id": "name-uttr-den",
-      "drug_name": "Utträden",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-11-09",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-11-09",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 december 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 december 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-11-09-uttraden-ur-lakemedelsformanerna-den-1-december-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-10-08",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 november 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 november 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 november 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-10-08-uttraden-ur-lakemedelsformanerna-den-1-november-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-09-08",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 oktober 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 oktober 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 oktober 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-09-08-uttraden-ur-lakemedelsformanerna-den-1-oktober-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-08-10",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 september 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 september 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 september 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-08-10-uttraden-ur-lakemedelsformanerna-den-1-september-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-07-08",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 augusti 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 augusti 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 augusti 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-07-08-uttraden-ur-lakemedelsformanerna-den-1-augusti-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-06-09",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 juli 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juli 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juli 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-06-09-uttraden-ur-lakemedelsformanerna-den-1-juli-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-05-11",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 juni 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juni 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 juni 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-05-11-uttraden-ur-lakemedelsformanerna-den-1-juni-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-04-14",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 maj 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 maj 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 maj 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-04-14-uttraden-ur-lakemedelsformanerna-den-1-maj-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-03-11",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 april 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 april 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 april 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-03-11-uttraden-ur-lakemedelsformanerna-den-1-april-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-02-09",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 mars 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 mars 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 mars 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-02-09-uttraden-ur-lakemedelsformanerna-den-1-mars-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-01-12",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 februari 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 februari 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 februari 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2026-01-12-uttraden-ur-lakemedelsformanerna-den-1-februari-2026.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-08",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Utträden ur läkemedelsförmånerna den 1 januari 2026",
-          "indication": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
-          "summary": "På denna sida finns en nedladdningsbar fil med sammanställning över de läkemedel i olika förpackningsstorlekar som på företagens egen begäran utträder ur läkemedelsförmånerna från 1 januari 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begarda-uttraden-ur-lakemedelsformanerna-lakemedel/arkiv/2025-12-08-uttraden-ur-lakemedelsformanerna-den-1-januari-2026.html"
-        }
-      ]
-    },
-    {
       "id": "name-dupixent",
       "drug_name": "Dupixent",
       "active_substance": "",
@@ -7838,30 +8161,6 @@
           "indication": "Vabysmo is indicated for the treatment of adult patients with:  neovascular (wet) age-related macular degeneration (nAMD), visual impairment due to diabetic macular oedema (DME), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO).",
           "summary": "EMA status: Authorised. MA date: 2022-09-15.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo"
-        }
-      ]
-    },
-    {
-      "id": "sub-rilzabrutinib",
-      "drug_name": "Wayrilz",
-      "active_substance": "rilzabrutinib",
-      "atc_code": "Not yet assigned",
-      "therapeutic_area": "Not assigned yet",
-      "latest_date": "2026-11-05",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Wayrilz (rilzabrutinib) – Authorised",
-          "indication": "Wayrilz is indicated for the treatment of immune thrombocytopenia (ITP) in adult patients who are refractory to other treatments (see section 5.1)",
-          "summary": "EMA status: Authorised. MA date: 2025-12-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wayrilz"
         }
       ]
     },
@@ -9438,30 +9737,6 @@
       ]
     },
     {
-      "id": "sub-avelumab",
-      "drug_name": "Bavencio",
-      "active_substance": "avelumab",
-      "atc_code": "L01FF04",
-      "therapeutic_area": "Other antineoplastic agents;Monoclonal antibodies",
-      "latest_date": "2026-10-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bavencio (avelumab) – Authorised",
-          "indication": "Bavencio is indicated as monotherapy for the treatment of adult patients with metastatic Merkel cell carcinoma (MCC). Bavencio in combination with axitinib is indicated for the first-line treatment of adult patients with advanced renal cell carcinoma (RCC). Bavencio is indicated as monotherapy for the first?line maintenance treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC) who are progression-free following platinum?based chemotherapy.",
-          "summary": "EMA status: Authorised. MA date: 2017-09-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bavencio"
-        }
-      ]
-    },
-    {
       "id": "name-ondibta",
       "drug_name": "Ondibta",
       "active_substance": "",
@@ -10649,30 +10924,6 @@
       ]
     },
     {
-      "id": "sub-single-stranded-5-capped-messenger-rna-produced-using-a-cell-free-in-vitro-transcription-from-the-corresponding-dna-template-encoding-the-n-terminal-domain-and-receptor-binding-domain-of-the-viral-spike-protein-of-sars-cov-2",
-      "drug_name": "mNexspike",
-      "active_substance": "single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2",
-      "atc_code": "J07BN01",
-      "therapeutic_area": "Vaccines",
-      "latest_date": "2026-10-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "mNexspike (single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2) – Authorised",
-          "indication": "mNEXSPIKE is indicated for active immunisation to prevent COVID-19 caused by SARS-CoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mnexspike"
-        }
-      ]
-    },
-    {
       "id": "sub-cholic-acid",
       "drug_name": "Orphacol",
       "active_substance": "cholic acid",
@@ -11117,30 +11368,6 @@
           "indication": "Treatment and prophylaxis of bleeding in patients with haemophilia B (congenital factor IX deficiency).",
           "summary": "EMA status: Authorised. MA date: 2016-05-11.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/idelvion"
-        }
-      ]
-    },
-    {
-      "id": "sub-gemtuzumab-ozogamicin",
-      "drug_name": "Mylotarg",
-      "active_substance": "gemtuzumab ozogamicin",
-      "atc_code": "",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-10-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Mylotarg (gemtuzumab ozogamicin) – Authorised",
-          "indication": "Mylotarg is indicated for combination therapy with daunorubicin (DNR) and cytarabine (AraC) for the treatment of patients age 15 years and above with previously untreated, de novo CD33-positive acute myeloid leukaemia (AML), except acute promyelocytic leukaemia (APL).",
-          "summary": "EMA status: Authorised. MA date: 2018-04-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mylotarg"
         }
       ]
     },
@@ -15720,41 +15947,6 @@
       ]
     },
     {
-      "id": "sub-atezolizumab",
-      "drug_name": "Tecentriq",
-      "active_substance": "atezolizumab",
-      "atc_code": "L01XC32",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-08-27",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_drug",
-          "status": "Avvakta",
-          "title": "Tecentriq – Avvakta",
-          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tecentriq (atezolizumab) – Authorised",
-          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
-          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
-        }
-      ]
-    },
-    {
       "id": "sub-tarlatamab",
       "drug_name": "Imdylltra",
       "active_substance": "tarlatamab",
@@ -19037,30 +19229,6 @@
           "indication": "In the management of refractory oedema associated with congestive cardiac failure; hepatic cirrhosis with ascites and oedema, malignant ascites, nephrotic syndrome, diagnosis and treatment of primary aldosteronism, essential hypertension. Neonates, children and adolescents should only be treated under guidance of a paediatric specialist (see sections 5.1 and 5.2).",
           "summary": "EMA status: Authorised. MA date: 2023-05-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qaialdo"
-        }
-      ]
-    },
-    {
-      "id": "sub-nirmatrelvir-ritonavir",
-      "drug_name": "Paxlovid",
-      "active_substance": "nirmatrelvir;ritonavir",
-      "atc_code": "J05AE30",
-      "therapeutic_area": "COVID-19 virus infection",
-      "latest_date": "2026-07-13",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-13",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Paxlovid (nirmatrelvir;ritonavir) – Authorised",
-          "indication": "Paxlovid is indicated for the treatment of coronavirus disease 2019 (COVID-19) in adults and paediatric patients 6 years of age and older weighing at least 20 kg who do not require supplemental oxygen and who are at increased risk for progressing to severe COVID 19 (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2022-01-28.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/paxlovid"
         }
       ]
     },
