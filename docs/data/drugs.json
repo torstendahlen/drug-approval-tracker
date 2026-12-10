@@ -1,12 +1,238 @@
 {
-  "generated_at": "2026-12-09T21:51:48Z",
+  "generated_at": "2026-12-10T23:38:31Z",
   "counts": {
-    "total": 1014,
-    "ema": 845,
+    "total": 1012,
+    "ema": 843,
     "tlv": 146,
     "nt_radet": 49
   },
   "drugs": [
+    {
+      "id": "sub-ranibizumab",
+      "drug_name": "Lucentis",
+      "active_substance": "ranibizumab",
+      "atc_code": "S01LA04",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fovlussea (ranibizumab) – Authorised",
+          "indication": "Fovlussea is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-12-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Lucentis (ranibizumab) – Authorised",
+          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
+          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Byooviz (ranibizumab) – Authorised",
+          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ximluci (ranibizumab) – Authorised",
+          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Susvimo (ranibizumab) – Authorised",
+          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-31",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rimmyrah (ranibizumab) – Authorised",
+          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        }
+      ]
+    },
+    {
+      "id": "sub-lanadelumab",
+      "drug_name": "Takhzyro",
+      "active_substance": "lanadelumab",
+      "atc_code": "B06AC05",
+      "therapeutic_area": "Other hematological agents",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Takhzyro (lanadelumab) – Authorised",
+          "indication": "Takhzyro is indicated for routine prevention of recurrent attacks of hereditary angioedema (HAE) in patients aged 2 years and older.",
+          "summary": "EMA status: Authorised. MA date: 2018-11-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/takhzyro"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Takhzyro (lanadelumab) – Authorised",
+          "indication": "Takhzyro is indicated for routine prevention of recurrent attacks of hereditary angioedema (HAE) in patients aged 2 years and older.",
+          "summary": "EMA status: Authorised. MA date: 2018-11-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/takhzyro"
+        }
+      ]
+    },
+    {
+      "id": "sub-obicetrapib-hemicalcium",
+      "drug_name": "Ubeslo",
+      "active_substance": "obicetrapib hemicalcium",
+      "atc_code": "C10AX22",
+      "therapeutic_area": "Lipid modifying agents",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ubeslo (obicetrapib hemicalcium) – Authorised",
+          "indication": "Ubeslo is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non familial) or mixed dyslipidaemia, as an adjunct to diet:  in combination with a statin or statin with other lipid lowering therapies in patients unable to reach low density lipoprotein cholesterol (LDL C) goals with the maximum tolerated dose of a statin or, alone or in combination with other lipid-lowering therapies in patients who are statin intolerant, or for whom a statin is contraindicated.",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo"
+        }
+      ]
+    },
+    {
+      "id": "sub-ezetimibe-obicetrapib-hemicalcium",
+      "drug_name": "Evlarco",
+      "active_substance": "ezetimibe;obicetrapib hemicalcium",
+      "atc_code": "C10BA17",
+      "therapeutic_area": "Lipid modifying agents",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Evlarco (ezetimibe;obicetrapib hemicalcium) – Authorised",
+          "indication": "Evlarco is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non familial) or mixed dyslipidaemia, as an adjunct to diet:  in combination with a statin in patients unable to reach low density lipoprotein cholesterol (LDL C) goals with the maximum tolerated dose of a statin in addition to ezetimibe or, alone in patients who are either statin intolerant or for whom a statin is contraindicated and are unable to reach LDL-C goals with ezetimibe alone or, in patients already being treated with the combination of obicetrapib and ezetimibe as separate tablets with or w",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco"
+        }
+      ]
+    },
     {
       "id": "sub-ustekinumab",
       "drug_name": "Yesintek",
@@ -660,16 +886,6 @@
           "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
           "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i december 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2026-01-13-begarda-uttraden-ur-lakemedelsformanerna-december-2025---forbrukningsartiklar.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-09",
-          "update_type": "other",
-          "status": "Avslag / Ej subvention",
-          "title": "Begärda utträden ur läkemedelsförmånerna november 2025 - förbrukningsartiklar",
-          "indication": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "summary": "Här presenteras de beslut om begärda utträden som trätt i kraft i november 2025. Begärda utträden är de förbrukningsartiklar som på företagens egen begäran har uteslutits ur läkemedelsförmånerna.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/begarda-uttraden-ur-lakemedelsformanerna-forbrukningsartiklar/arkiv/2025-12-09-begarda-uttraden-ur-lakemedelsformanerna-november-2025---forbrukningsartiklar.html"
         }
       ]
     },
@@ -1463,140 +1679,6 @@
           "indication": "Prevention of venous thromboembolic events",
           "summary": "EMA status: Authorised. MA date: 2023-05-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dabigatran-etexilate-accord"
-        }
-      ]
-    },
-    {
-      "id": "sub-ranibizumab",
-      "drug_name": "Lucentis",
-      "active_substance": "ranibizumab",
-      "atc_code": "S01LA04",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-12-04",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Lucentis (ranibizumab) – Authorised",
-          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
-          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Byooviz (ranibizumab) – Authorised",
-          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
-          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ximluci (ranibizumab) – Authorised",
-          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Susvimo (ranibizumab) – Authorised",
-          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
-          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-31",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranivisio (ranibizumab) – Authorised",
-          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rimmyrah (ranibizumab) – Authorised",
-          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rexatilux (ranibizumab) – Authorised",
-          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
         }
       ]
     },
@@ -4203,16 +4285,6 @@
         {
           "source": "EMA",
           "date": "2026-11-25",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kimmtrak (tebentafusp) – Authorised",
-          "indication": "Kimmtrak is indicated as monotherapy for the treatment of human leukocyte antigen (HLA)-A*02:01-positive adult patients with unresectable or metastatic uveal melanoma.",
-          "summary": "EMA status: Authorised. MA date: 2022-04-01.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kimmtrak"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
           "update_type": "new_indication",
           "status": "Authorised",
           "title": "Kimmtrak (tebentafusp) – Authorised",
@@ -9111,30 +9183,6 @@
           "indication": "Insulin aspart Sanofi is indicated for the treatment of diabetes mellitus in adults, adolescents and children aged 1 year and above.",
           "summary": "EMA status: Authorised. MA date: 2020-06-25.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/insulin-aspart-sanofi"
-        }
-      ]
-    },
-    {
-      "id": "sub-lanadelumab",
-      "drug_name": "Takhzyro",
-      "active_substance": "lanadelumab",
-      "atc_code": "B06AC05",
-      "therapeutic_area": "Other hematological agents",
-      "latest_date": "2026-10-28",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Takhzyro (lanadelumab) – Authorised",
-          "indication": "Takhzyro is indicated for routine prevention of recurrent attacks of hereditary angioedema (HAE) in patients aged 2 years and older.",
-          "summary": "EMA status: Authorised. MA date: 2018-11-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/takhzyro"
         }
       ]
     },
@@ -20196,16 +20244,6 @@
           "indication": "Teriflunomide Accord is indicated for the treatment of adult patients and paediatric patients aged 10 years and older with relapsing remitting multiple sclerosis (MS) (please refer to section 5.1 for important information on the population for which efficacy has been established).",
           "summary": "EMA status: Authorised. MA date: 2022-11-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teriflunomide-accord"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Aubagio (teriflunomide) – Authorised",
-          "indication": "AUBAGIO is indicated for the treatment of adult patients and paediatric patients aged 10 years and older with relapsing remitting multiple sclerosis (MS) (please refer to section 5.1 for important information on the population for which efficacy has been established).",
-          "summary": "EMA status: Authorised. MA date: 2013-08-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aubagio"
         }
       ]
     },
@@ -22540,16 +22578,6 @@
           "indication": "Ucedane is indicated in treatment of:  hyperammonaemia due to N-acetylglutamate synthase primary deficiency; Hyperammonaemia due to isovaleric acidaemia; Hyperammonaemia due to methymalonic acidaemia; Hyperammonaemia due to propionic acidaemia.",
           "summary": "EMA status: Authorised. MA date: 2017-06-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ucedane"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Carbaglu (carglumic acid) – Authorised",
-          "indication": "Carbaglu is indicated in treatment of:  hyperammonaemia due to N-acetylglutamate-synthase primary deficiency; hyperammonaemia due to isovaleric acidaemia; hyperammonaemia due to methymalonic acidaemia; hyperammonaemia due to propionic acidaemia.",
-          "summary": "EMA status: Authorised. MA date: 2003-01-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/carbaglu"
         }
       ]
     },
@@ -24895,16 +24923,6 @@
           "indication": "Levetiracetam Hospira is indicated as monotherapy in the treatment of partial onset seizures with or without secondary generalisation in adults and adolescents from 16 years of age with newly diagnosed epilepsy. Levetiracetam Hospira is indicated as adjunctive therapy  in the treatment of partial onset seizures with or without secondary generalisation in adults, adolescents and children from 4 years of age with epilepsy. in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with Juvenile Myoclonic Epilepsy. in the treatment of primary generalised tonic-clonic se",
           "summary": "EMA status: Authorised. MA date: 2014-01-07.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-hospira"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Levetiracetam Accord (levetiracetam) – Authorised",
-          "indication": "Levetiracetam is indicated as monotherapy in the treatment of partial-onset seizures with or without secondary generalisation in patients from 16 years of age with newly diagnosed epilepsy. Levetiracetam is indicated as adjunctive therapy:  in the treatment of partial-onset seizures with or without secondary generalisation in adults, children and infants from one month of age with epilepsy; in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with juvenile myoclonic epilepsy; in the treatment of primary generalised tonic-clonic seizures in adults and adolescent",
-          "summary": "EMA status: Authorised. MA date: 2011-10-03.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-accord"
         }
       ]
     },
@@ -29490,102 +29508,6 @@
           "indication": "Rizmoic is indicated for the treatment of opioid-induced constipation (OIC) in adult patients who have previously been treated with a laxative.",
           "summary": "EMA status: Authorised. MA date: 2019-02-18.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rizmoic"
-        }
-      ]
-    },
-    {
-      "id": "sub-levodopa",
-      "drug_name": "Inbrija",
-      "active_substance": "levodopa",
-      "atc_code": "N04BA01",
-      "therapeutic_area": "Anti-Parkinson drugs",
-      "latest_date": "2025-12-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Inbrija (levodopa) – Authorised",
-          "indication": "Inbrija is indicated for the intermittent treatment of episodic motor fluctuations (OFF episodes) in adult patients with Parkinson’s disease (PD) treated with a levodopa/dopa-decarboxylase inhibitor.",
-          "summary": "EMA status: Authorised. MA date: 2019-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inbrija"
-        }
-      ]
-    },
-    {
-      "id": "sub-decitabine",
-      "drug_name": "Dacogen",
-      "active_substance": "decitabine",
-      "atc_code": "L01BC08",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2025-12-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Dacogen (decitabine) – Authorised",
-          "indication": "Treatment of adult patients with newly diagnosed de novo or secondary acute myeloid leukaemia (AML), according to the World Health Organization (WHO) classification, who are not candidates for standard induction chemotherapy.",
-          "summary": "EMA status: Authorised. MA date: 2012-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dacogen"
-        }
-      ]
-    },
-    {
-      "id": "sub-emtricitabine-rilpivirine-hydrochloride-tenofovir-disoproxil-fumarate",
-      "drug_name": "Eviplera",
-      "active_substance": "emtricitabine;rilpivirine hydrochloride;tenofovir disoproxil fumarate",
-      "atc_code": "J05AR08",
-      "therapeutic_area": "Antivirals for systemic use",
-      "latest_date": "2025-12-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eviplera (emtricitabine;rilpivirine hydrochloride;tenofovir disoproxil fumarate) – Authorised",
-          "indication": "Eviplera is indicated for the treatment of adults infected with human immunodeficiency virus type 1 (HIV-1) without known mutations associated with resistance to the non-nucleoside reverse transcriptase inhibitor (NNRTI) class, tenofovir or emtricitabine, and with a viral load ? 100,000 HIV-1 RNA copies/mL. As with other antiretroviral medicinal products, genotypic resistance testing and/or historical resistance data should guide the use of Eviplera.",
-          "summary": "EMA status: Authorised. MA date: 2011-11-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eviplera"
-        }
-      ]
-    },
-    {
-      "id": "sub-idecabtagene-vicleucel",
-      "drug_name": "Abecma",
-      "active_substance": "idecabtagene vicleucel",
-      "atc_code": "L01",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2025-12-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Abecma (idecabtagene vicleucel) – Authorised",
-          "indication": "Abecma is indicated for the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior therapies, including an immunomodulatory agent, a proteasome inhibitor and an anti CD38 antibody and have demonstrated disease progression on the last therapy.",
-          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abecma"
         }
       ]
     }
