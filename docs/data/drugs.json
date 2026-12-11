@@ -1,12 +1,264 @@
 {
-  "generated_at": "2026-12-10T23:38:31Z",
+  "generated_at": "2026-12-11T23:59:00Z",
   "counts": {
-    "total": 1012,
-    "ema": 843,
+    "total": 1011,
+    "ema": 842,
     "tlv": 146,
     "nt_radet": 49
   },
   "drugs": [
+    {
+      "id": "sub-ustekinumab",
+      "drug_name": "Yesintek",
+      "active_substance": "ustekinumab",
+      "atc_code": "L04AC05",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imuldosa (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.  Paediatric Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic th",
+          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp;  Paediatric plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or photothera",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yesintek (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yesintek (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usrenty (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usr",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usrenty"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fymskina (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp; Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.&nbsp; Paediatric Crohn's Disease&nbsp; Fymskina is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy. Ulcerative colitis&nbsp; Fymskina is indicated for t",
+          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wezenla (ustekinumab) – Authorised",
+          "indication": "Crohn’s diseaseWezenla is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Pediatric Crohn's diseaseWezenla is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.Plaque psoriasisWeze",
+          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wezenla"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Otulfi (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, and who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA)Otul",
+          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/otulfi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pyzchiva (ustekinumab) – Authorised",
+          "indication": "Crohn’s DiseasePyzchiva is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.Plaque psoriasisPyzchiva is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A) (s",
+          "summary": "EMA status: Authorised. MA date: 2024-04-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pyzchiva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imuldosa (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Paediatric Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy",
+          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stelara (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
+          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usymro (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usym",
+          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usymro"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Uzpruvo (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).Paediatric plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.Psoriatic arthritis (PsA)Uzpruvo,",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/uzpruvo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usgena (ustekinumab) – Authorised",
+          "indication": "Crohn’s Disease  Usgena is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Ulcerative colitis  Usgena is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.  Plaque psoriasis  Usgena is indicated for the treatment of moderate to severe plaque ps",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usgena"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-25",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Stelara (ustekinumab) – Positive",
+          "indication": "Psoriasis;Arthritis, Psoriatic;Crohn Disease;Colitis, Ulcerative",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
+        }
+      ]
+    },
+    {
+      "id": "sub-faricimab",
+      "drug_name": "Vabysmo",
+      "active_substance": "Faricimab",
+      "atc_code": "S01L",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vabysmo (Faricimab) – Authorised",
+          "indication": "Vabysmo is indicated for the treatment of adult patients with:  neovascular (wet) age-related macular degeneration (nAMD), visual impairment due to diabetic macular oedema (DME), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO).",
+          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vabysmo (Faricimab) – Authorised",
+          "indication": "Vabysmo is indicated for the treatment of adult patients with:  neovascular (wet) age-related macular degeneration (nAMD), visual impairment due to diabetic macular oedema (DME), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO).",
+          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo"
+        }
+      ]
+    },
+    {
+      "id": "sub-vericiguat",
+      "drug_name": "Verquvo",
+      "active_substance": "vericiguat",
+      "atc_code": "C01",
+      "therapeutic_area": "Cardiac therapy",
+      "latest_date": "2026-12-11",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-11",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Verquvo (vericiguat) – Application withdrawn",
+          "indication": "Heart Failure",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/verquvo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Verquvo (vericiguat) – Authorised",
+          "indication": "Treatment of symptomatic chronic heart failure",
+          "summary": "EMA status: Authorised. MA date: 2021-07-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verquvo"
+        }
+      ]
+    },
     {
       "id": "sub-ranibizumab",
       "drug_name": "Lucentis",
@@ -234,12 +486,12 @@
       ]
     },
     {
-      "id": "sub-ustekinumab",
-      "drug_name": "Yesintek",
-      "active_substance": "ustekinumab",
-      "atc_code": "L04AC05",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-12-09",
+      "id": "sub-lenacapavir-sodium",
+      "drug_name": "Sunlenca",
+      "active_substance": "lenacapavir sodium",
+      "atc_code": "J05AX",
+      "therapeutic_area": "HIV Infections",
+      "latest_date": "2026-12-10",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
@@ -247,163 +499,362 @@
       "events": [
         {
           "source": "EMA",
-          "date": "2026-12-09",
+          "date": "2026-12-10",
           "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp;  Paediatric plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or photothera",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+          "status": "Positive",
+          "title": "Sunlenca (lenacapavir sodium) – Positive",
+          "indication": "HIV Infections",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca-0"
         },
         {
           "source": "EMA",
-          "date": "2026-12-09",
+          "date": "2026-12-04",
           "update_type": "new_indication",
           "status": "Authorised",
-          "title": "Yesintek (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+          "title": "Sunlenca (lenacapavir sodium) – Authorised",
+          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
         },
         {
           "source": "EMA",
-          "date": "2026-11-26",
+          "date": "2026-11-12",
           "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+          "status": "Positive",
+          "title": "Sunlenca (lenacapavir sodium) – Positive",
+          "indication": "HIV Infections",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca"
         },
         {
           "source": "EMA",
-          "date": "2026-11-19",
+          "date": "2026-09-22",
           "update_type": "new_indication",
           "status": "Authorised",
-          "title": "Yesintek (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+          "title": "Yeytuo (lenacapavir sodium) – Authorised",
+          "indication": "Yeytuo tablet is indicated in combination with safer sex practices for pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection in adults and adolescents with increased HIV 1 acquisition risk, weighing at least 35 kg for:  oral loading oral bridging  (see sections 4.2, 4.4 and 5.1)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yeytuo"
         },
         {
           "source": "EMA",
-          "date": "2026-11-19",
+          "date": "2026-02-26",
           "update_type": "new_indication",
           "status": "Authorised",
-          "title": "Usrenty (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usr",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usrenty"
+          "title": "Sunlenca (lenacapavir sodium) – Authorised",
+          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
+        }
+      ]
+    },
+    {
+      "id": "sub-l-acetylleucine",
+      "drug_name": "Aqneursa",
+      "active_substance": "L-acetylleucine",
+      "atc_code": "N07XX27",
+      "therapeutic_area": "Other nervous system drugs",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Aqneursa (L-acetylleucine) – Positive",
+          "indication": "Niemann-Pick Disease, Type C",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/aqneursa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Aqneursa (L-acetylleucine) – Authorised",
+          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Aqneursa (L-acetylleucine) – Authorised",
+          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
+        }
+      ]
+    },
+    {
+      "id": "sub-fenfluramine-hydrochloride",
+      "drug_name": "Fintepla",
+      "active_substance": "fenfluramine hydrochloride",
+      "atc_code": "N03",
+      "therapeutic_area": "Antiepileptics",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Fintepla (fenfluramine hydrochloride) – Positive",
+          "indication": "Epilepsies, Myoclonic",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/fintepla"
         },
         {
           "source": "EMA",
           "date": "2026-11-18",
           "update_type": "new_indication",
           "status": "Authorised",
-          "title": "Fymskina (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease&nbsp; Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.&nbsp; Paediatric Crohn's Disease&nbsp; Fymskina is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy. Ulcerative colitis&nbsp; Fymskina is indicated for t",
-          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina"
-        },
+          "title": "Fintepla (fenfluramine hydrochloride) – Authorised",
+          "indication": "Treatment of seizures associated with Dravet syndrome as an add-on therapy to other antiepileptic medicines for patients 2 years of age and older. Fintepla is indicated for the treatment of seizures associated with Dravet syndrome and Lennox-Gastaut syndrome as an add-on therapy to other anti-epileptic medicines for patients 2 years of age and older.",
+          "summary": "EMA status: Authorised. MA date: 2020-12-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fintepla"
+        }
+      ]
+    },
+    {
+      "id": "sub-pembrolizumab",
+      "drug_name": "Keytruda",
+      "active_substance": "pembrolizumab",
+      "atc_code": "L01FF02",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
         {
           "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Wezenla (ustekinumab) – Authorised",
-          "indication": "Crohn’s diseaseWezenla is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Pediatric Crohn's diseaseWezenla is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.Plaque psoriasisWeze",
-          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wezenla"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Otulfi (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, and who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA)Otul",
-          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/otulfi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pyzchiva (ustekinumab) – Authorised",
-          "indication": "Crohn’s DiseasePyzchiva is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.Plaque psoriasisPyzchiva is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A) (s",
-          "summary": "EMA status: Authorised. MA date: 2024-04-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pyzchiva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imuldosa (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Paediatric Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy",
-          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Stelara (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
-          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Usymro (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usym",
-          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usymro"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Uzpruvo (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).Paediatric plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.Psoriatic arthritis (PsA)Uzpruvo,",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/uzpruvo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Usgena (ustekinumab) – Authorised",
-          "indication": "Crohn’s Disease  Usgena is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Ulcerative colitis  Usgena is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.  Plaque psoriasis  Usgena is indicated for the treatment of moderate to severe plaque ps",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usgena"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-25",
+          "date": "2026-12-10",
           "update_type": "new_indication",
           "status": "Positive",
-          "title": "Stelara (ustekinumab) – Positive",
-          "indication": "Psoriasis;Arthritis, Psoriatic;Crohn Disease;Colitis, Ulcerative",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
           "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Keytruda (pembrolizumab) – Authorised",
+          "indication": "Melanoma Keytruda as monotherapy is indicated for the treatment of adults and adolescents aged 12 years and older with advanced (unresectable or metastatic) melanoma. Keytruda&nbsp;as monotherapy is indicated for the adjuvant treatment of adults and adolescents aged 12 years and older with Stage IIB, IIC, or with Stage III melanoma and lymph node involvement who have undergone complete resection. Non small cell lung carcinoma (NSCLC) Keytruda, in combination with platinum-containing chemotherapy as neoadjuvant treatment, and then continued as monotherapy as adjuvant treatment, is indicated for",
+          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-2"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_drug",
+          "status": "Avvakta",
+          "title": "Keytruda – Avvakta",
+          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13cf/1787833563674/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-1"
+        }
+      ]
+    },
+    {
+      "id": "sub-obinutuzumab",
+      "drug_name": "Gazyvaro",
+      "active_substance": "obinutuzumab",
+      "atc_code": "L01FA03",
+      "therapeutic_area": "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Gazyvaro (obinutuzumab) – Positive",
+          "indication": "Leukemia, Lymphocytic, Chronic, B-Cell",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/gazyvaro-1"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Gazyvaro (obinutuzumab) – Positive",
+          "indication": "Leukemia, Lymphocytic, Chronic, B-Cell",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/gazyvaro-0"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Gazyvaro (obinutuzumab) – Authorised",
+          "indication": "Chronic lymphocytic leukaemia (CLL)&nbsp;Gazyvaro in combination with chlorambucil is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL) and with comorbidities making them unsuitable for full-dose fludarabine based therapy.&nbsp;&nbsp;Follicular Lymphoma (FL)&nbsp;&nbsp;Gazyvaro in combination with chemotherapy, followed by Gazyvaro maintenance therapy in patients achieving a response, is indicated for the treatment of patients with previously untreated advanced follicular lymphoma.&nbsp;&nbsp;&nbsp;Gazyvaro in combination with bendamust",
+          "summary": "EMA status: Authorised. MA date: 2014-07-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro"
+        }
+      ]
+    },
+    {
+      "id": "sub-cefiderocol-sulfate-tosilate",
+      "drug_name": "Fetcroja",
+      "active_substance": "cefiderocol sulfate tosilate",
+      "atc_code": "J01D",
+      "therapeutic_area": "Antibacterials for systemic use",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Fetcroja (cefiderocol sulfate tosilate) – Positive",
+          "indication": "Gram-Negative Bacterial Infections",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/fetcroja"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fetcroja (cefiderocol sulfate tosilate) – Authorised",
+          "indication": "Fetcroja is indicated for the treatment of infections &nbsp; due to aerobic Gram-negative organisms in adults with limited treatment options (see sections 4.2, 4.4 and 5.1). Consideration should be given to official guidance on the appropriate use of antibacterial agents.",
+          "summary": "EMA status: Authorised. MA date: 2020-04-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fetcroja"
+        }
+      ]
+    },
+    {
+      "id": "sub-somapacitan",
+      "drug_name": "Sogroya",
+      "active_substance": "somapacitan",
+      "atc_code": "H01AC07",
+      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya-0"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sogroya (somapacitan) – Authorised",
+          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
+          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
+        }
+      ]
+    },
+    {
+      "id": "sub-apixaban",
+      "drug_name": "Apixaban Accord",
+      "active_substance": "apixaban",
+      "atc_code": "B01AF02",
+      "therapeutic_area": "Antithrombotic agents",
+      "latest_date": "2026-12-10",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Eliquis (apixaban) – Positive",
+          "indication": "Arthroplasty;Venous Thromboembolism",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/eliquis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Apixaban Accord (apixaban) – Authorised",
+          "indication": "Adults&nbsp;Prevention of stroke and systemic embolism in adult patients with non-valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischaemic attack (TIA); age≥ 75 years; hypertension; diabetes mellitus; symptomatic heart failure (NYHA Class ≥ II). &nbsp; Treatment of deep vein thrombosis (DVT) and pulmonary embolism (PE), and prevention of recurrent DVT and PE in adults (see section 4.4 for haemodynamically unstable PE patients). &nbsp; Paediatric population &nbsp;Treatment of venous thromboembolism (VTE) and prevention of recurrent VTE in p",
+          "summary": "EMA status: Authorised. MA date: 2020-07-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/apixaban-accord"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eliquis (apixaban) – Authorised",
+          "indication": "Treatment of venous thromboembolism (VTE) and prevention of recurrent VTE in paediatric patients from 28 days to less than 18 years of age. AdultsPrevention of venous thromboembolic events (VTE) in adult patients who have undergone elective hip or knee replacement surgery. Prevention of stroke and systemic embolism in adult patients with non valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischaemic attack (TIA); age ≥ 75 years; hypertension; diabetes mellitus; symptomatic heart failure (NYHA Class ≥ II).Treatment of deep vein thrombosis (DV",
+          "summary": "EMA status: Authorised. MA date: 2011-05-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eliquis"
         }
       ]
     },
@@ -1575,60 +2026,6 @@
       ]
     },
     {
-      "id": "sub-lenacapavir-sodium",
-      "drug_name": "Sunlenca",
-      "active_substance": "lenacapavir sodium",
-      "atc_code": "J05AX",
-      "therapeutic_area": "HIV Infections",
-      "latest_date": "2026-12-04",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sunlenca (lenacapavir sodium) – Authorised",
-          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sunlenca (lenacapavir sodium) – Positive",
-          "indication": "HIV Infections",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sunlenca"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yeytuo (lenacapavir sodium) – Authorised",
-          "indication": "Yeytuo tablet is indicated in combination with safer sex practices for pre-exposure prophylaxis (PrEP) to reduce the risk of sexually acquired HIV-1 infection in adults and adolescents with increased HIV 1 acquisition risk, weighing at least 35 kg for:  oral loading oral bridging  (see sections 4.2, 4.4 and 5.1)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yeytuo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sunlenca (lenacapavir sodium) – Authorised",
-          "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2022-08-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
-        }
-      ]
-    },
-    {
       "id": "sub-dabigatran-etexilate-mesilate",
       "drug_name": "Pradaxa",
       "active_substance": "dabigatran etexilate mesilate",
@@ -2269,40 +2666,6 @@
           "indication": "Clopidogrel/Acetylsalicylic acid Viatris is indicated for the secondary prevention of atherothrombotic events in adult patients already taking both clopidogrel and acetylsalicylic acid (ASA). Clopidogrel/Acetylsalicylic acid Viatris is a fixed-dose combination medicinal product for continuation of therapy in:  Non-ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction) including patients undergoing a stent placement following percutaneous coronary intervention ST segment elevation acute myocardial infarction in medically treated patients eligible for ",
           "summary": "EMA status: Authorised. MA date: 2020-01-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/clopidogrel-acetylsalicylic-acid-viatris"
-        }
-      ]
-    },
-    {
-      "id": "sub-l-acetylleucine",
-      "drug_name": "Aqneursa",
-      "active_substance": "L-acetylleucine",
-      "atc_code": "N07XX27",
-      "therapeutic_area": "Other nervous system drugs",
-      "latest_date": "2026-12-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Aqneursa (L-acetylleucine) – Authorised",
-          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
-          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Aqneursa (L-acetylleucine) – Authorised",
-          "indication": "Aqneursa is indicated for the treatment of neurological manifestations of Niemann-Pick type C (NPC) disease, in combination with miglustat, or as a monotherapy in patients where miglustat is not tolerated, in adults and children aged 6 years and older and weighing at least 20 kg.",
-          "summary": "EMA status: Authorised. MA date: 2026-01-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aqneursa"
         }
       ]
     },
@@ -5592,30 +5955,6 @@
       ]
     },
     {
-      "id": "sub-fenfluramine-hydrochloride",
-      "drug_name": "Fintepla",
-      "active_substance": "fenfluramine hydrochloride",
-      "atc_code": "N03",
-      "therapeutic_area": "Antiepileptics",
-      "latest_date": "2026-11-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fintepla (fenfluramine hydrochloride) – Authorised",
-          "indication": "Treatment of seizures associated with Dravet syndrome as an add-on therapy to other antiepileptic medicines for patients 2 years of age and older. Fintepla is indicated for the treatment of seizures associated with Dravet syndrome and Lennox-Gastaut syndrome as an add-on therapy to other anti-epileptic medicines for patients 2 years of age and older.",
-          "summary": "EMA status: Authorised. MA date: 2020-12-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fintepla"
-        }
-      ]
-    },
-    {
       "id": "sub-enzalutamide",
       "drug_name": "Enzalutamide Viatris",
       "active_substance": "enzalutamide",
@@ -5822,61 +6161,6 @@
           "indication": "AdultsTreatment of pulmonary arterial hypertension (PAH) classified as WHO functional class II and III, to improve exercise capacity (see section 5.1). Efficacy has been shown in idiopathic PAH (IPAH) and in PAH related to collagen vascular disease. Paediatric populationTreatment of paediatric patients aged 2 years and above with pulmonary arterial hypertension (PAH) classified as WHO functional class II and III.",
           "summary": "EMA status: Authorised. MA date: 2008-10-01.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcirca"
-        }
-      ]
-    },
-    {
-      "id": "sub-pembrolizumab",
-      "drug_name": "Keytruda",
-      "active_substance": "pembrolizumab",
-      "atc_code": "L01FF02",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-11-17",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Keytruda (pembrolizumab) – Authorised",
-          "indication": "Melanoma Keytruda as monotherapy is indicated for the treatment of adults and adolescents aged 12 years and older with advanced (unresectable or metastatic) melanoma. Keytruda&nbsp;as monotherapy is indicated for the adjuvant treatment of adults and adolescents aged 12 years and older with Stage IIB, IIC, or with Stage III melanoma and lymph node involvement who have undergone complete resection. Non small cell lung carcinoma (NSCLC) Keytruda, in combination with platinum-containing chemotherapy as neoadjuvant treatment, and then continued as monotherapy as adjuvant treatment, is indicated for",
-          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Keytruda (pembrolizumab) – Positive",
-          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-2"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_drug",
-          "status": "Avvakta",
-          "title": "Keytruda – Avvakta",
-          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13cf/1787833563674/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-21",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Keytruda (pembrolizumab) – Positive",
-          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-1"
         }
       ]
     },
@@ -6554,40 +6838,6 @@
       ]
     },
     {
-      "id": "sub-obinutuzumab",
-      "drug_name": "Gazyvaro",
-      "active_substance": "obinutuzumab",
-      "atc_code": "L01FA03",
-      "therapeutic_area": "Leukemia, Lymphocytic, Chronic, B-Cell",
-      "latest_date": "2026-11-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Gazyvaro (obinutuzumab) – Positive",
-          "indication": "Leukemia, Lymphocytic, Chronic, B-Cell",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/gazyvaro-0"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Gazyvaro (obinutuzumab) – Authorised",
-          "indication": "Chronic lymphocytic leukaemia (CLL)&nbsp;Gazyvaro in combination with chlorambucil is indicated for the treatment of adult patients with previously untreated chronic lymphocytic leukaemia (CLL) and with comorbidities making them unsuitable for full-dose fludarabine based therapy.&nbsp;&nbsp;Follicular Lymphoma (FL)&nbsp;&nbsp;Gazyvaro in combination with chemotherapy, followed by Gazyvaro maintenance therapy in patients achieving a response, is indicated for the treatment of patients with previously untreated advanced follicular lymphoma.&nbsp;&nbsp;&nbsp;Gazyvaro in combination with bendamust",
-          "summary": "EMA status: Authorised. MA date: 2014-07-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gazyvaro"
-        }
-      ]
-    },
-    {
       "id": "sub-dolutegravir-sodium-lamivudine",
       "drug_name": "Dovato",
       "active_substance": "dolutegravir sodium;lamivudine",
@@ -7138,30 +7388,6 @@
           "indication": "Cejemly in combination with platinum-based chemotherapy is indicated for the first line treatment of adults with metastatic non small cell lung cancer (NSCLC) with no sensitising EGFR mutations, or ALK, ROS1 or RET genomic tumour aberrations.&nbsp;Cejemly as monotherapy is indicated for the treatment of unresectable stage III NSCLC with no sensitising EGFR mutations, or ALK, ROS1 genomic tumour aberrations in adults whose tumours express PD-L1 on ≥ 1% of tumour cells and whose disease has not progressed following platinum-based chemoradiotherapy.",
           "summary": "EMA status: Authorised. MA date: 2024-07-24.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cejemly"
-        }
-      ]
-    },
-    {
-      "id": "sub-cefiderocol-sulfate-tosilate",
-      "drug_name": "Fetcroja",
-      "active_substance": "cefiderocol sulfate tosilate",
-      "atc_code": "J01D",
-      "therapeutic_area": "Antibacterials for systemic use",
-      "latest_date": "2026-11-11",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fetcroja (cefiderocol sulfate tosilate) – Authorised",
-          "indication": "Fetcroja is indicated for the treatment of infections &nbsp; due to aerobic Gram-negative organisms in adults with limited treatment options (see sections 4.2, 4.4 and 5.1). Consideration should be given to official guidance on the appropriate use of antibacterial agents.",
-          "summary": "EMA status: Authorised. MA date: 2020-04-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fetcroja"
         }
       ]
     },
@@ -8407,30 +8633,6 @@
       ]
     },
     {
-      "id": "sub-faricimab",
-      "drug_name": "Vabysmo",
-      "active_substance": "Faricimab",
-      "atc_code": "S01L",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-11-06",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vabysmo (Faricimab) – Authorised",
-          "indication": "Vabysmo is indicated for the treatment of adult patients with:  neovascular (wet) age-related macular degeneration (nAMD), visual impairment due to diabetic macular oedema (DME), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO).",
-          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo"
-        }
-      ]
-    },
-    {
       "id": "sub-voriconazole",
       "drug_name": "Voriconazole Accord",
       "active_substance": "voriconazole",
@@ -9061,40 +9263,6 @@
           "indication": "β thalassemia Casgevy is indicated for the treatment of transfusion dependent β thalassemia (TDT) in patients 12 years of age and older for whom haematopoietic stem cell (HSC) transplantation is appropriate and a human leukocyte antigen (HLA) matched related HSC donor is not available. Sickle cell disease Casgevy is indicated for the treatment of severe sickle cell disease (SCD) in patients 12 years of age and older with recurrent vaso occlusive crises (VOCs) for whom haematopoietic stem cell (HSC) transplantation is appropriate and a human leukocyte antigen (HLA) matched related HSC donor is ",
           "summary": "EMA status: Authorised. MA date: 2024-02-09.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy"
-        }
-      ]
-    },
-    {
-      "id": "sub-somapacitan",
-      "drug_name": "Sogroya",
-      "active_substance": "somapacitan",
-      "atc_code": "H01AC07",
-      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
-      "latest_date": "2026-10-29",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sogroya (somapacitan) – Authorised",
-          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
-          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sogroya (somapacitan) – Positive",
-          "indication": "Growth",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
         }
       ]
     },
@@ -16093,16 +16261,6 @@
           "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and nonvertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
           "summary": "EMA status: Authorised. MA date: 2003-06-10.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Livogiva (teriparatide) – Authorised",
-          "indication": "Livogiva is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2020-08-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/livogiva"
         }
       ]
     },
@@ -18675,40 +18833,6 @@
           "indication": "AdultsCerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs).Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kgCerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.&nbsp;",
           "summary": "EMA status: Authorised. MA date: 2015-01-19.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga"
-        }
-      ]
-    },
-    {
-      "id": "sub-apixaban",
-      "drug_name": "Apixaban Accord",
-      "active_substance": "apixaban",
-      "atc_code": "B01AF02",
-      "therapeutic_area": "Antithrombotic agents",
-      "latest_date": "2026-07-27",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Apixaban Accord (apixaban) – Authorised",
-          "indication": "Adults&nbsp;Prevention of stroke and systemic embolism in adult patients with non-valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischaemic attack (TIA); age≥ 75 years; hypertension; diabetes mellitus; symptomatic heart failure (NYHA Class ≥ II). &nbsp; Treatment of deep vein thrombosis (DVT) and pulmonary embolism (PE), and prevention of recurrent DVT and PE in adults (see section 4.4 for haemodynamically unstable PE patients). &nbsp; Paediatric population &nbsp;Treatment of venous thromboembolism (VTE) and prevention of recurrent VTE in p",
-          "summary": "EMA status: Authorised. MA date: 2020-07-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/apixaban-accord"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Eliquis (apixaban) – Authorised",
-          "indication": "Treatment of venous thromboembolism (VTE) and prevention of recurrent VTE in paediatric patients from 28 days to less than 18 years of age. AdultsPrevention of venous thromboembolic events (VTE) in adult patients who have undergone elective hip or knee replacement surgery. Prevention of stroke and systemic embolism in adult patients with non valvular atrial fibrillation (NVAF), with one or more risk factors, such as prior stroke or transient ischaemic attack (TIA); age ≥ 75 years; hypertension; diabetes mellitus; symptomatic heart failure (NYHA Class ≥ II).Treatment of deep vein thrombosis (DV",
-          "summary": "EMA status: Authorised. MA date: 2011-05-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eliquis"
         }
       ]
     },
@@ -24079,16 +24203,6 @@
           "indication": "Treatment and prophylaxis of bleeding in patients with haemophilia A (congenital factor-VIII deficiency). Advate does not contain von Willebrand factor in pharmacologically effective quantities and is therefore not indicated in von Willebrand disease.",
           "summary": "EMA status: Authorised. MA date: 2004-03-02.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/advate"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kovaltry (octocog alfa) – Authorised",
-          "indication": "Treatment and prophylaxis of bleeding in patients with haemophilia A (congenital factor VIII deficiency). Kovaltry can be used for all age groups.",
-          "summary": "EMA status: Authorised. MA date: 2016-02-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kovaltry"
         }
       ]
     },
@@ -24387,30 +24501,6 @@
           "indication": "Aluetta 6, Aluetta 12 och Aluetta 20 är återanvändbara injektionspennor avsedda för administrering av läkemedlet Saizen (somatropin) genom injektion under huden. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 maj 2026.",
           "summary": "Aluetta 6, Aluetta 12 och Aluetta 20 är återanvändbara injektionspennor avsedda för administrering av läkemedlet Saizen (somatropin) genom injektion under huden. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 maj 2026.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-04-22-aluetta-6-aluetta-12-och-aluetta-20-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-vericiguat",
-      "drug_name": "Verquvo",
-      "active_substance": "vericiguat",
-      "atc_code": "C01",
-      "therapeutic_area": "Cardiac therapy",
-      "latest_date": "2026-04-21",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-04-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Verquvo (vericiguat) – Authorised",
-          "indication": "Treatment of symptomatic chronic heart failure",
-          "summary": "EMA status: Authorised. MA date: 2021-07-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verquvo"
         }
       ]
     },
@@ -29484,30 +29574,6 @@
           "indication": "",
           "summary": "EMA post-authorisation (Positive).",
           "url": "https://www.ema.europa.eu/en/medicines/human/variation/vfend"
-        }
-      ]
-    },
-    {
-      "id": "sub-naldemedine-tosilate",
-      "drug_name": "Rizmoic",
-      "active_substance": "naldemedine tosilate",
-      "atc_code": "A06AH05",
-      "therapeutic_area": "Drugs for constipation;Peripheral opioid receptor antagonists",
-      "latest_date": "2025-12-10",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rizmoic (naldemedine tosilate) – Authorised",
-          "indication": "Rizmoic is indicated for the treatment of opioid-induced constipation (OIC) in adult patients who have previously been treated with a laxative.",
-          "summary": "EMA status: Authorised. MA date: 2019-02-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rizmoic"
         }
       ]
     }
