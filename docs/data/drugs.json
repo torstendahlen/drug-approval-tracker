@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T23:59:00Z",
+  "generated_at": "2026-12-12T22:48:57Z",
   "counts": {
-    "total": 1011,
-    "ema": 842,
-    "tlv": 146,
+    "total": 1008,
+    "ema": 840,
+    "tlv": 145,
     "nt_radet": 49
   },
   "drugs": [
@@ -8673,16 +8673,6 @@
           "indication": "Voriconazole, is a broad spectrum, triazole antifungal agent and is indicated in adults and children aged 2 years and above as follows:  treatment of invasive aspergillosis; treatment of in candidaemianon-neutropenic patients; treatment of fluconazole-resistant serious invasive Candida infections (including C. krusei); Treatment of serious fungal infections caused by Scedosporium spp. and Fusarium spp.  Vfend should be administered primarily to patients with progressive, possibly life-threatening infections. Prophylaxis of invasive fungal infections in high risk allogeneic hematopoietic stem c",
           "summary": "EMA status: Authorised. MA date: 2002-03-19.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vfend"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-11",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Vfend (voriconazole) – Positive",
-          "indication": "Candidiasis;Mycoses;Aspergillosis",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/vfend"
         }
       ]
     },
@@ -9639,16 +9629,6 @@
           "indication": "Rheumatoid arthritis Imraldi in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Imraldi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint d",
           "summary": "EMA status: Authorised. MA date: 2017-08-24.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imraldi"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Hyrimoz (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Hyrimoz in combination with methotrexate, is indicated for: \t\t\t- the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. \t\t\t- the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. \t\t\tHyrimoz can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. \t\t\tAdalimumab has been shown to reduce the rate of progress",
-          "summary": "EMA status: Authorised. MA date: 2018-07-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hyrimoz"
         }
       ]
     },
@@ -22870,16 +22850,6 @@
           "indication": "Uplizna is indicated as monotherapy for the treatment of adult patients with neuromyelitis optica spectrum disorders (NMOSD) who are anti-aquaporin 4 immunoglobulin G (AQP4-IgG) seropositive (see section 5.1).",
           "summary": "EMA status: Authorised. MA date: 2022-04-25.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/uplizna"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-11",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Uplizna (inebilizumab) – Positive",
-          "indication": "Neuromyelitis Optica",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/uplizna"
         }
       ]
     },
@@ -29502,78 +29472,6 @@
           "indication": "Prevymis is indicated for prophylaxis of cytomegalovirus (CMV) reactivation and disease in adult and paediatric patients weighing at least 5 kg who are CMV-seropositive recipients [R+] of an allogeneic haematopoietic stem cell transplant (HSCT).Prevymis is indicated for prophylaxis of CMV disease in CMV-seronegative adult and paediatric patients weighing at least 40 kg who have received a kidney transplant from a CMV-seropositive donor [D+/R-].Prevymis is indicated for prophylaxis of cytomegalovirus (CMV) reactivation and disease in adult and paediatric patients weighing at least 15 kg who are",
           "summary": "EMA status: Authorised. MA date: 2018-01-08.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prevymis"
-        }
-      ]
-    },
-    {
-      "id": "name-droplet",
-      "drug_name": "Droplet",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-11",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-11",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Droplet, pennkanyl, ingår i läkemedelsförmånerna",
-          "indication": "Droplet är en pennkanyl som är avsedd för insulinbehandling av personer med diabetes. TLV bedömer att förutsättningarna för subvention är uppfyllda. Droplet ingår i läkemedelsförmånerna från och med den 30 september 2022.",
-          "summary": "Droplet är en pennkanyl som är avsedd för insulinbehandling av personer med diabetes. TLV bedömer att förutsättningarna för subvention är uppfyllda. Droplet ingår i läkemedelsförmånerna från och med den 30 september 2022.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-11-droplet-pennkanyl-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "name-uplizna",
-      "drug_name": "Uplizna",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-11",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-11",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Uplizna () – Positive",
-          "indication": "",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/uplizna"
-        }
-      ]
-    },
-    {
-      "id": "name-vfend",
-      "drug_name": "Vfend",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-11",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-11",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Vfend () – Positive",
-          "indication": "",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/vfend"
         }
       ]
     }
