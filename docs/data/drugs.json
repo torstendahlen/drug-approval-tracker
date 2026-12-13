@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T22:48:57Z",
+  "generated_at": "2026-12-13T22:23:29Z",
   "counts": {
-    "total": 1008,
-    "ema": 840,
+    "total": 1006,
+    "ema": 838,
     "tlv": 145,
     "nt_radet": 49
   },
@@ -29424,54 +29424,6 @@
           "indication": "Coagadex is indicated for the treatment and prophylaxis of bleeding episodes and for perioperative management in patients with hereditary factor X deficiency. Coagadex is indicated in all age groups.",
           "summary": "EMA status: Authorised. MA date: 2016-03-16.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/coagadex"
-        }
-      ]
-    },
-    {
-      "id": "sub-palivizumab",
-      "drug_name": "Synagis",
-      "active_substance": "palivizumab",
-      "atc_code": "J06BD01",
-      "therapeutic_area": "Immune sera and immunoglobulins",
-      "latest_date": "2025-12-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Synagis (palivizumab) – Authorised",
-          "indication": "Synagis is indicated for the prevention of serious lower-respiratory-tract disease requiring hospitalisation caused by respiratory syncytial virus (RSV) in children at high risk for RSV disease:  children born at 35 weeks of gestation or less and less than six months of age at the onset of the RSV season; children less than two years of age and requiring treatment for bronchopulmonary dysplasia within the last six months; children less than two years of age and with haemodynamically significant congenital heart disease.",
-          "summary": "EMA status: Authorised. MA date: 1999-08-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/synagis"
-        }
-      ]
-    },
-    {
-      "id": "sub-letermovir",
-      "drug_name": "Prevymis",
-      "active_substance": "Letermovir",
-      "atc_code": "J05",
-      "therapeutic_area": "Antivirals for systemic use",
-      "latest_date": "2025-12-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Prevymis (Letermovir) – Authorised",
-          "indication": "Prevymis is indicated for prophylaxis of cytomegalovirus (CMV) reactivation and disease in adult and paediatric patients weighing at least 5 kg who are CMV-seropositive recipients [R+] of an allogeneic haematopoietic stem cell transplant (HSCT).Prevymis is indicated for prophylaxis of CMV disease in CMV-seronegative adult and paediatric patients weighing at least 40 kg who have received a kidney transplant from a CMV-seropositive donor [D+/R-].Prevymis is indicated for prophylaxis of cytomegalovirus (CMV) reactivation and disease in adult and paediatric patients weighing at least 15 kg who are",
-          "summary": "EMA status: Authorised. MA date: 2018-01-08.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prevymis"
         }
       ]
     }
