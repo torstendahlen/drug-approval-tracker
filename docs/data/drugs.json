@@ -1,12 +1,1276 @@
 {
-  "generated_at": "2026-12-13T22:23:29Z",
+  "generated_at": "2026-12-15T02:56:23Z",
   "counts": {
-    "total": 1006,
-    "ema": 838,
-    "tlv": 145,
+    "total": 1012,
+    "ema": 843,
+    "tlv": 146,
     "nt_radet": 49
   },
   "drugs": [
+    {
+      "id": "sub-ranibizumab",
+      "drug_name": "Lucentis",
+      "active_substance": "ranibizumab",
+      "atc_code": "S01LA04",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fovlussea (ranibizumab) – Authorised",
+          "indication": "Fovlussea is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-12-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Lucentis (ranibizumab) – Authorised",
+          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
+          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Byooviz (ranibizumab) – Authorised",
+          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ximluci (ranibizumab) – Authorised",
+          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Susvimo (ranibizumab) – Authorised",
+          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-31",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rimmyrah (ranibizumab) – Authorised",
+          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        }
+      ]
+    },
+    {
+      "id": "sub-somapacitan",
+      "drug_name": "Sogroya",
+      "active_substance": "somapacitan",
+      "atc_code": "H01AC07",
+      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sogroya (somapacitan) – Authorised",
+          "indication": "Paediatric patients   Sogroya is indicated for treatment of growth failure in children and adolescents in the following indications:  The replacement of endogenous growth hormone (GH), aged 3&nbsp;years and above due to growth hormone deficiency (paediatric GHD), Growth disturbance (current height SDS &lt; -2.5 and parental adjusted height SDS &lt; -1) in short children born small for gestational age (SGA), with a birth weight and/or length below -2 SD, who failed to show catch-up growth (HV SDS &lt; 0 during the last year) by 4 years of age or later, Noonan syndrome (NS) Children with idiopat",
+          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya-0"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sogroya (somapacitan) – Authorised",
+          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
+          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
+        }
+      ]
+    },
+    {
+      "id": "sub-denosumab",
+      "drug_name": "Bildyos",
+      "active_substance": "denosumab",
+      "atc_code": "M05BX04",
+      "therapeutic_area": "Drugs for treatment of bone diseases",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kefdensis (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Kefdensis significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures&nbsp;(see section 5.1). In men with prostate cancer receiving hormone ablation, Kefdensis significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sec",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zvogra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osenvelt (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bildyos (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. Inpostmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hipfractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased riskof fractures. In men with prostate cancer receiving hormone ablation, denosumabsignificantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients atincreased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Jubereq (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp;Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jubereq"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yaxwer (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yaxwer"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Prolia (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Prolia significantly reduces the risk of vertebral, non vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Prolia significantly reduces the risk of vertebral fractures.",
+          "summary": "EMA status: Authorised. MA date: 2010-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vevzuo (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevzuo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wyost (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (SREs) (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp; Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2024-05-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wyost"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Denosumab Ascend (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-08-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denosumab-ascend"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Degevma (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/degevma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Denbrayce (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denbrayce"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xbryk (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbryk"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xbonzy (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osenvelt (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Enwylma (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enwylma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bilprevda (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zadenvi (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, ZADENVI significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zadenvi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Izamby (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Izamby significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bomyntra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone. Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bomyntra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Junod (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Junod significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Junod significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/junod"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Conexxence (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-07-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/conexxence"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Obodence (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/obodence"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kefdensis (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Kefdensis significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures&nbsp;(see section 5.1). In men with prostate cancer receiving hormone ablation, Kefdensis significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sec",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Acvybra (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Acvybra significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Acvybra significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/acvybra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xgeva (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2011-07-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xgeva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Evfraxy (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Evfraxy significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Evfraxy significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1)",
+          "summary": "EMA status: Authorised. MA date: 2025-06-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evfraxy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osvyrti (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osvyrti"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vysribli (previously Denosumab Intas) (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vysribli"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osqay (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2026-01-08.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osqay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ponlimsi (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Ponlimsi significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Ponlimsi significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ponlimsi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zvogra (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stoboclo (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo"
+        }
+      ]
+    },
+    {
+      "id": "sub-pegfilgrastim",
+      "drug_name": "Nylaspeg",
+      "active_substance": "pegfilgrastim",
+      "atc_code": "L03AA13",
+      "therapeutic_area": "Immunostimulants",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stimufend (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2022-03-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stimufend"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fulphila (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fulphila"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-25",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Dyrupeg (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2025-03-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dyrupeg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-04",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Nylaspeg (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-11-04.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nylaspeg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cavoley (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2026-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cavoley"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-02",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ziextenzo (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2018-11-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ziextenzo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Grasustek (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2019-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/grasustek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fulphila (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fulphila"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Dyrupeg (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2025-03-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dyrupeg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pelgraz (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2018-09-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pelgraz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cegfila (previously Pegfilgrastim Mundipharma) (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2019-12-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cegfila"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pelmeg (pegfilgrastim) – Authorised",
+          "indication": "To reduce the duration of neutropenia and the incidence of febrile neutropenia due to chemotherapy.",
+          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pelmeg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vivlipeg (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vivlipeg"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nyvepria (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2020-11-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nyvepria"
+        }
+      ]
+    },
+    {
+      "id": "sub-onasemnogene-abeparvovec",
+      "drug_name": "Itvisma",
+      "active_substance": "onasemnogene abeparvovec",
+      "atc_code": "M09AX09",
+      "therapeutic_area": "Other drugs for disorders of the musculo-skeletal system",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zolgensma (onasemnogene abeparvovec) – Authorised",
+          "indication": "Zolgensma is indicated for the treatment of:  patients with 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene and a clinical diagnosis of SMA Type 1, or patients with 5q SMA with a bi-allelic mutation in the SMN1 gene and up to 3 copies of the SMN2 gene.",
+          "summary": "EMA status: Authorised. MA date: 2020-05-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Itvisma (onasemnogene abeparvovec) – Authorised",
+          "indication": "Itvisma is indicated for the treatment of 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene in patients 2 years of age and older.",
+          "summary": "EMA status: Authorised. MA date: 2026-06-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zolgensma (onasemnogene abeparvovec) – Authorised",
+          "indication": "Zolgensma is indicated for the treatment of:  patients with 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene and a clinical diagnosis of SMA Type 1, or patients with 5q SMA with a bi-allelic mutation in the SMN1 gene and up to 3 copies of the SMN2 gene.",
+          "summary": "EMA status: Authorised. MA date: 2020-05-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
+        }
+      ]
+    },
+    {
+      "id": "sub-ibuprofen",
+      "drug_name": "Vlustozik (previously Ibuprofen Gen.Orph)",
+      "active_substance": "Ibuprofen",
+      "atc_code": "C01EB16",
+      "therapeutic_area": "Other cardiac preparations",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vlustozik (previously Ibuprofen Gen.Orph) (Ibuprofen) – Authorised",
+          "indication": "Treatment of a haemodynamically significant patent ductus arteriosus in preterm newborn infants less than 34 weeks of gestational age",
+          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vlustozik (previously Ibuprofen Gen.Orph) (Ibuprofen) – Authorised",
+          "indication": "Treatment of a haemodynamically significant patent ductus arteriosus in preterm newborn infants less than 34 weeks of gestational age",
+          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik"
+        }
+      ]
+    },
+    {
+      "id": "sub-nemolizumab",
+      "drug_name": "Nemluvio",
+      "active_substance": "nemolizumab",
+      "atc_code": "D11AH12",
+      "therapeutic_area": "Other dermatological preparations",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nemluvio (nemolizumab) – Authorised",
+          "indication": "Atopic dermatitis (AD)&nbsp;Nemluvio is indicated for the treatment of moderate-to-severe atopic dermatitis in patients aged 12 years and older who are candidates for systemic therapy. Prurigo nodularis (PN)&nbsp;Nemluvio is indicated for the treatment of adults with moderate-to-severe prurigo nodularis who are candidates for systemic therapy.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nemluvio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nemluvio (nemolizumab) – Authorised",
+          "indication": "Atopic dermatitis (AD)&nbsp;Nemluvio is indicated for the treatment of moderate-to-severe atopic dermatitis in patients aged 12 years and older who are candidates for systemic therapy. Prurigo nodularis (PN)&nbsp;Nemluvio is indicated for the treatment of adults with moderate-to-severe prurigo nodularis who are candidates for systemic therapy.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nemluvio"
+        }
+      ]
+    },
+    {
+      "id": "sub-evolocumab",
+      "drug_name": "Repatha",
+      "active_substance": "Evolocumab",
+      "atc_code": "C10AX13",
+      "therapeutic_area": "Lipid modifying agents",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Repatha (Evolocumab) – Authorised",
+          "indication": "Hypercholesterolaemia and mixed dyslipidaemia Repatha is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia, as an adjunct to diet:  in combination with a statin or statin with other lipid lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin or, alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.  Homozygous familial hypercholesterolaemia Repatha is indicated in adults and adolescents aged 1",
+          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Repatha (Evolocumab) – Authorised",
+          "indication": "Hypercholesterolaemia and mixed dyslipidaemia Repatha is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia, as an adjunct to diet:  in combination with a statin or statin with other lipid lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin or, alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.  Homozygous familial hypercholesterolaemia Repatha is indicated in adults and adolescents aged 1",
+          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
+        }
+      ]
+    },
+    {
+      "id": "sub-risankizumab",
+      "drug_name": "Skyrizi",
+      "active_substance": "risankizumab",
+      "atc_code": "L04AC18",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Skyrizi (risankizumab) – Authorised",
+          "indication": "Adult plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6&nbsp;years who are candidates for systemic therapy.  Psoriatic Arthritis  Skyrizi, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adults who have had an inadequate response or who have been intolerant to one or more disease-mod",
+          "summary": "EMA status: Authorised. MA date: 2019-04-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Skyrizi (risankizumab) – Authorised",
+          "indication": "Adult plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6&nbsp;years who are candidates for systemic therapy.  Psoriatic Arthritis  Skyrizi, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adults who have had an inadequate response or who have been intolerant to one or more disease-mod",
+          "summary": "EMA status: Authorised. MA date: 2019-04-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi"
+        }
+      ]
+    },
+    {
+      "id": "sub-asciminib-hydrochloride",
+      "drug_name": "Scemblix",
+      "active_substance": "asciminib hydrochloride",
+      "atc_code": "L01EA06",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Scemblix (asciminib hydrochloride) – Authorised",
+          "indication": "Scemblix is indicated for the treatment of adult patients with Philadelphia chromosome positive chronic myeloid leukaemia in chronic phase (Ph+ CML CP). Scemblix is indicated for the treatment of adult patients with Ph+ CML-CP with the T315I mutation who are resistant to, intolerant to or ineligible for ponatinib (see section&nbsp;5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scemblix"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-07",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Scemblix (asciminib hydrochloride) – Authorised",
+          "indication": "Scemblix is indicated for the treatment of adult patients with Philadelphia chromosome positive chronic myeloid leukaemia in chronic phase (Ph+ CML CP). Scemblix is indicated for the treatment of adult patients with Ph+ CML-CP with the T315I mutation who are resistant to, intolerant to or ineligible for ponatinib (see section&nbsp;5.1).",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scemblix"
+        }
+      ]
+    },
+    {
+      "id": "sub-siponimod-fumaric-acid",
+      "drug_name": "Mayzent",
+      "active_substance": "siponimod fumaric acid",
+      "atc_code": "L04",
+      "therapeutic_area": "Selective immunosuppressants",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mayzent (siponimod fumaric acid) – Authorised",
+          "indication": "Mayzent is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) with active disease evidenced by relapses or imaging features of inflammatory activity.",
+          "summary": "EMA status: Authorised. MA date: 2020-01-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mayzent"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mayzent (siponimod fumaric acid) – Authorised",
+          "indication": "Mayzent is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) with active disease evidenced by relapses or imaging features of inflammatory activity.",
+          "summary": "EMA status: Authorised. MA date: 2020-01-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mayzent"
+        }
+      ]
+    },
+    {
+      "id": "sub-pneumococcal-polysaccharide-conjugate-vaccine",
+      "drug_name": "Vaxneuvance",
+      "active_substance": "pneumococcal polysaccharide conjugate vaccine (adsorbed)",
+      "atc_code": "J07AL02",
+      "therapeutic_area": "pneumococcus, purified polysaccharides antigen conjugated",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vaxneuvance (pneumococcal polysaccharide conjugate vaccine (adsorbed)) – Authorised",
+          "indication": "Vaxneuvance is indicated for active immunisation for the prevention of invasive disease, pneumonia and acute otitis media caused by Streptococcus pneumoniae in infants, children and adolescents from 6 weeks to less than 18 years of age. Vaxneuvance is indicated for active immunisation for the prevention of invasive disease and pneumonia caused by Streptococcus pneumoniae in individuals 18 years of age and older. See sections 4.4 and 5.1 for information on protection against specific pneumococcal serotypes. The use of Vaxneuvance should be in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2021-12-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxneuvance"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vaxneuvance (pneumococcal polysaccharide conjugate vaccine (adsorbed)) – Authorised",
+          "indication": "Vaxneuvance is indicated for active immunisation for the prevention of invasive disease, pneumonia and acute otitis media caused by Streptococcus pneumoniae in infants, children and adolescents from 6 weeks to less than 18 years of age. Vaxneuvance is indicated for active immunisation for the prevention of invasive disease and pneumonia caused by Streptococcus pneumoniae in individuals 18 years of age and older. See sections 4.4 and 5.1 for information on protection against specific pneumococcal serotypes. The use of Vaxneuvance should be in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2021-12-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxneuvance"
+        }
+      ]
+    },
+    {
+      "id": "sub-selpercatinib",
+      "drug_name": "Retsevmo",
+      "active_substance": "selpercatinib",
+      "atc_code": "L01EX22",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Retsevmo (selpercatinib) – Authorised",
+          "indication": "Retsevmo as monotherapy is indicated for the treatment of adults with:  advanced RET fusion positive non small cell lung cancer (NSCLC) not previously treated with a RET inhibitor. For biomarker-based patient selection, see section 4.2.&nbsp;  Retsevmo as monotherapy is indicated for the treatment of adults and paediatric patients 2&nbsp; years of age and older with:  advanced RET fusion positive thyroid cancer who are radioactive iodine-refractory (if radioactive iodine is appropriate) . For biomarker-based patient selection, see section 4.2. advanced RET mutant medullary thyroid cancer (MTC)",
+          "summary": "EMA status: Authorised. MA date: 2021-02-11.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Retsevmo (selpercatinib) – Authorised",
+          "indication": "Retsevmo as monotherapy is indicated for the treatment of adults with:  advanced RET fusion positive non small cell lung cancer (NSCLC) not previously treated with a RET inhibitor. For biomarker-based patient selection, see section 4.2.&nbsp;  Retsevmo as monotherapy is indicated for the treatment of adults and paediatric patients 2&nbsp; years of age and older with:  advanced RET fusion positive thyroid cancer who are radioactive iodine-refractory (if radioactive iodine is appropriate) . For biomarker-based patient selection, see section 4.2. advanced RET mutant medullary thyroid cancer (MTC)",
+          "summary": "EMA status: Authorised. MA date: 2021-02-11.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo"
+        }
+      ]
+    },
+    {
+      "id": "sub-gadopiclenol",
+      "drug_name": "Elucirem",
+      "active_substance": "Gadopiclenol",
+      "atc_code": "V08CA12",
+      "therapeutic_area": "Paramagnetic contrast media",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vueway (Gadopiclenol) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only.Vueway is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
+          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vueway"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Elucirem (Gadopiclenol) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only.Elucirem is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
+          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elucirem"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Elucirem (Gadopiclenol) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only.Elucirem is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
+          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elucirem"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vueway (Gadopiclenol) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only.Vueway is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
+          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vueway"
+        }
+      ]
+    },
+    {
+      "id": "sub-seladelpar-lysine-dihydrate",
+      "drug_name": "Lyvdelzi (previously Seladelpar Gilead)",
+      "active_substance": "seladelpar lysine dihydrate",
+      "atc_code": "A05AX07",
+      "therapeutic_area": "Bile and liver therapy",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Lyvdelzi (previously Seladelpar Gilead) (seladelpar lysine dihydrate) – Authorised",
+          "indication": "Lyvdelzi is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults who have an inadequate response to UDCA alone, or as monotherapy in those unable to tolerate UDCA.",
+          "summary": "EMA status: Authorised. MA date: 2026-12-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyvdelzi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-20",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Lyvdelzi (previously Seladelpar Gilead) (seladelpar lysine dihydrate) – Authorised",
+          "indication": "Lyvdelzi is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults who have an inadequate response to UDCA alone, or as monotherapy in those unable to tolerate UDCA.",
+          "summary": "EMA status: Authorised. MA date: 2026-02-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyvdelzi"
+        }
+      ]
+    },
+    {
+      "id": "sub-fremanezumab",
+      "drug_name": "Ajovy",
+      "active_substance": "fremanezumab",
+      "atc_code": "N02CD03",
+      "therapeutic_area": "Calcitonin gene-related peptide (CGRP) antagonists",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ajovy (fremanezumab) – Authorised",
+          "indication": "Ajovy is indicated for prophylaxis of migraine in adults who have at least 4&nbsp;migraine days per month.",
+          "summary": "EMA status: Authorised. MA date: 2019-03-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ajovy"
+        }
+      ]
+    },
+    {
+      "id": "sub-chikungunya-virus-virus-like-particle-proteins-and-envelope-proteins-e1-and-e2-derived-from-chikv-senegal-strain-37997-produced-in-human-embryonic-kidney-cells-by-recombinant-dna-technology-adsorbed-on-aluminium-hydroxide-hydrated",
+      "drug_name": "Vimkunya",
+      "active_substance": "Chikungunya virus (CHIKV) virus-like particle (VLP) proteins (capsid protein (C) and envelope proteins E1 and E2) derived from CHIKV Senegal strain 37997 produced in human embryonic kidney cells by recombinant DNA technology, adsorbed on aluminium hydroxide, hydrated",
+      "atc_code": "",
+      "therapeutic_area": "Chikungunya virus",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vimkunya (Chikungunya virus (CHIKV) virus-like particle (VLP) proteins (capsid protein (C) and envelope proteins E1 and E2) derived from CHIKV Senegal strain 37997 produced in human embryonic kidney cells by recombinant DNA technology, adsorbed on aluminium hydroxide, hydrated) – Authorised",
+          "indication": "Vimkunya is indicated for active immunisation for the prevention of disease caused by chikungunya virus (CHIKV) in individuals 12 years and older. The use of this vaccine should be in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vimkunya"
+        }
+      ]
+    },
+    {
+      "id": "sub-tenofovir-alafenamide-fumarate",
+      "drug_name": "Vemlidy",
+      "active_substance": "tenofovir alafenamide fumarate",
+      "atc_code": "J05AF13",
+      "therapeutic_area": "Antivirals for systemic use",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vemlidy (tenofovir alafenamide fumarate) – Authorised",
+          "indication": "Vemlidy is indicated for the treatment of chronic hepatitis B (CHB) in adults and paediatric patients 6 years of age and older weighing at least 25 kg (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2017-01-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vemlidy"
+        }
+      ]
+    },
+    {
+      "id": "sub-measles-virus-enders-edmonston-strain-mumps-virus-jeryl-lynn-strain-rubella-virus-wistar-ra-27-3-strain",
+      "drug_name": "M-M-RVaxPro",
+      "active_substance": "measles virus Enders’ Edmonston strain (live, attenuated);mumps virus Jeryl Lynn (level B) strain (live, attenuated);rubella virus Wistar RA 27/3 strain (live, attenuated)",
+      "atc_code": "J07BD52",
+      "therapeutic_area": "Vaccines",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "M-M-RVaxPro (measles virus Enders’ Edmonston strain (live, attenuated);mumps virus Jeryl Lynn (level B) strain (live, attenuated);rubella virus Wistar RA 27/3 strain (live, attenuated)) – Authorised",
+          "indication": "M-M-RVaxPro is indicated for simultaneous vaccination against measles, mumps, and rubella in individuals 12 months or older. For use in measles outbreaks, or for post-exposure vaccination, or for use in previously unvaccinated children older than 12 months who are in contact with susceptible pregnant women, and persons likely to be susceptible to mumps and rubella.",
+          "summary": "EMA status: Authorised. MA date: 2006-05-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/m-m-rvaxpro"
+        }
+      ]
+    },
+    {
+      "id": "sub-denecimig",
+      "drug_name": "Frehemgo",
+      "active_substance": "denecimig",
+      "atc_code": "B02BX13",
+      "therapeutic_area": "Antihemorrhagics",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Frehemgo (denecimig) – Authorised",
+          "indication": "Frehemgo is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):  with FVIII inhibitors without FVIII inhibitors who have,  severe disease (FVIII &lt; 1%) moderate disease (FVIII ≥ 1% and ≤ 5%) requiring prophylaxis treatment.    This medicinal product can be used in all age groups.",
+          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
+        }
+      ]
+    },
+    {
+      "id": "name-moventig",
+      "drug_name": "Moventig",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-14",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Moventig får ett högre pris",
+          "indication": "Moventig (naloxegol), filmdragerad tablett, är avsett för behandling av förstoppning orsakad av smärtlindrande läkemedel, så kallade opioider, hos vuxna patienter med otillräckligt behandlingssvar på laxermedel. Moventig får ett högre pris från och med 1 januari 2027.",
+          "summary": "Moventig (naloxegol), filmdragerad tablett, är avsett för behandling av förstoppning orsakad av smärtlindrande läkemedel, så kallade opioider, hos vuxna patienter med otillräckligt behandlingssvar på laxermedel. Moventig får ett högre pris från och med 1 januari 2027.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-bifall/arkiv/2026-12-14-moventig-far-ett-hogre-pris.html"
+        }
+      ]
+    },
     {
       "id": "sub-ustekinumab",
       "drug_name": "Yesintek",
@@ -256,150 +1520,6 @@
           "indication": "Treatment of symptomatic chronic heart failure",
           "summary": "EMA status: Authorised. MA date: 2021-07-16.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/verquvo"
-        }
-      ]
-    },
-    {
-      "id": "sub-ranibizumab",
-      "drug_name": "Lucentis",
-      "active_substance": "ranibizumab",
-      "atc_code": "S01LA04",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-12-10",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fovlussea (ranibizumab) – Authorised",
-          "indication": "Fovlussea is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-12-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Lucentis (ranibizumab) – Authorised",
-          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
-          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Byooviz (ranibizumab) – Authorised",
-          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
-          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ximluci (ranibizumab) – Authorised",
-          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Susvimo (ranibizumab) – Authorised",
-          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
-          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-31",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranivisio (ranibizumab) – Authorised",
-          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rimmyrah (ranibizumab) – Authorised",
-          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rexatilux (ranibizumab) – Authorised",
-          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
         }
       ]
     },
@@ -767,50 +1887,6 @@
           "indication": "Fetcroja is indicated for the treatment of infections &nbsp; due to aerobic Gram-negative organisms in adults with limited treatment options (see sections 4.2, 4.4 and 5.1). Consideration should be given to official guidance on the appropriate use of antibacterial agents.",
           "summary": "EMA status: Authorised. MA date: 2020-04-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fetcroja"
-        }
-      ]
-    },
-    {
-      "id": "sub-somapacitan",
-      "drug_name": "Sogroya",
-      "active_substance": "somapacitan",
-      "atc_code": "H01AC07",
-      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
-      "latest_date": "2026-12-10",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-10",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sogroya (somapacitan) – Positive",
-          "indication": "Growth",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya-0"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sogroya (somapacitan) – Authorised",
-          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
-          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sogroya (somapacitan) – Positive",
-          "indication": "Growth",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
         }
       ]
     },
@@ -2820,340 +3896,6 @@
       ]
     },
     {
-      "id": "sub-denosumab",
-      "drug_name": "Bildyos",
-      "active_substance": "denosumab",
-      "atc_code": "M05BX04",
-      "therapeutic_area": "Drugs for treatment of bone diseases",
-      "latest_date": "2026-11-30",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zvogra (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osenvelt (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bildyos (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. Inpostmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hipfractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased riskof fractures. In men with prostate cancer receiving hormone ablation, denosumabsignificantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients atincreased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Jubereq (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp;Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jubereq"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yaxwer (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yaxwer"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Prolia (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Prolia significantly reduces the risk of vertebral, non vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Prolia significantly reduces the risk of vertebral fractures.",
-          "summary": "EMA status: Authorised. MA date: 2010-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vevzuo (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vevzuo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Wyost (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (SREs) (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.&nbsp; Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2024-05-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wyost"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Denosumab Ascend (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-08-28.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denosumab-ascend"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Degevma (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/degevma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Denbrayce (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/denbrayce"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xbryk (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbryk"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xbonzy (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osenvelt (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osenvelt"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Enwylma (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enwylma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bilprevda (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zadenvi (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, ZADENVI significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zadenvi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Izamby (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Izamby significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/izamby"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bomyntra (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone. Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bomyntra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Junod (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Junod significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Junod significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2025-06-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/junod"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Conexxence (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-07-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/conexxence"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Obodence (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/obodence"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kefdensis (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Kefdensis significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures&nbsp;(see section 5.1). In men with prostate cancer receiving hormone ablation, Kefdensis significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sec",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kefdensis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Acvybra (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Acvybra significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Acvybra significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/acvybra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xgeva (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2011-07-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xgeva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Evfraxy (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Evfraxy significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, Evfraxy significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5.1)",
-          "summary": "EMA status: Authorised. MA date: 2025-06-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evfraxy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osvyrti (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osvyrti"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vysribli (previously Denosumab Intas) (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see sectio",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vysribli"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Osqay (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2026-01-08.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osqay"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ponlimsi (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women Ponlimsi significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, Ponlimsi significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ponlimsi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zvogra (denosumab) – Authorised",
-          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1). Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zvogra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Stoboclo (denosumab) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo"
-        }
-      ]
-    },
-    {
       "id": "sub-lumasiran-sodium",
       "drug_name": "Oxlumo",
       "active_substance": "Lumasiran sodium",
@@ -3418,150 +4160,6 @@
           "indication": "Ulcerative colitis Entyvio is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a tumour necrosis factor alpha (TNF?) antagonist. Crohn’s disease Entyvio is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a tumour necrosis factor alpha (TNF?) antagonist. Pouchitis Entyvio is",
           "summary": "EMA status: Authorised. MA date: 2014-05-22.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/entyvio"
-        }
-      ]
-    },
-    {
-      "id": "sub-pegfilgrastim",
-      "drug_name": "Nylaspeg",
-      "active_substance": "pegfilgrastim",
-      "atc_code": "L03AA13",
-      "therapeutic_area": "Immunostimulants",
-      "latest_date": "2026-11-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fulphila (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fulphila"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-25",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Dyrupeg (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2025-03-28.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dyrupeg"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-04",
-          "update_type": "new_drug",
-          "status": "Authorised",
-          "title": "Nylaspeg (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-11-04.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nylaspeg"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cavoley (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2026-09-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cavoley"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-02",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ziextenzo (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2018-11-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ziextenzo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Grasustek (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2019-06-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/grasustek"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fulphila (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fulphila"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Dyrupeg (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2025-03-28.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dyrupeg"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pelgraz (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2018-09-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pelgraz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cegfila (previously Pegfilgrastim Mundipharma) (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2019-12-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cegfila"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pelmeg (pegfilgrastim) – Authorised",
-          "indication": "To reduce the duration of neutropenia and the incidence of febrile neutropenia due to chemotherapy.",
-          "summary": "EMA status: Authorised. MA date: 2018-11-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pelmeg"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vivlipeg (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2025-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vivlipeg"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Nyvepria (pegfilgrastim) – Authorised",
-          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
-          "summary": "EMA status: Authorised. MA date: 2020-11-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nyvepria"
         }
       ]
     },
@@ -8254,40 +8852,6 @@
       ]
     },
     {
-      "id": "sub-onasemnogene-abeparvovec",
-      "drug_name": "Itvisma",
-      "active_substance": "onasemnogene abeparvovec",
-      "atc_code": "M09AX09",
-      "therapeutic_area": "Other drugs for disorders of the musculo-skeletal system",
-      "latest_date": "2026-11-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Itvisma (onasemnogene abeparvovec) – Authorised",
-          "indication": "Itvisma is indicated for the treatment of 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene in patients 2 years of age and older.",
-          "summary": "EMA status: Authorised. MA date: 2026-06-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zolgensma (onasemnogene abeparvovec) – Authorised",
-          "indication": "Zolgensma is indicated for the treatment of:  patients with 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene and a clinical diagnosis of SMA Type 1, or patients with 5q SMA with a bi-allelic mutation in the SMN1 gene and up to 3 copies of the SMN2 gene.",
-          "summary": "EMA status: Authorised. MA date: 2020-05-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
-        }
-      ]
-    },
-    {
       "id": "sub-dupilumab",
       "drug_name": "Dupixent",
       "active_substance": "dupilumab",
@@ -8877,30 +9441,6 @@
           "indication": "Yargesa is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Yargesa may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Yargesa is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
           "summary": "EMA status: Authorised. MA date: 2017-03-22.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yargesa"
-        }
-      ]
-    },
-    {
-      "id": "sub-ibuprofen",
-      "drug_name": "Vlustozik (previously Ibuprofen Gen.Orph)",
-      "active_substance": "Ibuprofen",
-      "atc_code": "C01EB16",
-      "therapeutic_area": "Other cardiac preparations",
-      "latest_date": "2026-11-03",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vlustozik (previously Ibuprofen Gen.Orph) (Ibuprofen) – Authorised",
-          "indication": "Treatment of a haemodynamically significant patent ductus arteriosus in preterm newborn infants less than 34 weeks of gestational age",
-          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vlustozik"
         }
       ]
     },
@@ -12032,30 +12572,6 @@
           "indication": "Concentrate for solution for infusion Prevention of skeletal events (pathological fractures, bone complications requiring radiotherapy or surgery) in patients with breast cancer and bone metastases. Treatment of tumour-induced hypercalcaemia with or without metastases. Film-coated Tablets Prevention of skeletal events (pathological fractures, bone complications requiring radiotherapy or surgery) in patients with breast cancer and bone metastases.",
           "summary": "EMA status: Authorised. MA date: 2011-01-21.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/iasibon"
-        }
-      ]
-    },
-    {
-      "id": "sub-nemolizumab",
-      "drug_name": "Nemluvio",
-      "active_substance": "nemolizumab",
-      "atc_code": "D11AH12",
-      "therapeutic_area": "Other dermatological preparations",
-      "latest_date": "2026-10-14",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Nemluvio (nemolizumab) – Authorised",
-          "indication": "Atopic dermatitis (AD)&nbsp;Nemluvio is indicated for the treatment of moderate-to-severe atopic dermatitis in patients aged 12 years and older who are candidates for systemic therapy. Prurigo nodularis (PN)&nbsp;Nemluvio is indicated for the treatment of adults with moderate-to-severe prurigo nodularis who are candidates for systemic therapy.",
-          "summary": "EMA status: Authorised. MA date: 2025-02-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nemluvio"
         }
       ]
     },
@@ -15712,30 +16228,6 @@
       ]
     },
     {
-      "id": "sub-evolocumab",
-      "drug_name": "Repatha",
-      "active_substance": "Evolocumab",
-      "atc_code": "C10AX13",
-      "therapeutic_area": "Lipid modifying agents",
-      "latest_date": "2026-09-04",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Repatha (Evolocumab) – Authorised",
-          "indication": "Hypercholesterolaemia and mixed dyslipidaemia Repatha is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia, as an adjunct to diet:  in combination with a statin or statin with other lipid lowering therapies in patients unable to reach LDL-C goals with the maximum tolerated dose of a statin or, alone or in combination with other lipid-lowering therapies in patients who are statin-intolerant, or for whom a statin is contraindicated.  Homozygous familial hypercholesterolaemia Repatha is indicated in adults and adolescents aged 1",
-          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
-        }
-      ]
-    },
-    {
       "id": "sub-azacitidine",
       "drug_name": "Onureg",
       "active_substance": "azacitidine",
@@ -16439,30 +16931,6 @@
           "indication": "Ozurdex is indicated for the treatment of adult patients with macular oedema following either branch retinal-vein occlusion (BRVO) or central retinal-vein occlusion (CRVO). Ozurdex is indicated for the treatment of adult patients with inflammation of the posterior segment of the eye presenting as noninfectious uveitis. Ozurdex is indicated for the treatment of adult patients with visual impairment due to diabetic macular oedema (DME) who are pseudophakic or who are considered insufficiently responsive to, or unsuitable for non-corticosteroid therapy.",
           "summary": "EMA status: Authorised. MA date: 2010-07-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ozurdex"
-        }
-      ]
-    },
-    {
-      "id": "sub-risankizumab",
-      "drug_name": "Skyrizi",
-      "active_substance": "risankizumab",
-      "atc_code": "L04AC18",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-08-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Skyrizi (risankizumab) – Authorised",
-          "indication": "Adult plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasis  Skyrizi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6&nbsp;years who are candidates for systemic therapy.  Psoriatic Arthritis  Skyrizi, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adults who have had an inadequate response or who have been intolerant to one or more disease-mod",
-          "summary": "EMA status: Authorised. MA date: 2019-04-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi"
         }
       ]
     },
@@ -17727,30 +18195,6 @@
       ]
     },
     {
-      "id": "sub-asciminib-hydrochloride",
-      "drug_name": "Scemblix",
-      "active_substance": "asciminib hydrochloride",
-      "atc_code": "L01EA06",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-08-07",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-07",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Scemblix (asciminib hydrochloride) – Authorised",
-          "indication": "Scemblix is indicated for the treatment of adult patients with Philadelphia chromosome positive chronic myeloid leukaemia in chronic phase (Ph+ CML CP). Scemblix is indicated for the treatment of adult patients with Ph+ CML-CP with the T315I mutation who are resistant to, intolerant to or ineligible for ponatinib (see section&nbsp;5.1).",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scemblix"
-        }
-      ]
-    },
-    {
       "id": "sub-avanafil",
       "drug_name": "Spedra",
       "active_substance": "avanafil",
@@ -18613,30 +19057,6 @@
       ]
     },
     {
-      "id": "sub-siponimod-fumaric-acid",
-      "drug_name": "Mayzent",
-      "active_substance": "siponimod fumaric acid",
-      "atc_code": "L04",
-      "therapeutic_area": "Selective immunosuppressants",
-      "latest_date": "2026-07-30",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Mayzent (siponimod fumaric acid) – Authorised",
-          "indication": "Mayzent is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) with active disease evidenced by relapses or imaging features of inflammatory activity.",
-          "summary": "EMA status: Authorised. MA date: 2020-01-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mayzent"
-        }
-      ]
-    },
-    {
       "id": "sub-fentanyl",
       "drug_name": "PecFent",
       "active_substance": "fentanyl",
@@ -19301,30 +19721,6 @@
           "indication": "Inhixa is indicated for adults for:  Prophylaxis of venous thromboembolism, particularly in patients undergoing orthopaedic, general or oncological surgery. Prophylaxis of venous thromboembolism in patients bedridden due to acute illnesses including acute heart failure, acute respiratory failure, severe infections, as well as exacerbation of rheumatic diseases causing immobilisation of the patient (applies to strengths of 40 mg/0.4 mL). Treatment of deep vein thrombosis (DVT), complicated or uncomplicated by pulmonary embolism. Treatment of unstable angina and non Q wave myocardial infarction,",
           "summary": "EMA status: Authorised. MA date: 2016-09-15.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inhixa"
-        }
-      ]
-    },
-    {
-      "id": "sub-pneumococcal-polysaccharide-conjugate-vaccine",
-      "drug_name": "Vaxneuvance",
-      "active_substance": "pneumococcal polysaccharide conjugate vaccine (adsorbed)",
-      "atc_code": "J07AL02",
-      "therapeutic_area": "pneumococcus, purified polysaccharides antigen conjugated",
-      "latest_date": "2026-07-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vaxneuvance (pneumococcal polysaccharide conjugate vaccine (adsorbed)) – Authorised",
-          "indication": "Vaxneuvance is indicated for active immunisation for the prevention of invasive disease, pneumonia and acute otitis media caused by Streptococcus pneumoniae in infants, children and adolescents from 6 weeks to less than 18 years of age. Vaxneuvance is indicated for active immunisation for the prevention of invasive disease and pneumonia caused by Streptococcus pneumoniae in individuals 18 years of age and older. See sections 4.4 and 5.1 for information on protection against specific pneumococcal serotypes. The use of Vaxneuvance should be in accordance with official recommendations.",
-          "summary": "EMA status: Authorised. MA date: 2021-12-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxneuvance"
         }
       ]
     },
@@ -20102,30 +20498,6 @@
           "indication": "Redemplo is indicated as an adjunct to diet to reduce triglyceride levels in adult patients with familial chylomicronaemia syndrome (FCS) (see section 4.2 for patient selection criteria).",
           "summary": "EMA status: Authorised. MA date: 2026-06-19.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/redemplo"
-        }
-      ]
-    },
-    {
-      "id": "sub-selpercatinib",
-      "drug_name": "Retsevmo",
-      "active_substance": "selpercatinib",
-      "atc_code": "L01EX22",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-07-03",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Retsevmo (selpercatinib) – Authorised",
-          "indication": "Retsevmo as monotherapy is indicated for the treatment of adults with:  advanced RET fusion positive non small cell lung cancer (NSCLC) not previously treated with a RET inhibitor. For biomarker-based patient selection, see section 4.2.&nbsp;  Retsevmo as monotherapy is indicated for the treatment of adults and paediatric patients 2&nbsp; years of age and older with:  advanced RET fusion positive thyroid cancer who are radioactive iodine-refractory (if radioactive iodine is appropriate) . For biomarker-based patient selection, see section 4.2. advanced RET mutant medullary thyroid cancer (MTC)",
-          "summary": "EMA status: Authorised. MA date: 2021-02-11.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo"
         }
       ]
     },
@@ -25724,40 +26096,6 @@
       ]
     },
     {
-      "id": "sub-gadopiclenol",
-      "drug_name": "Elucirem",
-      "active_substance": "Gadopiclenol",
-      "atc_code": "V08CA12",
-      "therapeutic_area": "Paramagnetic contrast media",
-      "latest_date": "2026-03-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-03-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Elucirem (Gadopiclenol) – Authorised",
-          "indication": "This medicinal product is for diagnostic use only.Elucirem is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
-          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elucirem"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vueway (Gadopiclenol) – Authorised",
-          "indication": "This medicinal product is for diagnostic use only.Vueway is indicated in adults and children from birth for contrast-enhanced magnetic resonance imaging (MRI) to improve detection and visualization of pathologies with disruption of the blood-brain-barrier (BBB) and/or abnormal vascularity of:- the brain, spine, and associated tissues of the central nervous system (CNS);- the liver, kidney, pancreas, breast, lung, prostate, and musculoskeletal system.It should be used only when diagnostic information is essential and not available with unenhanced MRI.",
-          "summary": "EMA status: Authorised. MA date: 2023-12-07.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vueway"
-        }
-      ]
-    },
-    {
       "id": "sub-lenalidomide-hydrochloride-monohydrate",
       "drug_name": "Lenalidomide Krka (previously Lenalidomide Krka d.d. Novo mesto)",
       "active_substance": "lenalidomide hydrochloride monohydrate",
@@ -26744,30 +27082,6 @@
           "indication": "Palonosetron Accord is indicated in adults for:  the prevention of acute nausea and vomiting associated with highly emetogenic cancer chemotherapy, the prevention of nausea and vomiting associated with moderately emetogenic cancer chemotherapy.  Palonosetron Accord is indicated in paediatric patients 1 month of age and older for:  The prevention of acute nausea and vomiting associated with highly emetogenic cancer chemotherapy and prevention of nausea and vomiting associated with moderately emetogenic cancer chemotherapy.",
           "summary": "EMA status: Authorised. MA date: 2016-05-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/palonosetron-accord"
-        }
-      ]
-    },
-    {
-      "id": "sub-seladelpar-lysine-dihydrate",
-      "drug_name": "Lyvdelzi (previously Seladelpar Gilead)",
-      "active_substance": "seladelpar lysine dihydrate",
-      "atc_code": "A05AX07",
-      "therapeutic_area": "Bile and liver therapy",
-      "latest_date": "2026-02-20",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-02-20",
-          "update_type": "new_drug",
-          "status": "Authorised",
-          "title": "Lyvdelzi (previously Seladelpar Gilead) (seladelpar lysine dihydrate) – Authorised",
-          "indication": "Lyvdelzi is indicated for the treatment of primary biliary cholangitis (PBC) in combination with ursodeoxycholic acid (UDCA) in adults who have an inadequate response to UDCA alone, or as monotherapy in those unable to tolerate UDCA.",
-          "summary": "EMA status: Authorised. MA date: 2026-02-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyvdelzi"
         }
       ]
     },
