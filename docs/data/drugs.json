@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T02:56:23Z",
+  "generated_at": "2026-12-16T02:41:45Z",
   "counts": {
-    "total": 1012,
-    "ema": 843,
+    "total": 1016,
+    "ema": 847,
     "tlv": 146,
     "nt_radet": 49
   },
@@ -13,12 +13,22 @@
       "active_substance": "ranibizumab",
       "atc_code": "S01LA04",
       "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
       ],
       "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
         {
           "source": "EMA",
           "date": "2026-12-14",
@@ -172,71 +182,67 @@
       ]
     },
     {
-      "id": "sub-somapacitan",
-      "drug_name": "Sogroya",
-      "active_substance": "somapacitan",
-      "atc_code": "H01AC07",
-      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
-      "latest_date": "2026-12-14",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sogroya (somapacitan) – Authorised",
-          "indication": "Paediatric patients   Sogroya is indicated for treatment of growth failure in children and adolescents in the following indications:  The replacement of endogenous growth hormone (GH), aged 3&nbsp;years and above due to growth hormone deficiency (paediatric GHD), Growth disturbance (current height SDS &lt; -2.5 and parental adjusted height SDS &lt; -1) in short children born small for gestational age (SGA), with a birth weight and/or length below -2 SD, who failed to show catch-up growth (HV SDS &lt; 0 during the last year) by 4 years of age or later, Noonan syndrome (NS) Children with idiopat",
-          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-10",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sogroya (somapacitan) – Positive",
-          "indication": "Growth",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya-0"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sogroya (somapacitan) – Authorised",
-          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
-          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Sogroya (somapacitan) – Positive",
-          "indication": "Growth",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
-        }
-      ]
-    },
-    {
       "id": "sub-denosumab",
       "drug_name": "Bildyos",
       "active_substance": "denosumab",
       "atc_code": "M05BX04",
       "therapeutic_area": "Drugs for treatment of bone diseases",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
       ],
       "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zadenvi (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures (see section 5.1). In men with prostate cancer receiving hormone ablation, ZADENVI significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture (see section 5",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zadenvi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Enwylma (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone (see section 5.1).Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enwylma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Osvyrti (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-05-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/osvyrti"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bilprevda (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bilprevda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bildyos (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. Inpostmenopausal women, denosumab significantly reduces the risk of vertebral, non-vertebral and hipfractures. Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased riskof fractures. In men with prostate cancer receiving hormone ablation, denosumabsignificantly reduces the risk of vertebral fractures. Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients atincreased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bildyos"
+        },
         {
           "source": "EMA",
           "date": "2026-12-14",
@@ -575,12 +581,22 @@
       "active_substance": "pegfilgrastim",
       "atc_code": "L03AA13",
       "therapeutic_area": "Immunostimulants",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
       ],
       "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cavoley (pegfilgrastim) – Authorised",
+          "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
+          "summary": "EMA status: Authorised. MA date: 2026-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cavoley"
+        },
         {
           "source": "EMA",
           "date": "2026-12-14",
@@ -720,6 +736,1212 @@
           "indication": "Reduction in the duration of neutropenia and the incidence of febrile neutropenia in adult patients treated with cytotoxic chemotherapy for malignancy (with the exception of chronic myeloid leukaemia and myelodysplastic syndromes).",
           "summary": "EMA status: Authorised. MA date: 2020-11-18.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nyvepria"
+        }
+      ]
+    },
+    {
+      "id": "sub-oseltamivir",
+      "drug_name": "Tamiflu",
+      "active_substance": "oseltamivir",
+      "atc_code": "J05AH02",
+      "therapeutic_area": "Antivirals for systemic use",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ebilfumin (oseltamivir) – Authorised",
+          "indication": "Treatment of influenzaIn patients one year of age and older who present with symptoms typical of influenza, when influenza virus is circulating in the community. Ebilfumin is indicated for the treatment of infants less than 1 year of age during a pandemic influenza outbreak (see section 5.2 of the SmPC). The treating physician should take into account the pathogenicity of the circulating strain and the underlying condition of the patient to ensure there is a potential benefit to the child. Prevention of influenzaPost-exposure prevention in individuals 1 year of age or older following contact w",
+          "summary": "EMA status: Authorised. MA date: 2014-05-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebilfumin"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tamiflu (oseltamivir) – Authorised",
+          "indication": "Treatment of influenza Tamiflu is indicated in adults and children including full term neonates who present with symptoms typical of influenza, when influenza virus is circulating in the community. Efficacy has been demonstrated when treatment is initiated within two days of first onset of symptoms.Prevention of influenza  Post-exposure prevention in individuals one year of age or older following contact with a clinically diagnosed influenza case when influenza virus is circulating in the community. The appropriate use of Tamiflu for prevention of influenza should be determined on a case-by-ca",
+          "summary": "EMA status: Authorised. MA date: 2002-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tamiflu"
+        }
+      ]
+    },
+    {
+      "id": "sub-darolutamide",
+      "drug_name": "Nubeqa",
+      "active_substance": "darolutamide",
+      "atc_code": "L02BB",
+      "therapeutic_area": "Endocrine therapy",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nubeqa (darolutamide) – Authorised",
+          "indication": "NUBEQA is indicated for the treatment of adult men with  non‑metastatic castration resistant prostate cancer (nmCRPC) who are at high risk of developing metastatic disease (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with androgen deprivation therapy (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with docetaxel and androgen deprivation therapy (see section&nbsp;5.1).",
+          "summary": "EMA status: Authorised. MA date: 2020-03-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nubeqa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nubeqa (darolutamide) – Authorised",
+          "indication": "NUBEQA is indicated for the treatment of adult men with  non‑metastatic castration resistant prostate cancer (nmCRPC) who are at high risk of developing metastatic disease (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with androgen deprivation therapy (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with docetaxel and androgen deprivation therapy (see section&nbsp;5.1).",
+          "summary": "EMA status: Authorised. MA date: 2020-03-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nubeqa"
+        }
+      ]
+    },
+    {
+      "id": "sub-abatacept",
+      "drug_name": "Orencia",
+      "active_substance": "abatacept",
+      "atc_code": "L04AA24",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Orencia (abatacept) – Authorised",
+          "indication": "Rheumatoid arthritis Orencia, in combination with methotrexate, is indicated for:  the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who responded inadequately to previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate (MTX) or a tumour necrosis factor (TNF)-alpha inhibitor. the treatment of highly active and progressive disease in adult patients with rheumatoid arthritis not previously treated with methotrexate.  A reduction in the progression of joint damage and improvement of physical function have been de",
+          "summary": "EMA status: Authorised. MA date: 2007-05-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orencia"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Orencia (abatacept) – Authorised",
+          "indication": "Rheumatoid arthritis Orencia, in combination with methotrexate, is indicated for:  the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who responded inadequately to previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate (MTX) or a tumour necrosis factor (TNF)-alpha inhibitor. the treatment of highly active and progressive disease in adult patients with rheumatoid arthritis not previously treated with methotrexate.  A reduction in the progression of joint damage and improvement of physical function have been de",
+          "summary": "EMA status: Authorised. MA date: 2007-05-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orencia"
+        }
+      ]
+    },
+    {
+      "id": "sub-insulin-icodec-semaglutide",
+      "drug_name": "Kyinsu",
+      "active_substance": "insulin icodec;semaglutide",
+      "atc_code": "A10AE57",
+      "therapeutic_area": "Insulins and analogues for injection, long-acting",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kyinsu (insulin icodec;semaglutide) – Authorised",
+          "indication": "Kyinsu is indicated for the treatment of adults with insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise in addition to oral antidiabetic medicinal products. For study results with respect to combinations, effects on glycaemic control, and the populations studied,see sections 4.4, 4.5 and 5.1.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kyinsu (insulin icodec;semaglutide) – Authorised",
+          "indication": "Kyinsu is indicated for the treatment of adults with type 2 diabetes mellitus insufficiently controlled on basal insulin or glucagon-like peptide 1 (GLP-1) receptor agonists as an adjunct to diet and exercise in addition to oral antidiabetic medicinal products. For study results with respect to combinations, effects on glycaemic control, and the populations studied, see sections 4.4, 4.5 and 5.1.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-15",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Kyinsu (insulin icodec;semaglutide) – Positive",
+          "indication": "Diabetes Mellitus, Type 2",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/kyinsu"
+        }
+      ]
+    },
+    {
+      "id": "sub-avapritinib",
+      "drug_name": "Ayvakyt",
+      "active_substance": "avapritinib",
+      "atc_code": "L01EX18",
+      "therapeutic_area": "Other antineoplastic agents;Protein kinase inhibitors",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ayvakyt (avapritinib) – Authorised",
+          "indication": "Unresectable or metastatic gastrointestinal stromal tumour (GIST) AYVAKYT is indicated as monotherapy for the treatment of adult patients with unresectable or metastatic gastrointestinal stromal tumours (GIST) harbouring the platelet-derived growth factor receptor alpha (PDGFRA) D842V mutation. Advanced systemic mastocytosis (AdvSM) AYVAKYT is indicated as monotherapy for the treatment of adult patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with an associated haematological neoplasm (SM-AHN) or mast cell leukaemia (MCL), after at least one systemic therapy. Indolen",
+          "summary": "EMA status: Authorised. MA date: 2020-09-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ayvakyt"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ayvakyt (avapritinib) – Authorised",
+          "indication": "Unresectable or metastatic gastrointestinal stromal tumour (GIST) AYVAKYT is indicated as monotherapy for the treatment of adult patients with unresectable or metastatic gastrointestinal stromal tumours (GIST) harbouring the platelet-derived growth factor receptor alpha (PDGFRA) D842V mutation. Advanced systemic mastocytosis (AdvSM) AYVAKYT is indicated as monotherapy for the treatment of adult patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with an associated haematological neoplasm (SM-AHN) or mast cell leukaemia (MCL), after at least one systemic therapy. Indolen",
+          "summary": "EMA status: Authorised. MA date: 2020-09-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ayvakyt"
+        }
+      ]
+    },
+    {
+      "id": "sub-palopegteriparatide",
+      "drug_name": "Yorvipath",
+      "active_substance": "palopegteriparatide",
+      "atc_code": "H05AA",
+      "therapeutic_area": "Calcium homeostasis",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yorvipath (palopegteriparatide) – Authorised",
+          "indication": "Yorvipath is a parathyroid hormone (PTH) replacement therapy indicated for the treatment of adults with chronic hypoparathyroidism",
+          "summary": "EMA status: Authorised. MA date: 2023-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorvipath"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yorvipath (palopegteriparatide) – Authorised",
+          "indication": "Yorvipath is a parathyroid hormone (PTH) replacement therapy indicated for the treatment of adults with chronic hypoparathyroidism",
+          "summary": "EMA status: Authorised. MA date: 2023-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorvipath"
+        }
+      ]
+    },
+    {
+      "id": "sub-olezarsen-sodium",
+      "drug_name": "Tryngolza",
+      "active_substance": "olezarsen sodium",
+      "atc_code": "C10AX",
+      "therapeutic_area": "Lipid modifying agents",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tryngolza (olezarsen sodium) – Authorised",
+          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS). Tryngolza is indicated as an adjunct to diet, in combination with other lipid-lowering therapies, for the treatment of adult patients with severe hypertriglyceridaemia (sHTG, fasting triglyceride levels of ≥ 880 mg/dL [≥ 10 mmol/L]).",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tryngolza (olezarsen sodium) – Authorised",
+          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS).&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
+        }
+      ]
+    },
+    {
+      "id": "sub-adalimumab",
+      "drug_name": "Idacio",
+      "active_substance": "adalimumab",
+      "atc_code": "L04AB04",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imraldi (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Imraldi in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Imraldi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint d",
+          "summary": "EMA status: Authorised. MA date: 2017-08-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imraldi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Idacio (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Idacio in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Idacio can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint dam",
+          "summary": "EMA status: Authorised. MA date: 2019-04-02.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/idacio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Humira (adalimumab) – Authorised",
+          "indication": "Please refer to the product information document.",
+          "summary": "EMA status: Authorised. MA date: 2003-09-08.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humira"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-25",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yuflyma (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Yuflyma in combination with methotrexate, is indicated for: - the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. - the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Yuflyma can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint",
+          "summary": "EMA status: Authorised. MA date: 2021-02-11.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yuflyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Hulio (adalimumab) – Authorised",
+          "indication": "Juvenile idiopathic arthritis&nbsp; Polyarticular juvenile idiopathic arthritis&nbsp; Hulio in combination with methotrexate is indicated for the treatment of active polyarticular juvenile idiopathic arthritis, in patients from the age of 2 years who have had an inadequate response to one or more disease-modifying anti-rheumatic drugs (DMARDs). Hulio can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate (for the efficacy in monotherapy see section 5.1). Adalimumab has not been studied in patients aged less than 2 years",
+          "summary": "EMA status: Authorised. MA date: 2018-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hulio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Amgevita (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis&nbsp; Amgevita in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  &nbsp;Amgevita can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. &nbsp;Amgevita reduces the rate of progression of joint ",
+          "summary": "EMA status: Authorised. MA date: 2017-03-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amgevita"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Hukyndra (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis \t\t\tHukyndra in combination with methotrexate, is indicated for: \t\t\t- the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate. \t\t\t- the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of ",
+          "summary": "EMA status: Authorised. MA date: 2021-11-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hukyndra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-13",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Libmyris (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Libmyris in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Libmyris can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression",
+          "summary": "EMA status: Authorised. MA date: 2021-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/libmyris"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Hefiya (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Hefiya in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Hefiya can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint dam",
+          "summary": "EMA status: Authorised. MA date: 2018-07-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hefiya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imraldi (adalimumab) – Authorised",
+          "indication": "Rheumatoid arthritis Imraldi in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Imraldi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint d",
+          "summary": "EMA status: Authorised. MA date: 2017-08-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imraldi"
+        }
+      ]
+    },
+    {
+      "id": "sub-follitropin-alfa",
+      "drug_name": "GONAL-f",
+      "active_substance": "follitropin alfa",
+      "atc_code": "G03GA05",
+      "therapeutic_area": "Sex hormones and modulators of the genital system",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ovaleap (follitropin alfa) – Authorised",
+          "indication": "In adult women  Anovulation (including polycystic ovarian syndrome) in women who have been unresponsive to treatment with clomifene citrate; Stimulation of multifollicular development in women undergoing superovulation for assisted reproductive technologies (ART) such as in vitro fertilisation (IVF), gamete intra-fallopian transfer and zygote intra-fallopian transfer; Ovaleap in association with a luteinising hormone (LH) preparation is recommended for the stimulation of follicular development in women with severe LH and FSH deficiency. In clinical trials these patients were defined by an endo",
+          "summary": "EMA status: Authorised. MA date: 2013-09-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ovaleap"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "GONAL-f (follitropin alfa) – Authorised",
+          "indication": "Anovulation (including polycystic ovarian disease, PCOD) in women who have been unresponsive to treatment with clomiphene citrate. Stimulation of multifollicular development in patients undergoing superovulation for assisted reproductive technologies (ART) such as in-vitro fertilisation (IVF), gamete intra-fallopian transfer (GIFT) and zygote intra-fallopian transfer (ZIFT). GONAL-f in association with a luteinising hormone (LH) preparation is recommended for the stimulation of follicular development in women with severe LH and FSH deficiency. In clinical trials these patients were defined by ",
+          "summary": "EMA status: Authorised. MA date: 1995-10-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gonal-f"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-13",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bemfola (follitropin alfa) – Authorised",
+          "indication": "In adult women:  anovulation (including polycystic ovarian disease, PCOD) in women who have been unresponsive to treatment with clomiphene citrate; stimulation of multifollicular development in patients undergoing superovulation for assisted reproductive technologies (ART) such as in vitro fertilisation (IVF), gamete intra-fallopian transfer (GIFT) and zygote intra-fallopian transfer (ZIFT); follitropin alfa in association with a luteinising hormone (LH) preparation is recommended for the stimulation of follicular development in women with severe LH and FSH deficiency. In clinical trials these",
+          "summary": "EMA status: Authorised. MA date: 2014-03-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bemfola"
+        }
+      ]
+    },
+    {
+      "id": "sub-efgartigimod-alfa",
+      "drug_name": "Vyvgart",
+      "active_substance": "efgartigimod alfa",
+      "atc_code": "L04AA58",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vyvgart (efgartigimod alfa) – Authorised",
+          "indication": "Vyvgart is indicated as- an add-on to standard therapy for the treatment of adult patients with generalised Myasthenia Gravis (gMG) who are antiacetylcholine receptor (AChR) antibody positive.- monotherapy for the treatment of adult patients with progressive or relapsing active chronic inflammatory demyelinating polyneuropathy (CIDP) after prior treatment with corticosteroids or immunoglobulins.",
+          "summary": "EMA status: Authorised. MA date: 2022-08-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vyvgart (efgartigimod alfa) – Authorised",
+          "indication": "Vyvgart is indicated as- an add-on to standard therapy for the treatment of adult patients with generalised Myasthenia Gravis (gMG) who are antiacetylcholine receptor (AChR) antibody positive.- monotherapy for the treatment of adult patients with progressive or relapsing active chronic inflammatory demyelinating polyneuropathy (CIDP) after prior treatment with corticosteroids or immunoglobulins.",
+          "summary": "EMA status: Authorised. MA date: 2022-08-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart"
+        }
+      ]
+    },
+    {
+      "id": "sub-givinostat-hydrochloride-monohydrate",
+      "drug_name": "Duvyzat",
+      "active_substance": "givinostat hydrochloride monohydrate",
+      "atc_code": "M09AX14",
+      "therapeutic_area": "Other drugs for disorders of the musculo-skeletal system",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Duvyzat (givinostat hydrochloride monohydrate) – Authorised",
+          "indication": "Duvyzat is indicated for the treatment of Duchenne muscular dystrophy (DMD) in ambulant patients, aged 6 years and older, and with concomitant corticosteroid treatment.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-06.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duvyzat"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Duvyzat (givinostat hydrochloride monohydrate) – Authorised",
+          "indication": "Duvyzat is indicated for the treatment of Duchenne muscular dystrophy (DMD) in ambulant patients, aged 6 years and older, and with concomitant corticosteroid treatment.",
+          "summary": "EMA status: Authorised. MA date: 2025-06-06.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duvyzat"
+        }
+      ]
+    },
+    {
+      "id": "sub-tolebrutinib",
+      "drug_name": "Cenrifki",
+      "active_substance": "tolebrutinib",
+      "atc_code": "L04AA62",
+      "therapeutic_area": "Selective immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cenrifki (tolebrutinib) – Authorised",
+          "indication": "Cenrifki is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) without relapses in the last 2 years.",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-07",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cenrifki (tolebrutinib) – Authorised",
+          "indication": "Cenrifki is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) without relapses in the last 2 years.",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+        }
+      ]
+    },
+    {
+      "id": "sub-pomalidomide",
+      "drug_name": "Pomalidomide Teva",
+      "active_substance": "Pomalidomide",
+      "atc_code": "L04AX06",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Viatris (Pomalidomide) – Authorised",
+          "indication": "Pomalidomide Viatris in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide.Pomalidomide Viatris in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
+          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-viatris"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Teva (Pomalidomide) – Authorised",
+          "indication": "Pomalidomide Teva in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Teva in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2024-11-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-teva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Krka (Pomalidomide) – Authorised",
+          "indication": "Pomalidomide Krka in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Krka in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2024-07-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-krka"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Accord (Pomalidomide) – Authorised",
+          "indication": "Pomalidomide Accord in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Accord in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2024-07-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-accord"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Zentiva (Pomalidomide) – Authorised",
+          "indication": "Treatment of adults with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Zentiva in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
+          "summary": "EMA status: Authorised. MA date: 2024-07-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-zentiva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pomalidomide Viatris (Pomalidomide) – Authorised",
+          "indication": "Pomalidomide Viatris in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide.Pomalidomide Viatris in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
+          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-viatris"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imnovid (previously Pomalidomide Celgene) (Pomalidomide) – Authorised",
+          "indication": "Imnovid in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Imnovid in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
+          "summary": "EMA status: Authorised. MA date: 2013-08-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imnovid"
+        }
+      ]
+    },
+    {
+      "id": "sub-sacituzumab-govitecan",
+      "drug_name": "Trodelvy",
+      "active_substance": "sacituzumab govitecan",
+      "atc_code": "L01FX06",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Trodelvy (sacituzumab govitecan) – Authorised",
+          "indication": "Triple-Negative Breast Cancer&nbsp; Trodelvy is indicated:&nbsp;  as monotherapy for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (TNBC) who have not received prior systemic therapy for metastatic disease and who are not candidates for PD-1 or PD-L1 inhibitor therapy (see section 5.1). as monotherapy for the treatment of adult patients with unresectable or metastatic TNBC who have received two or more prior systemic therapies, including at least one of them for advanced disease (see section 5.1)&nbsp; &nbsp;  HR-Positive, HER2-N",
+          "summary": "EMA status: Authorised. MA date: 2021-11-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trodelvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Trodelvy (sacituzumab govitecan) – Authorised",
+          "indication": "Triple-Negative Breast Cancer&nbsp; Trodelvy is indicated:&nbsp;  as monotherapy for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (TNBC) who have not received prior systemic therapy for metastatic disease and who are not candidates for PD-1 or PD-L1 inhibitor therapy (see section 5.1). as monotherapy for the treatment of adult patients with unresectable or metastatic TNBC who have received two or more prior systemic therapies, including at least one of them for advanced disease (see section 5.1)&nbsp; &nbsp;  HR-Positive, HER2-N",
+          "summary": "EMA status: Authorised. MA date: 2021-11-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trodelvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-23",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Trodelvy (sacituzumab govitecan) – Positive",
+          "indication": "Breast Neoplasms;Triple Negative Breast Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/trodelvy"
+        }
+      ]
+    },
+    {
+      "id": "sub-clopidogrel-acetylsalicylic-acid",
+      "drug_name": "DuoPlavin",
+      "active_substance": "clopidogrel;acetylsalicylic acid",
+      "atc_code": "B01AC30",
+      "therapeutic_area": "Antithrombotic agents",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "DuoPlavin (clopidogrel;acetylsalicylic acid) – Authorised",
+          "indication": "DuoPlavin is indicated for the secondary prevention of atherothrombotic events in adult patients already taking both clopidogrel and acetylsalicylic acid (ASA). DuoPlavin is a fixed-dose combination medicinal product for continuation of therapy in:  Non ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction) including patients undergoing a stent placement following percutaneous coronary intervention (PCI); ST segment elevation acute myocardial infarction (STEMI) in patients undergoing a stent placement) or medically treated patients eligible for throm",
+          "summary": "EMA status: Authorised. MA date: 2010-03-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoplavin"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "DuoPlavin (clopidogrel;acetylsalicylic acid) – Authorised",
+          "indication": "DuoPlavin is indicated for the secondary prevention of atherothrombotic events in adult patients already taking both clopidogrel and acetylsalicylic acid (ASA). DuoPlavin is a fixed-dose combination medicinal product for continuation of therapy in:  Non ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction) including patients undergoing a stent placement following percutaneous coronary intervention (PCI); ST segment elevation acute myocardial infarction (STEMI) in patients undergoing a stent placement) or medically treated patients eligible for throm",
+          "summary": "EMA status: Authorised. MA date: 2010-03-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoplavin"
+        }
+      ]
+    },
+    {
+      "id": "sub-teriparatide",
+      "drug_name": "Kauliv",
+      "active_substance": "teriparatide",
+      "atc_code": "H05AA02",
+      "therapeutic_area": "Calcium homeostasis",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sondelbay (teriparatide) – Authorised",
+          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kauliv (teriparatide) – Authorised",
+          "indication": "Kauliv is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture (see section 5.1). In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2023-01-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kauliv"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-02",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zandoriah (teriparatide) – Authorised",
+          "indication": "Teriparatide is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zandoriah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Terrosa (teriparatide) – Authorised",
+          "indication": "Terrosa is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2017-01-04.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/terrosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Movymia (teriparatide) – Authorised",
+          "indication": "Movymia is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2017-01-11.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/movymia"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sondelbay (teriparatide) – Authorised",
+          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Forsteo (teriparatide) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and nonvertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2003-06-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
+        }
+      ]
+    },
+    {
+      "id": "sub-eliglustat",
+      "drug_name": "Cerdelga",
+      "active_substance": "Eliglustat (tartrate)",
+      "atc_code": "A16AX10",
+      "therapeutic_area": "Other alimentary tract and metabolism products",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cerdelga (Eliglustat (tartrate)) – Authorised",
+          "indication": "AdultsCerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs).Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kgCerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2015-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cerdelga (Eliglustat (tartrate)) – Authorised",
+          "indication": "AdultsCerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs).Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kgCerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2015-01-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga"
+        }
+      ]
+    },
+    {
+      "id": "sub-lutetium-vipivotide-tetraxetan",
+      "drug_name": "Pluvicto",
+      "active_substance": "lutetium (177Lu) vipivotide tetraxetan",
+      "atc_code": "V10XX",
+      "therapeutic_area": "Therapeutic radiopharmaceuticals",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pluvicto (lutetium (177Lu) vipivotide tetraxetan) – Authorised",
+          "indication": "Pluvicto in combination with androgen deprivation therapy (ADT) with or without androgen receptor (AR) pathway inhibition is indicated for the treatment of adult patients with progressive prostate-specific membrane antigen (PSMA)-positive metastatic castration-resistant prostate cancer (mCRPC) who have been treated with AR pathway inhibition and taxane based chemotherapy.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pluvicto (lutetium (177Lu) vipivotide tetraxetan) – Authorised",
+          "indication": "Pluvicto in combination with androgen deprivation therapy (ADT) with or without androgen receptor (AR) pathway inhibition is indicated for the treatment of adult patients with progressive prostate-specific membrane antigen (PSMA)-positive metastatic castration-resistant prostate cancer (mCRPC) who have been treated with AR pathway inhibition and taxane based chemotherapy.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-11",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "Pluvicto (lutetium (177Lu) vipivotide tetraxetan) – Application withdrawn",
+          "indication": "Prostatic Neoplasms, Castration-Resistant",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pluvicto"
+        }
+      ]
+    },
+    {
+      "id": "sub-a-missouri-11-2025-pdm09-like-strain-a-darwin-1415-2025-like-strain-b-pennsylvania-14-2025-like-strain",
+      "drug_name": "Flucelvax",
+      "active_substance": "A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351);A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388);B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)",
+      "atc_code": "J07BB02",
+      "therapeutic_area": "Vaccines",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Flucelvax (A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351);A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388);B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)) – Authorised",
+          "indication": "Prophylaxis of influenza in adults and children from 6 months of age. Flucelvax should be used in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2024-11-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flucelvax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Flucelvax (A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351);A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388);B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)) – Authorised",
+          "indication": "Prophylaxis of influenza in adults and children from 6 months of age. Flucelvax should be used in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2024-11-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flucelvax"
+        }
+      ]
+    },
+    {
+      "id": "sub-etanercept",
+      "drug_name": "Erelzi",
+      "active_substance": "etanercept",
+      "atc_code": "L04AB01",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Nepexto (etanercept) – Authorised",
+          "indication": "Rheumatoid arthritis Nepexto in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate. Nepexto can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.&nbsp; Nepexto is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Nepexto, alone or in c",
+          "summary": "EMA status: Authorised. MA date: 2020-05-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nepexto"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Erelzi (etanercept) – Authorised",
+          "indication": "Rheumatoid arthritis Erelzi in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease?modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate. Erelzi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Erelzi is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Etanercept, alone or in combina",
+          "summary": "EMA status: Authorised. MA date: 2017-06-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/erelzi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fubelv (etanercept) – Authorised",
+          "indication": "Rheumatoid arthritisFubelv in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate.Fubelv can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.Fubelv is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.Fubelv, alone or in combination wit",
+          "summary": "EMA status: Authorised. MA date: 2026-04-23.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fubelv"
+        }
+      ]
+    },
+    {
+      "id": "sub-budesonide-formoterol-fumarate-dihydrate",
+      "drug_name": "DuoResp Spiromax",
+      "active_substance": "budesonide;formoterol fumarate dihydrate",
+      "atc_code": "R03AK07",
+      "therapeutic_area": "Pulmonary Disease, Chronic Obstructive;Asthma",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "DuoResp Spiromax (budesonide;formoterol fumarate dihydrate) – Authorised",
+          "indication": "Asthma DuoResp Spiromax is indicated in adults and adolescents (12 years and older) for the regular treatment of asthma, where use of a combination (inhaled corticosteroid and long-acting ?? adrenoceptor agonist) is appropriate:  in patients not adequately controlled with inhaled corticosteroids and “as needed” inhaled short-acting ?? adrenoceptor agonists.  or  in patients already adequately controlled on both inhaled corticosteroids and long-acting ?? adrenoceptor agonists.  COPDDuoResp Spiromax is indicated in adults, aged 18 years and older for the symptomatic treatment of patients with CO",
+          "summary": "EMA status: Authorised. MA date: 2014-04-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoresp-spiromax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "BiResp Spiromax (budesonide;formoterol fumarate dihydrate) – Authorised",
+          "indication": "Asthma  BiResp Spiromax is indicated in adults and adolescents (12 years and older) for the regular treatment of asthma, where use of a combination (inhaled corticosteroid and long-acting ?? adrenoceptor agonist) is appropriate:  in patients not adequately controlled with inhaled corticosteroids and “as needed” inhaled short-acting ?? adrenoceptor agonists.  or  in patients already adequately controlled on both inhaled corticosteroids and long-acting ?? adrenoceptor agonists.  COPDBiResp Spiromax is indicated in adults, aged 18 years and older, for the symptomatic treatment of patients with CO",
+          "summary": "EMA status: Authorised. MA date: 2014-04-28.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/biresp-spiromax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-26",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "DuoResp Spiromax (budesonide;formoterol fumarate dihydrate) – Application withdrawn",
+          "indication": "Pulmonary Disease, Chronic Obstructive;Asthma",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/duoresp-spiromax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-26",
+          "update_type": "new_indication",
+          "status": "Application withdrawn",
+          "title": "BiResp Spiromax (budesonide;formoterol fumarate dihydrate) – Application withdrawn",
+          "indication": "Pulmonary Disease, Chronic Obstructive;Asthma",
+          "summary": "EMA post-authorisation (Application withdrawn).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/biresp-spiromax"
+        }
+      ]
+    },
+    {
+      "id": "sub-efavirenz-emtricitabine-tenofovir-disoproxil-maleate",
+      "drug_name": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan",
+      "active_substance": "efavirenz;emtricitabine;tenofovir disoproxil maleate",
+      "atc_code": "J05AR06",
+      "therapeutic_area": "Antivirals for systemic use",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan (efavirenz;emtricitabine;tenofovir disoproxil maleate) – Authorised",
+          "indication": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan is a fixed-dose combination of efavirenz, emtricitabine and tenofovir disoproxil. It is indicated for the treatment of human immunodeficiency virus-1 (HIV-1) infection in adults aged 18 years and over with virologic suppression to HIV-1 RNA levels of &lt; 50 copies/ml on their current combination antiretroviral therapy for more than three months. Patients must not have experienced virological failure on any prior antiretroviral therapy and must be known not to have harboured virus strains with mutations conferring significant resistance to any",
+          "summary": "EMA status: Authorised. MA date: 2017-09-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efavirenz-emtricitabine-tenofovir-disoproxil-mylan"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan (efavirenz;emtricitabine;tenofovir disoproxil maleate) – Authorised",
+          "indication": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan is a fixed-dose combination of efavirenz, emtricitabine and tenofovir disoproxil. It is indicated for the treatment of human immunodeficiency virus-1 (HIV-1) infection in adults aged 18 years and over with virologic suppression to HIV-1 RNA levels of &lt; 50 copies/ml on their current combination antiretroviral therapy for more than three months. Patients must not have experienced virological failure on any prior antiretroviral therapy and must be known not to have harboured virus strains with mutations conferring significant resistance to any",
+          "summary": "EMA status: Authorised. MA date: 2017-09-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efavirenz-emtricitabine-tenofovir-disoproxil-mylan"
+        }
+      ]
+    },
+    {
+      "id": "sub-guselkumab",
+      "drug_name": "Tremfya",
+      "active_substance": "guselkumab",
+      "atc_code": "L04AC",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tremfya (guselkumab) – Authorised",
+          "indication": "Adult plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6 years who are candidates for systemic therapy.&nbsp;  Psoriatic arthritisTremfya, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients who have had an inadequate response or who have been intolerant to a prior disease-modi",
+          "summary": "EMA status: Authorised. MA date: 2017-11-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tremfya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tremfya (guselkumab) – Authorised",
+          "indication": "Adult plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6 years who are candidates for systemic therapy.&nbsp;  Psoriatic arthritisTremfya, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients who have had an inadequate response or who have been intolerant to a prior disease-modi",
+          "summary": "EMA status: Authorised. MA date: 2017-11-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tremfya"
+        }
+      ]
+    },
+    {
+      "id": "sub-trientine-tetrahydrochloride",
+      "drug_name": "Cuprior",
+      "active_substance": "trientine tetrahydrochloride",
+      "atc_code": "A16AX",
+      "therapeutic_area": "Other alimentary tract and metabolism products",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cuprior (trientine tetrahydrochloride) – Authorised",
+          "indication": "Cuprior is indicated for the treatment of Wilson's disease in adults, adolescents and children ≥ 5 years intolerant to D-penicillamine therapy.",
+          "summary": "EMA status: Authorised. MA date: 2017-09-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cuprior"
+        }
+      ]
+    },
+    {
+      "id": "sub-nonacog-gamma",
+      "drug_name": "Rixubis",
+      "active_substance": "nonacog gamma",
+      "atc_code": "B02BD04",
+      "therapeutic_area": "Antihemorrhagics",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rixubis (nonacog gamma) – Authorised",
+          "indication": "Treatment and prophylaxis of bleeding in patients with haemophilia B (congenital factor IX deficiency).",
+          "summary": "EMA status: Authorised. MA date: 2014-12-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rixubis"
+        }
+      ]
+    },
+    {
+      "id": "sub-abaloparatide",
+      "drug_name": "Eladynos",
+      "active_substance": "abaloparatide",
+      "atc_code": "H05AA04",
+      "therapeutic_area": "Calcium homeostasis",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Eladynos (abaloparatide) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eladynos"
+        }
+      ]
+    },
+    {
+      "id": "sub-palivizumab",
+      "drug_name": "Synagis",
+      "active_substance": "palivizumab",
+      "atc_code": "J06BD01",
+      "therapeutic_area": "Immune sera and immunoglobulins",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Synagis (palivizumab) – Authorised",
+          "indication": "Synagis is indicated for the prevention of serious lower-respiratory-tract disease requiring hospitalisation caused by respiratory syncytial virus (RSV) in children at high risk for RSV disease:  children born at 35 weeks of gestation or less and less than six months of age at the onset of the RSV season; children less than two years of age and requiring treatment for bronchopulmonary dysplasia within the last six months; children less than two years of age and with haemodynamically significant congenital heart disease.",
+          "summary": "EMA status: Authorised. MA date: 1999-08-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/synagis"
+        }
+      ]
+    },
+    {
+      "id": "sub-rilpivirine",
+      "drug_name": "Rekambys",
+      "active_substance": "rilpivirine",
+      "atc_code": "J05AG05",
+      "therapeutic_area": "Antivirals for systemic use",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rekambys (rilpivirine) – Authorised",
+          "indication": "Rekambys is indicated, in combination with cabotegravir injection, for the treatment of human immunodeficiency virus type 1 (HIV 1) infection in adults and adolescents (at least 12 years of age and weighing at least 35 kg) who are virologically suppressed (HIV-1 RNA &lt; 50 copies/mL) on a stable antiretroviral regimen without present or past evidence of viral resistance to, and no prior virological failure with, agents of the non-nucleoside reverse transcriptase inhibitor (NNRTI) and integrase inhibitor (INI) class.",
+          "summary": "EMA status: Authorised. MA date: 2020-12-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rekambys"
+        }
+      ]
+    },
+    {
+      "id": "sub-somapacitan",
+      "drug_name": "Sogroya",
+      "active_substance": "somapacitan",
+      "atc_code": "H01AC07",
+      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
+      "latest_date": "2026-12-14",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sogroya (somapacitan) – Authorised",
+          "indication": "Paediatric patients   Sogroya is indicated for treatment of growth failure in children and adolescents in the following indications:  The replacement of endogenous growth hormone (GH), aged 3&nbsp;years and above due to growth hormone deficiency (paediatric GHD), Growth disturbance (current height SDS &lt; -2.5 and parental adjusted height SDS &lt; -1) in short children born small for gestational age (SGA), with a birth weight and/or length below -2 SD, who failed to show catch-up growth (HV SDS &lt; 0 during the last year) by 4 years of age or later, Noonan syndrome (NS) Children with idiopat",
+          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya-0"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sogroya (somapacitan) – Authorised",
+          "indication": "Sogroya is indicated for the replacement of endogenous growth hormone (GH) in children &nbsp;aged 3 &nbsp;years and above, and adolescents with growth failure due to growth hormone deficiency (paediatric GHD), and in adults with growth hormone deficiency (adult GHD).",
+          "summary": "EMA status: Authorised. MA date: 2021-03-31.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sogroya"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Sogroya (somapacitan) – Positive",
+          "indication": "Growth",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/sogroya"
         }
       ]
     },
@@ -5363,30 +6585,6 @@
       ]
     },
     {
-      "id": "sub-oseltamivir",
-      "drug_name": "Tamiflu",
-      "active_substance": "oseltamivir",
-      "atc_code": "J05AH02",
-      "therapeutic_area": "Antivirals for systemic use",
-      "latest_date": "2026-11-24",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tamiflu (oseltamivir) – Authorised",
-          "indication": "Treatment of influenza Tamiflu is indicated in adults and children including full term neonates who present with symptoms typical of influenza, when influenza virus is circulating in the community. Efficacy has been demonstrated when treatment is initiated within two days of first onset of symptoms.Prevention of influenza  Post-exposure prevention in individuals one year of age or older following contact with a clinically diagnosed influenza case when influenza virus is circulating in the community. The appropriate use of Tamiflu for prevention of influenza should be determined on a case-by-ca",
-          "summary": "EMA status: Authorised. MA date: 2002-06-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tamiflu"
-        }
-      ]
-    },
-    {
       "id": "sub-delamanid",
       "drug_name": "Deltyba",
       "active_substance": "Delamanid",
@@ -5821,30 +7019,6 @@
           "indication": "Oczyesa is indicated for maintenance treatment in adult patients with acromegaly who have responded to and tolerated treatment with somatostatin analogues.",
           "summary": "EMA status: Authorised. MA date: 2025-06-30.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oczyesa"
-        }
-      ]
-    },
-    {
-      "id": "sub-darolutamide",
-      "drug_name": "Nubeqa",
-      "active_substance": "darolutamide",
-      "atc_code": "L02BB",
-      "therapeutic_area": "Endocrine therapy",
-      "latest_date": "2026-11-23",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Nubeqa (darolutamide) – Authorised",
-          "indication": "NUBEQA is indicated for the treatment of adult men with  non‑metastatic castration resistant prostate cancer (nmCRPC) who are at high risk of developing metastatic disease (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with androgen deprivation therapy (see section&nbsp;5.1). metastatic hormone‑sensitive prostate cancer (mHSPC) in combination with docetaxel and androgen deprivation therapy (see section&nbsp;5.1).",
-          "summary": "EMA status: Authorised. MA date: 2020-03-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nubeqa"
         }
       ]
     },
@@ -6835,30 +8009,6 @@
       ]
     },
     {
-      "id": "sub-abatacept",
-      "drug_name": "Orencia",
-      "active_substance": "abatacept",
-      "atc_code": "L04AA24",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-11-17",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Orencia (abatacept) – Authorised",
-          "indication": "Rheumatoid arthritis Orencia, in combination with methotrexate, is indicated for:  the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who responded inadequately to previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate (MTX) or a tumour necrosis factor (TNF)-alpha inhibitor. the treatment of highly active and progressive disease in adult patients with rheumatoid arthritis not previously treated with methotrexate.  A reduction in the progression of joint damage and improvement of physical function have been de",
-          "summary": "EMA status: Authorised. MA date: 2007-05-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orencia"
-        }
-      ]
-    },
-    {
       "id": "sub-palbociclib",
       "drug_name": "Ibrance",
       "active_substance": "Palbociclib",
@@ -6947,40 +8097,6 @@
           "indication": "Vyepti is indicated for the prophylaxis of migraine in adults who have at least 4 migraine days per month.",
           "summary": "EMA status: Authorised. MA date: 2022-01-24.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyepti"
-        }
-      ]
-    },
-    {
-      "id": "sub-insulin-icodec-semaglutide",
-      "drug_name": "Kyinsu",
-      "active_substance": "insulin icodec;semaglutide",
-      "atc_code": "A10AE57",
-      "therapeutic_area": "Insulins and analogues for injection, long-acting",
-      "latest_date": "2026-11-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kyinsu (insulin icodec;semaglutide) – Authorised",
-          "indication": "Kyinsu is indicated for the treatment of adults with type 2 diabetes mellitus insufficiently controlled on basal insulin or glucagon-like peptide 1 (GLP-1) receptor agonists as an adjunct to diet and exercise in addition to oral antidiabetic medicinal products. For study results with respect to combinations, effects on glycaemic control, and the populations studied, see sections 4.4, 4.5 and 5.1.",
-          "summary": "EMA status: Authorised. MA date: 2025-11-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-15",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Kyinsu (insulin icodec;semaglutide) – Positive",
-          "indication": "Diabetes Mellitus, Type 2",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/kyinsu"
         }
       ]
     },
@@ -8780,30 +9896,6 @@
       ]
     },
     {
-      "id": "sub-avapritinib",
-      "drug_name": "Ayvakyt",
-      "active_substance": "avapritinib",
-      "atc_code": "L01EX18",
-      "therapeutic_area": "Other antineoplastic agents;Protein kinase inhibitors",
-      "latest_date": "2026-11-09",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ayvakyt (avapritinib) – Authorised",
-          "indication": "Unresectable or metastatic gastrointestinal stromal tumour (GIST) AYVAKYT is indicated as monotherapy for the treatment of adult patients with unresectable or metastatic gastrointestinal stromal tumours (GIST) harbouring the platelet-derived growth factor receptor alpha (PDGFRA) D842V mutation. Advanced systemic mastocytosis (AdvSM) AYVAKYT is indicated as monotherapy for the treatment of adult patients with aggressive systemic mastocytosis (ASM), systemic mastocytosis with an associated haematological neoplasm (SM-AHN) or mast cell leukaemia (MCL), after at least one systemic therapy. Indolen",
-          "summary": "EMA status: Authorised. MA date: 2020-09-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ayvakyt"
-        }
-      ]
-    },
-    {
       "id": "sub-nerandomilast",
       "drug_name": "Jascayd",
       "active_substance": "nerandomilast",
@@ -8961,30 +10053,6 @@
           "indication": "Xarelto, co-administered with acetylsalicylic acid (ASA) alone or with ASA plus clopidogrel or ticlopidine, is indicated for the prevention of atherothrombotic events in adult patients after an acute coronary syndrome (ACS) with elevated cardiac biomarkers. Xarelto, co-administered with acetylsalicylic acid (ASA), is indicated for the prevention of atherothrombotic events in adult patients with coronary artery disease (CAD) or symptomatic peripheral artery disease (PAD) at high risk of ischaemic events. Prevention of venous thromboembolism (VTE) in adult patients undergoing elective hip or kne",
           "summary": "EMA status: Authorised. MA date: 2008-09-30.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto"
-        }
-      ]
-    },
-    {
-      "id": "sub-palopegteriparatide",
-      "drug_name": "Yorvipath",
-      "active_substance": "palopegteriparatide",
-      "atc_code": "H05AA",
-      "therapeutic_area": "Calcium homeostasis",
-      "latest_date": "2026-11-06",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yorvipath (palopegteriparatide) – Authorised",
-          "indication": "Yorvipath is a parathyroid hormone (PTH) replacement therapy indicated for the treatment of adults with chronic hypoparathyroidism",
-          "summary": "EMA status: Authorised. MA date: 2023-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorvipath"
         }
       ]
     },
@@ -9585,30 +10653,6 @@
       ]
     },
     {
-      "id": "sub-olezarsen-sodium",
-      "drug_name": "Tryngolza",
-      "active_substance": "olezarsen sodium",
-      "atc_code": "C10AX",
-      "therapeutic_area": "Lipid modifying agents",
-      "latest_date": "2026-10-30",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tryngolza (olezarsen sodium) – Authorised",
-          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS).&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
-        }
-      ]
-    },
-    {
       "id": "sub-alemtuzumab",
       "drug_name": "Lemtrada",
       "active_substance": "alemtuzumab",
@@ -10065,110 +11109,6 @@
           "indication": "Hemlibra is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):  with factor VIII inhibitors without factor VIII inhibitors who have:  severe disease (FVIII &lt; 1%) moderate disease (FVIII ? 1% and ? 5%) with severe bleeding phenotype.    Hemlibra can be used in all age groups.",
           "summary": "EMA status: Authorised. MA date: 2018-02-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemlibra"
-        }
-      ]
-    },
-    {
-      "id": "sub-adalimumab",
-      "drug_name": "Idacio",
-      "active_substance": "adalimumab",
-      "atc_code": "L04AB04",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-10-27",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Idacio (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Idacio in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Idacio can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint dam",
-          "summary": "EMA status: Authorised. MA date: 2019-04-02.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/idacio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Humira (adalimumab) – Authorised",
-          "indication": "Please refer to the product information document.",
-          "summary": "EMA status: Authorised. MA date: 2003-09-08.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humira"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-25",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yuflyma (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Yuflyma in combination with methotrexate, is indicated for: - the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. - the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Yuflyma can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint",
-          "summary": "EMA status: Authorised. MA date: 2021-02-11.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yuflyma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Hulio (adalimumab) – Authorised",
-          "indication": "Juvenile idiopathic arthritis&nbsp; Polyarticular juvenile idiopathic arthritis&nbsp; Hulio in combination with methotrexate is indicated for the treatment of active polyarticular juvenile idiopathic arthritis, in patients from the age of 2 years who have had an inadequate response to one or more disease-modifying anti-rheumatic drugs (DMARDs). Hulio can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate (for the efficacy in monotherapy see section 5.1). Adalimumab has not been studied in patients aged less than 2 years",
-          "summary": "EMA status: Authorised. MA date: 2018-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hulio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Amgevita (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis&nbsp; Amgevita in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  &nbsp;Amgevita can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. &nbsp;Amgevita reduces the rate of progression of joint ",
-          "summary": "EMA status: Authorised. MA date: 2017-03-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amgevita"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Hukyndra (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis \t\t\tHukyndra in combination with methotrexate, is indicated for: \t\t\t- the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate. \t\t\t- the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Hukyndra can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of ",
-          "summary": "EMA status: Authorised. MA date: 2021-11-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hukyndra"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-13",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Libmyris (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Libmyris in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs (DMARDs) including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Libmyris can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression",
-          "summary": "EMA status: Authorised. MA date: 2021-11-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/libmyris"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Hefiya (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Hefiya in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Hefiya can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint dam",
-          "summary": "EMA status: Authorised. MA date: 2018-07-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hefiya"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imraldi (adalimumab) – Authorised",
-          "indication": "Rheumatoid arthritis Imraldi in combination with methotrexate, is indicated for:  the treatment of moderate to severe, active rheumatoid arthritis in adult patients when the response to disease-modifying anti-rheumatic drugs including methotrexate has been inadequate. the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.  Imraldi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Adalimumab has been shown to reduce the rate of progression of joint d",
-          "summary": "EMA status: Authorised. MA date: 2017-08-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imraldi"
         }
       ]
     },
@@ -11107,64 +12047,6 @@
           "indication": "AADC-brist",
           "summary": "NT-rådet: Bör användas. AADC-brist",
           "url": "https://samverkanlakemedel.se/download/18.17886fe21a161f16de1b2b/1792655116668/Upstaza%202026-10-22.pdf"
-        }
-      ]
-    },
-    {
-      "id": "sub-follitropin-alfa",
-      "drug_name": "GONAL-f",
-      "active_substance": "follitropin alfa",
-      "atc_code": "G03GA05",
-      "therapeutic_area": "Sex hormones and modulators of the genital system",
-      "latest_date": "2026-10-21",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "GONAL-f (follitropin alfa) – Authorised",
-          "indication": "Anovulation (including polycystic ovarian disease, PCOD) in women who have been unresponsive to treatment with clomiphene citrate. Stimulation of multifollicular development in patients undergoing superovulation for assisted reproductive technologies (ART) such as in-vitro fertilisation (IVF), gamete intra-fallopian transfer (GIFT) and zygote intra-fallopian transfer (ZIFT). GONAL-f in association with a luteinising hormone (LH) preparation is recommended for the stimulation of follicular development in women with severe LH and FSH deficiency. In clinical trials these patients were defined by ",
-          "summary": "EMA status: Authorised. MA date: 1995-10-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gonal-f"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-13",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bemfola (follitropin alfa) – Authorised",
-          "indication": "In adult women:  anovulation (including polycystic ovarian disease, PCOD) in women who have been unresponsive to treatment with clomiphene citrate; stimulation of multifollicular development in patients undergoing superovulation for assisted reproductive technologies (ART) such as in vitro fertilisation (IVF), gamete intra-fallopian transfer (GIFT) and zygote intra-fallopian transfer (ZIFT); follitropin alfa in association with a luteinising hormone (LH) preparation is recommended for the stimulation of follicular development in women with severe LH and FSH deficiency. In clinical trials these",
-          "summary": "EMA status: Authorised. MA date: 2014-03-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bemfola"
-        }
-      ]
-    },
-    {
-      "id": "sub-efgartigimod-alfa",
-      "drug_name": "Vyvgart",
-      "active_substance": "efgartigimod alfa",
-      "atc_code": "L04AA58",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-10-21",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vyvgart (efgartigimod alfa) – Authorised",
-          "indication": "Vyvgart is indicated as- an add-on to standard therapy for the treatment of adult patients with generalised Myasthenia Gravis (gMG) who are antiacetylcholine receptor (AChR) antibody positive.- monotherapy for the treatment of adult patients with progressive or relapsing active chronic inflammatory demyelinating polyneuropathy (CIDP) after prior treatment with corticosteroids or immunoglobulins.",
-          "summary": "EMA status: Authorised. MA date: 2022-08-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart"
         }
       ]
     },
@@ -12891,30 +13773,6 @@
       ]
     },
     {
-      "id": "sub-givinostat-hydrochloride-monohydrate",
-      "drug_name": "Duvyzat",
-      "active_substance": "givinostat hydrochloride monohydrate",
-      "atc_code": "M09AX14",
-      "therapeutic_area": "Other drugs for disorders of the musculo-skeletal system",
-      "latest_date": "2026-10-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Duvyzat (givinostat hydrochloride monohydrate) – Authorised",
-          "indication": "Duvyzat is indicated for the treatment of Duchenne muscular dystrophy (DMD) in ambulant patients, aged 6 years and older, and with concomitant corticosteroid treatment.",
-          "summary": "EMA status: Authorised. MA date: 2025-06-06.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duvyzat"
-        }
-      ]
-    },
-    {
       "id": "sub-lazertinib-mesilate-monohydrate",
       "drug_name": "Lazcluze",
       "active_substance": "lazertinib mesilate monohydrate",
@@ -13675,30 +14533,6 @@
       ]
     },
     {
-      "id": "sub-tolebrutinib",
-      "drug_name": "Cenrifki",
-      "active_substance": "tolebrutinib",
-      "atc_code": "L04AA62",
-      "therapeutic_area": "Selective immunosuppressants",
-      "latest_date": "2026-10-07",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-07",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cenrifki (tolebrutinib) – Authorised",
-          "indication": "Cenrifki is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) without relapses in the last 2 years.",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
-        }
-      ]
-    },
-    {
       "id": "sub-dry-extract-from-birch-bark-extraction-solvent-n-heptane-95",
       "drug_name": "Filsuvez",
       "active_substance": "dry extract from birch bark (DER 5-10 : 1), extraction solvent n-heptane 95% (w/w)",
@@ -14150,80 +14984,6 @@
           "indication": "Sibnayal is indicated for the treatment of distal renal tubular acidosis (dRTA) in adults, adolescents and children aged one year and older.",
           "summary": "EMA status: Authorised. MA date: 2021-04-30.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sibnayal"
-        }
-      ]
-    },
-    {
-      "id": "sub-pomalidomide",
-      "drug_name": "Pomalidomide Teva",
-      "active_substance": "Pomalidomide",
-      "atc_code": "L04AX06",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-10-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pomalidomide Teva (Pomalidomide) – Authorised",
-          "indication": "Pomalidomide Teva in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Teva in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2024-11-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-teva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pomalidomide Krka (Pomalidomide) – Authorised",
-          "indication": "Pomalidomide Krka in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Krka in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2024-07-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-krka"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pomalidomide Accord (Pomalidomide) – Authorised",
-          "indication": "Pomalidomide Accord in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Accord in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2024-07-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-accord"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pomalidomide Zentiva (Pomalidomide) – Authorised",
-          "indication": "Treatment of adults with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Pomalidomide Zentiva in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
-          "summary": "EMA status: Authorised. MA date: 2024-07-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-zentiva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pomalidomide Viatris (Pomalidomide) – Authorised",
-          "indication": "Pomalidomide Viatris in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide.Pomalidomide Viatris in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
-          "summary": "EMA status: Authorised. MA date: 2024-02-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pomalidomide-viatris"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imnovid (previously Pomalidomide Celgene) (Pomalidomide) – Authorised",
-          "indication": "Imnovid in combination with bortezomib and dexamethasone is indicated in the treatment of adult patients with multiple myeloma who have received at least one prior treatment regimen including lenalidomide. Imnovid in combination with dexamethasone is indicated in the treatment of adult patients with relapsed and refractory multiple myeloma who have received at least two prior treatment regimens, including both lenalidomide and bortezomib, and have demonstrated disease progression on the last therapy.",
-          "summary": "EMA status: Authorised. MA date: 2013-08-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imnovid"
         }
       ]
     },
@@ -15236,6 +15996,50 @@
       ]
     },
     {
+      "id": "sub-omalizumab",
+      "drug_name": "Xolair",
+      "active_substance": "omalizumab",
+      "atc_code": "R03DX05",
+      "therapeutic_area": "Drugs for obstructive airway diseases",
+      "latest_date": "2026-09-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-09-18",
+          "update_type": "new_drug",
+          "status": "Authorised",
+          "title": "Adcomfo (omalizumab) – Authorised",
+          "indication": "Allergic asthma Adcomfo is indicated in adults, adolescents and children (6 to &lt;12 years of age). Adcomfo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12 years of age and older) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had multiple ",
+          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcomfo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xolair (omalizumab) – Authorised",
+          "indication": "Allergic asthma Xolair is indicated in adults, adolescents and children (6 to &lt;12&nbsp;years of age). Xolair treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12&nbsp;years of age and older) Xolair is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had mu",
+          "summary": "EMA status: Authorised. MA date: 2005-10-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xolair"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Omlyclo (omalizumab) – Authorised",
+          "indication": "Allergic asthma Omlyclo is indicated in adults, adolescents and children (6 to &lt;12 years of age).&nbsp; Omlyclo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma (see section 4.2). Adults and adolescents (12 years of age and older) Omlyclo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings an",
+          "summary": "EMA status: Authorised. MA date: 2024-05-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/omlyclo"
+        }
+      ]
+    },
+    {
       "id": "sub-ripretinib",
       "drug_name": "Qinlock",
       "active_substance": "ripretinib",
@@ -15554,40 +16358,6 @@
       ]
     },
     {
-      "id": "sub-sacituzumab-govitecan",
-      "drug_name": "Trodelvy",
-      "active_substance": "sacituzumab govitecan",
-      "atc_code": "L01FX06",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-09-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Trodelvy (sacituzumab govitecan) – Authorised",
-          "indication": "Triple-Negative Breast Cancer&nbsp; Trodelvy is indicated:&nbsp;  as monotherapy for the treatment of adult patients with unresectable locally advanced or metastatic triple-negative breast cancer (TNBC) who have not received prior systemic therapy for metastatic disease and who are not candidates for PD-1 or PD-L1 inhibitor therapy (see section 5.1). as monotherapy for the treatment of adult patients with unresectable or metastatic TNBC who have received two or more prior systemic therapies, including at least one of them for advanced disease (see section 5.1)&nbsp; &nbsp;  HR-Positive, HER2-N",
-          "summary": "EMA status: Authorised. MA date: 2021-11-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/trodelvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-23",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Trodelvy (sacituzumab govitecan) – Positive",
-          "indication": "Breast Neoplasms;Triple Negative Breast Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/trodelvy"
-        }
-      ]
-    },
-    {
       "id": "sub-leuprorelin-mesilate",
       "drug_name": "Camcevi",
       "active_substance": "leuprorelin mesilate",
@@ -15608,30 +16378,6 @@
           "indication": "Camcevi is indicated for the treatment of hormone dependent advanced prostate cancer and for the treatment of high-risk localised and locally advanced hormone dependent prostate cancer in combination with radiotherapy.",
           "summary": "EMA status: Authorised. MA date: 2022-05-24.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/camcevi"
-        }
-      ]
-    },
-    {
-      "id": "sub-clopidogrel-acetylsalicylic-acid",
-      "drug_name": "DuoPlavin",
-      "active_substance": "clopidogrel;acetylsalicylic acid",
-      "atc_code": "B01AC30",
-      "therapeutic_area": "Antithrombotic agents",
-      "latest_date": "2026-09-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "DuoPlavin (clopidogrel;acetylsalicylic acid) – Authorised",
-          "indication": "DuoPlavin is indicated for the secondary prevention of atherothrombotic events in adult patients already taking both clopidogrel and acetylsalicylic acid (ASA). DuoPlavin is a fixed-dose combination medicinal product for continuation of therapy in:  Non ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction) including patients undergoing a stent placement following percutaneous coronary intervention (PCI); ST segment elevation acute myocardial infarction (STEMI) in patients undergoing a stent placement) or medically treated patients eligible for throm",
-          "summary": "EMA status: Authorised. MA date: 2010-03-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoplavin"
         }
       ]
     },
@@ -16659,80 +17405,6 @@
           "indication": "Blenrep is indicated in adults for the treatment of relapsed or refractory multiple myeloma: in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy; and in combination with pomalidomide and dexamethasone in patients who have received at least one prior therapy including lenalidomide.",
           "summary": "EMA status: Authorised. MA date: 2025-07-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blenrep"
-        }
-      ]
-    },
-    {
-      "id": "sub-teriparatide",
-      "drug_name": "Kauliv",
-      "active_substance": "teriparatide",
-      "atc_code": "H05AA02",
-      "therapeutic_area": "Calcium homeostasis",
-      "latest_date": "2026-08-27",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kauliv (teriparatide) – Authorised",
-          "indication": "Kauliv is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture (see section 5.1). In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2023-01-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kauliv"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-02",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zandoriah (teriparatide) – Authorised",
-          "indication": "Teriparatide is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zandoriah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Terrosa (teriparatide) – Authorised",
-          "indication": "Terrosa is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2017-01-04.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/terrosa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Movymia (teriparatide) – Authorised",
-          "indication": "Movymia is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2017-01-11.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/movymia"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sondelbay (teriparatide) – Authorised",
-          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Forsteo (teriparatide) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and nonvertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2003-06-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
         }
       ]
     },
@@ -19213,30 +19885,6 @@
       ]
     },
     {
-      "id": "sub-eliglustat",
-      "drug_name": "Cerdelga",
-      "active_substance": "Eliglustat (tartrate)",
-      "atc_code": "A16AX10",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2026-07-27",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cerdelga (Eliglustat (tartrate)) – Authorised",
-          "indication": "AdultsCerdelga is indicated for the long-term treatment of adult patients with Gaucher disease type 1 (GD1), who are CYP2D6 poor metabolisers (PMs), intermediate metabolisers (IMs) or extensive metabolisers (EMs).Paediatric population (from 6 to &lt; 18 years of age) weighing ≥ 15 kgCerdelga is indicated for paediatric patients with GD1 who are 6 years and older with a minimum body weight of 15 kg, who are stable on enzyme replacement therapy (ERT), and who are CYP2D6 PMs, IMs or EMs.&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2015-01-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerdelga"
-        }
-      ]
-    },
-    {
       "id": "sub-desloratadine",
       "drug_name": "Desloratadine Teva",
       "active_substance": "desloratadine",
@@ -19595,40 +20243,6 @@
       ]
     },
     {
-      "id": "sub-lutetium-vipivotide-tetraxetan",
-      "drug_name": "Pluvicto",
-      "active_substance": "lutetium (177Lu) vipivotide tetraxetan",
-      "atc_code": "V10XX",
-      "therapeutic_area": "Therapeutic radiopharmaceuticals",
-      "latest_date": "2026-07-20",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pluvicto (lutetium (177Lu) vipivotide tetraxetan) – Authorised",
-          "indication": "Pluvicto in combination with androgen deprivation therapy (ADT) with or without androgen receptor (AR) pathway inhibition is indicated for the treatment of adult patients with progressive prostate-specific membrane antigen (PSMA)-positive metastatic castration-resistant prostate cancer (mCRPC) who have been treated with AR pathway inhibition and taxane based chemotherapy.",
-          "summary": "EMA status: Authorised. MA date: 2022-12-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pluvicto"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-11",
-          "update_type": "new_indication",
-          "status": "Application withdrawn",
-          "title": "Pluvicto (lutetium (177Lu) vipivotide tetraxetan) – Application withdrawn",
-          "indication": "Prostatic Neoplasms, Castration-Resistant",
-          "summary": "EMA post-authorisation (Application withdrawn).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/pluvicto"
-        }
-      ]
-    },
-    {
       "id": "sub-cedazuridine-decitabine",
       "drug_name": "Inaqovi",
       "active_substance": "cedazuridine;decitabine",
@@ -19649,30 +20263,6 @@
           "indication": "Inaqovi is indicated as monotherapy for the treatment of adult patients with newly diagnosed acute myeloid leukaemia (AML) who are ineligible for standard induction chemotherapy. Inaqovi in combination with venetoclax is indicated for the treatment of adult patients with newly diagnosed acute myeloid leukaemia (AML) who are ineligible for standard induction chemotherapy.",
           "summary": "EMA status: Authorised. MA date: 2023-09-15.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inaqovi"
-        }
-      ]
-    },
-    {
-      "id": "sub-a-missouri-11-2025-pdm09-like-strain-a-darwin-1415-2025-like-strain-b-pennsylvania-14-2025-like-strain",
-      "drug_name": "Flucelvax",
-      "active_substance": "A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351);A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388);B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)",
-      "atc_code": "J07BB02",
-      "therapeutic_area": "Vaccines",
-      "latest_date": "2026-07-17",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Flucelvax (A/Missouri/11/2025 (H1N1)pdm09-like strain (A/Tasmania/318/2025, CVR-351);A/Darwin/1415/2025 (H3N2)-like strain (A/Tasmania/787/2025, CVR-388);B/Pennsylvania/14/2025-like strain (B/Arizona/21/2025, wild type)) – Authorised",
-          "indication": "Prophylaxis of influenza in adults and children from 6 months of age. Flucelvax should be used in accordance with official recommendations.",
-          "summary": "EMA status: Authorised. MA date: 2024-11-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/flucelvax"
         }
       ]
     },
@@ -20724,40 +21314,6 @@
       ]
     },
     {
-      "id": "sub-etanercept",
-      "drug_name": "Erelzi",
-      "active_substance": "etanercept",
-      "atc_code": "L04AB01",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-07-01",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-07-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Erelzi (etanercept) – Authorised",
-          "indication": "Rheumatoid arthritis Erelzi in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease?modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate. Erelzi can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate. Erelzi is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate. Etanercept, alone or in combina",
-          "summary": "EMA status: Authorised. MA date: 2017-06-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/erelzi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fubelv (etanercept) – Authorised",
-          "indication": "Rheumatoid arthritisFubelv in combination with methotrexate is indicated for the treatment of moderate to severe active rheumatoid arthritis in adults when the response to disease-modifying antirheumatic drugs, including methotrexate (unless contraindicated), has been inadequate.Fubelv can be given as monotherapy in case of intolerance to methotrexate or when continued treatment with methotrexate is inappropriate.Fubelv is also indicated in the treatment of severe, active and progressive rheumatoid arthritis in adults not previously treated with methotrexate.Fubelv, alone or in combination wit",
-          "summary": "EMA status: Authorised. MA date: 2026-04-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fubelv"
-        }
-      ]
-    },
-    {
       "id": "sub-furosemide",
       "drug_name": "Bopediat",
       "active_substance": "furosemide",
@@ -20874,40 +21430,6 @@
           "indication": "Mirapexin is indicated for treatment of the signs and symptoms of idiopathic Parkinson's disease, alone (without levodopa) or in combination with levodopa, i.e. over the course of the disease, through to late stages when the effect of levodopa wears off or becomes inconsistent and fluctuations of the therapeutic effect occur (end-of-dose or 'on-off' fluctuations). Mirapexin is indicated for symptomatic treatment of moderate to severe idiopathic restless-legs syndrome in dosages up to 0.54 mg of base (0.75 mg of salt).",
           "summary": "EMA status: Authorised. MA date: 1998-02-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mirapexin"
-        }
-      ]
-    },
-    {
-      "id": "sub-budesonide-formoterol-fumarate-dihydrate",
-      "drug_name": "DuoResp Spiromax",
-      "active_substance": "budesonide;formoterol fumarate dihydrate",
-      "atc_code": "R03AK07",
-      "therapeutic_area": "Pulmonary Disease, Chronic Obstructive;Asthma",
-      "latest_date": "2026-06-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-06-26",
-          "update_type": "new_indication",
-          "status": "Application withdrawn",
-          "title": "DuoResp Spiromax (budesonide;formoterol fumarate dihydrate) – Application withdrawn",
-          "indication": "Pulmonary Disease, Chronic Obstructive;Asthma",
-          "summary": "EMA post-authorisation (Application withdrawn).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/duoresp-spiromax"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-26",
-          "update_type": "new_indication",
-          "status": "Application withdrawn",
-          "title": "BiResp Spiromax (budesonide;formoterol fumarate dihydrate) – Application withdrawn",
-          "indication": "Pulmonary Disease, Chronic Obstructive;Asthma",
-          "summary": "EMA post-authorisation (Application withdrawn).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/biresp-spiromax"
         }
       ]
     },
@@ -21713,30 +22235,6 @@
       ]
     },
     {
-      "id": "sub-efavirenz-emtricitabine-tenofovir-disoproxil-maleate",
-      "drug_name": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan",
-      "active_substance": "efavirenz;emtricitabine;tenofovir disoproxil maleate",
-      "atc_code": "J05AR06",
-      "therapeutic_area": "Antivirals for systemic use",
-      "latest_date": "2026-06-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-06-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan (efavirenz;emtricitabine;tenofovir disoproxil maleate) – Authorised",
-          "indication": "Efavirenz/Emtricitabine/Tenofovir disoproxil Mylan is a fixed-dose combination of efavirenz, emtricitabine and tenofovir disoproxil. It is indicated for the treatment of human immunodeficiency virus-1 (HIV-1) infection in adults aged 18 years and over with virologic suppression to HIV-1 RNA levels of &lt; 50 copies/ml on their current combination antiretroviral therapy for more than three months. Patients must not have experienced virological failure on any prior antiretroviral therapy and must be known not to have harboured virus strains with mutations conferring significant resistance to any",
-          "summary": "EMA status: Authorised. MA date: 2017-09-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/efavirenz-emtricitabine-tenofovir-disoproxil-mylan"
-        }
-      ]
-    },
-    {
       "id": "sub-lenalidomide",
       "drug_name": "Lenalidomide Mylan",
       "active_substance": "lenalidomide",
@@ -22390,40 +22888,6 @@
           "indication": "Vyjuvek is indicated for&nbsp;the treatment of&nbsp;wounds in patients with&nbsp;dystrophic epidermolysis bullosa (DEB) with mutation(s) in the collagen type VII alpha 1 chain (COL7A1)&nbsp;gene, from birth",
           "summary": "EMA status: Authorised. MA date: 2025-04-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyjuvek"
-        }
-      ]
-    },
-    {
-      "id": "sub-omalizumab",
-      "drug_name": "Xolair",
-      "active_substance": "omalizumab",
-      "atc_code": "R03DX05",
-      "therapeutic_area": "Drugs for obstructive airway diseases",
-      "latest_date": "2026-06-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-06-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xolair (omalizumab) – Authorised",
-          "indication": "Allergic asthma Xolair is indicated in adults, adolescents and children (6 to &lt;12&nbsp;years of age). Xolair treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12&nbsp;years of age and older) Xolair is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had mu",
-          "summary": "EMA status: Authorised. MA date: 2005-10-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xolair"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Omlyclo (omalizumab) – Authorised",
-          "indication": "Allergic asthma Omlyclo is indicated in adults, adolescents and children (6 to &lt;12 years of age).&nbsp; Omlyclo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma (see section 4.2). Adults and adolescents (12 years of age and older) Omlyclo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings an",
-          "summary": "EMA status: Authorised. MA date: 2024-05-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/omlyclo"
         }
       ]
     },
@@ -25345,16 +25809,6 @@
           "indication": "Matever is indicated as monotherapy in the treatment of partial-onset seizures with or without secondary generalisation in patients from 16 years of age with newly diagnosed epilepsy. Matever is indicated as adjunctive therapy:  in the treatment of partial-onset seizures with or without secondary generalisation in adults, children and infants from one month of age with epilepsy; in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with juvenile myoclonic epilepsy; in the treatment of primary generalised tonic-clonic seizures in adults and adolescents from 12 ye",
           "summary": "EMA status: Authorised. MA date: 2011-10-03.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/matever"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Levetiracetam Hospira (levetiracetam) – Authorised",
-          "indication": "Levetiracetam Hospira is indicated as monotherapy in the treatment of partial onset seizures with or without secondary generalisation in adults and adolescents from 16 years of age with newly diagnosed epilepsy. Levetiracetam Hospira is indicated as adjunctive therapy  in the treatment of partial onset seizures with or without secondary generalisation in adults, adolescents and children from 4 years of age with epilepsy. in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with Juvenile Myoclonic Epilepsy. in the treatment of primary generalised tonic-clonic se",
-          "summary": "EMA status: Authorised. MA date: 2014-01-07.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-hospira"
         }
       ]
     },
@@ -25783,30 +26237,6 @@
           "indication": "Vaborem is indicated for the treatment of the following infections in adults:  Complicated urinary tract infection (cUTI), including pyelonephritis Complicated intra-abdominal infection (cIAI) Hospital-acquired pneumonia (HAP), including ventilator associated pneumonia (VAP).  Treatment of patients with bacteraemia that occurs in association with, or is suspected to be associated with, any of the infections listed above. Vaborem is also indicated for the treatment of infections due to aerobic Gram-negative organisms in adults with limited treatment options. Consideration should be given to off",
           "summary": "EMA status: Authorised. MA date: 2018-11-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaborem"
-        }
-      ]
-    },
-    {
-      "id": "sub-guselkumab",
-      "drug_name": "Tremfya",
-      "active_substance": "guselkumab",
-      "atc_code": "L04AC",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-03-23",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-03-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tremfya (guselkumab) – Authorised",
-          "indication": "Adult plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy.  Paediatric plaque psoriasisTremfya is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6 years who are candidates for systemic therapy.&nbsp;  Psoriatic arthritisTremfya, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients who have had an inadequate response or who have been intolerant to a prior disease-modi",
-          "summary": "EMA status: Authorised. MA date: 2017-11-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tremfya"
         }
       ]
     },
@@ -29714,30 +30144,6 @@
           "indication": "Abena Zinc Ointment 20% är en barriärkräm avsedd att användas av stomiopererade personer för att skydda huden runt stomin. TLV bedömer att förutsättningarna för subvention är uppfyllda.",
           "summary": "Abena Zinc Ointment 20% är en barriärkräm avsedd att användas av stomiopererade personer för att skydda huden runt stomin. TLV bedömer att förutsättningarna för subvention är uppfyllda.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-16-abena-zinc-ointment-20-barriarkram-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-human-coagulation-factor-x",
-      "drug_name": "Coagadex",
-      "active_substance": "human coagulation factor X",
-      "atc_code": "B02BD13",
-      "therapeutic_area": "Vitamin K and other hemostatics;Antihemorrhagics;coagulation factor X",
-      "latest_date": "2025-12-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Coagadex (human coagulation factor X) – Authorised",
-          "indication": "Coagadex is indicated for the treatment and prophylaxis of bleeding episodes and for perioperative management in patients with hereditary factor X deficiency. Coagadex is indicated in all age groups.",
-          "summary": "EMA status: Authorised. MA date: 2016-03-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/coagadex"
         }
       ]
     }
