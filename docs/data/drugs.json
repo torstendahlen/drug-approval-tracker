@@ -1,198 +1,34 @@
 {
-  "generated_at": "2026-12-16T02:41:45Z",
+  "generated_at": "2026-12-16T17:39:12Z",
   "counts": {
-    "total": 1016,
-    "ema": 847,
+    "total": 1017,
+    "ema": 848,
     "tlv": 146,
     "nt_radet": 49
   },
   "drugs": [
-    {
-      "id": "sub-ranibizumab",
-      "drug_name": "Lucentis",
-      "active_substance": "ranibizumab",
-      "atc_code": "S01LA04",
-      "therapeutic_area": "Ophthalmologicals",
-      "latest_date": "2026-12-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rexatilux (ranibizumab) – Authorised",
-          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranivisio (ranibizumab) – Authorised",
-          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
-          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fovlussea (ranibizumab) – Authorised",
-          "indication": "Fovlussea is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-12-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Lucentis (ranibizumab) – Authorised",
-          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
-          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Byooviz (ranibizumab) – Authorised",
-          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-01",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
-          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ximluci (ranibizumab) – Authorised",
-          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Susvimo (ranibizumab) – Authorised",
-          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
-          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Vislyfa (ranibizumab) – Authorised",
-          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-31",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranivisio (ranibizumab) – Authorised",
-          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rimmyrah (ranibizumab) – Authorised",
-          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rexatilux (ranibizumab) – Authorised",
-          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-29",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ranluspec (ranibizumab) – Authorised",
-          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
-        }
-      ]
-    },
     {
       "id": "sub-denosumab",
       "drug_name": "Bildyos",
       "active_substance": "denosumab",
       "atc_code": "M05BX04",
       "therapeutic_area": "Drugs for treatment of bone diseases",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
       ],
       "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xbonzy (denosumab) – Authorised",
+          "indication": "Prevention of skeletal related events (pathological fracture, radiation to bone, spinal cord compression or surgery to bone) in adults with advanced malignancies involving bone.Treatment of adults and skeletally mature adolescents with giant cell tumour of bone that is unresectable or where surgical resection is likely to result in severe morbidity.",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xbonzy"
+        },
         {
           "source": "EMA",
           "date": "2026-12-15",
@@ -576,6 +412,806 @@
       ]
     },
     {
+      "id": "sub-olezarsen-sodium",
+      "drug_name": "Tryngolza",
+      "active_substance": "olezarsen sodium",
+      "atc_code": "C10AX",
+      "therapeutic_area": "Lipid modifying agents",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tryngolza (olezarsen sodium) – Authorised",
+          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS). Tryngolza is indicated as an adjunct to diet, in combination with other lipid-lowering therapies, for the treatment of adult patients with severe hypertriglyceridaemia (sHTG, fasting triglyceride levels of ≥ 880 mg/dL [≥ 10 mmol/L]).",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tryngolza (olezarsen sodium) – Authorised",
+          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS). Tryngolza is indicated as an adjunct to diet, in combination with other lipid-lowering therapies, for the treatment of adult patients with severe hypertriglyceridaemia (sHTG, fasting triglyceride levels of ≥ 880 mg/dL [≥ 10 mmol/L]).",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tryngolza (olezarsen sodium) – Authorised",
+          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS).&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
+        }
+      ]
+    },
+    {
+      "id": "sub-teriparatide",
+      "drug_name": "Kauliv",
+      "active_substance": "teriparatide",
+      "atc_code": "H05AA02",
+      "therapeutic_area": "Calcium homeostasis",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zandoriah (teriparatide) – Authorised",
+          "indication": "Teriparatide is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zandoriah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sondelbay (teriparatide) – Authorised",
+          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Kauliv (teriparatide) – Authorised",
+          "indication": "Kauliv is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture (see section 5.1). In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture (see section 5.1).",
+          "summary": "EMA status: Authorised. MA date: 2023-01-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kauliv"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-02",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zandoriah (teriparatide) – Authorised",
+          "indication": "Teriparatide is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zandoriah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Terrosa (teriparatide) – Authorised",
+          "indication": "Terrosa is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2017-01-04.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/terrosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-22",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Movymia (teriparatide) – Authorised",
+          "indication": "Movymia is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2017-01-11.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/movymia"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-23",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Sondelbay (teriparatide) – Authorised",
+          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-01-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Forsteo (teriparatide) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and nonvertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
+          "summary": "EMA status: Authorised. MA date: 2003-06-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
+        }
+      ]
+    },
+    {
+      "id": "sub-denecimig",
+      "drug_name": "Frehemgo",
+      "active_substance": "denecimig",
+      "atc_code": "B02BX13",
+      "therapeutic_area": "Antihemorrhagics",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Frehemgo (denecimig) – Authorised",
+          "indication": "Frehemgo is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):  with FVIII inhibitors without FVIII inhibitors who have,  severe disease (FVIII &lt; 1%) moderate disease (FVIII ≥ 1% and ≤ 5%) requiring prophylaxis treatment.    This medicinal product can be used in all age groups.",
+          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Frehemgo (denecimig) – Authorised",
+          "indication": "Frehemgo is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):  with FVIII inhibitors without FVIII inhibitors who have,  severe disease (FVIII &lt; 1%) moderate disease (FVIII ≥ 1% and ≤ 5%) requiring prophylaxis treatment.    This medicinal product can be used in all age groups.",
+          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
+        }
+      ]
+    },
+    {
+      "id": "sub-tabelecleucel",
+      "drug_name": "Ebvallo",
+      "active_substance": "tabelecleucel",
+      "atc_code": "",
+      "therapeutic_area": "Lymphoproliferative Disorders",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ebvallo (tabelecleucel) – Authorised",
+          "indication": "Ebvallo is indicated as monotherapy for treatment of adult and paediatric patients 2 years of age and older with relapsed or refractory Epstein-Barr virus positive post-transplant lymphoproliferative disease (EBV+ PTLD) who have received at least one prior therapy. For solid organ transplant patients, prior therapy includes chemotherapy unless chemotherapy is inappropriate.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ebvallo (tabelecleucel) – Authorised",
+          "indication": "Ebvallo is indicated as monotherapy for treatment of adult and paediatric patients 2 years of age and older with relapsed or refractory Epstein-Barr virus positive post-transplant lymphoproliferative disease (EBV+ PTLD) who have received at least one prior therapy. For solid organ transplant patients, prior therapy includes chemotherapy unless chemotherapy is inappropriate.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-02",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ebvallo (tabelecleucel) – Authorised",
+          "indication": "Ebvallo is indicated as monotherapy for treatment of adult and paediatric patients 2 years of age and older with relapsed or refractory Epstein-Barr virus positive post-transplant lymphoproliferative disease (EBV+ PTLD) who have received at least one prior therapy. For solid organ transplant patients, prior therapy includes chemotherapy unless chemotherapy is inappropriate.",
+          "summary": "EMA status: Authorised. MA date: 2022-12-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
+        }
+      ]
+    },
+    {
+      "id": "sub-talazoparib",
+      "drug_name": "Talzenna",
+      "active_substance": "talazoparib",
+      "atc_code": "L01XK04",
+      "therapeutic_area": "Breast Neoplasms",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Talzenna (talazoparib) – Authorised",
+          "indication": "Breast cancer Talzenna is indicated as monotherapy for the treatment of adult patients with germline BRCA1/2‑mutations, who have HER2-negative locally advanced or metastatic breast cancer. Patients should have been previously treated with an anthracycline and/or a taxane in the (neo)adjuvant, locally advanced or metastatic setting unless patients were not suitable for these treatments (see section 5.1). Patients with hormone receptor (HR)-positive breast cancer should have been treated with a prior endocrine-based therapy, or be considered unsuitable for endocrine-based therapy. Prostate cance",
+          "summary": "EMA status: Authorised. MA date: 2019-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/talzenna"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Talzenna (talazoparib) – Positive",
+          "indication": "Breast Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/talzenna"
+        }
+      ]
+    },
+    {
+      "id": "sub-tocilizumab",
+      "drug_name": "Tosmova (previously Tocilizumab STADA and Tofidence)",
+      "active_substance": "tocilizumab",
+      "atc_code": "L04AC07",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "RoActemra (tocilizumab) – Authorised",
+          "indication": "RoActemra, in combination with methotrexate (MTX), is indicated for  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists. \tIn these patients, RoActemra can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. \tRoActemr",
+          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tosmova (previously Tocilizumab STADA and Tofidence) (tocilizumab) – Authorised",
+          "indication": "Tosmova, in combination with methotrexate (MTX), is indicated for:&nbsp;  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX.&nbsp; the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease- modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.&nbsp;  In these patients, Tosmova can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inapprop",
+          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tocilizumab-stada"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Avtozma (tocilizumab) – Authorised",
+          "indication": "Avtozma, in combination with methotrexate (MTX), is indicated for:  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.  In these patients, Avtozma can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. Avtozma has ",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avtozma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tuyory (tocilizumab) – Authorised",
+          "indication": "Rheumatoid arthritis (RA) Tuyory, in combination with methotrexate (MTX), is indicated for:- the treatment of severe, active and progressive RA in adults not previously treated with MTX.- the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease- modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.In these patients, Tuyory can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate.Tocilizumab ",
+          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tuyory"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tyenne (tocilizumab) – Authorised",
+          "indication": "Tyenne, in combination with methotrexate (MTX), is indicated for  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.  In these patients, Tyenne can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. Tocilizumab has",
+          "summary": "EMA status: Authorised. MA date: 2023-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tyenne"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-13",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "RoActemra (tocilizumab) – Authorised",
+          "indication": "RoActemra, in combination with methotrexate (MTX), is indicated for  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists. \tIn these patients, RoActemra can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. \tRoActemr",
+          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra"
+        }
+      ]
+    },
+    {
+      "id": "sub-miglustat",
+      "drug_name": "Veanibek (previously Miglustat Gen.Orph)",
+      "active_substance": "miglustat",
+      "atc_code": "A16AX06",
+      "therapeutic_area": "Other alimentary tract and metabolism products",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zavesca (miglustat) – Authorised",
+          "indication": "Zavesca is indicated for the oral treatment of adult patients with mild to moderate type-1 Gaucher disease. Zavesca may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Zavesca is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type-C disease.",
+          "summary": "EMA status: Authorised. MA date: 2002-11-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Veanibek (previously Miglustat Gen.Orph) (miglustat) – Authorised",
+          "indication": "Miglustat Gen.Orph is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease.&nbsp; Miglustat Gen.Orph may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Miglustat Gen.Orph is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
+          "summary": "EMA status: Authorised. MA date: 2017-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veanibek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Veanibek (previously Miglustat Gen.Orph) (miglustat) – Authorised",
+          "indication": "Miglustat Gen.Orph is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease.&nbsp; Miglustat Gen.Orph may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Miglustat Gen.Orph is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
+          "summary": "EMA status: Authorised. MA date: 2017-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veanibek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Miglustat Dipharma (miglustat) – Authorised",
+          "indication": "Miglustat Dipharma is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Miglustat Dipharma may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Miglustat Dipharma is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
+          "summary": "EMA status: Authorised. MA date: 2019-02-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/miglustat-dipharma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Zavesca (miglustat) – Authorised",
+          "indication": "Zavesca is indicated for the oral treatment of adult patients with mild to moderate type-1 Gaucher disease. Zavesca may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Zavesca is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type-C disease.",
+          "summary": "EMA status: Authorised. MA date: 2002-11-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca"
+        },
+        {
+          "source": "EMA",
+          "date": "2025-12-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yargesa (miglustat) – Authorised",
+          "indication": "Yargesa is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Yargesa may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Yargesa is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
+          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yargesa"
+        }
+      ]
+    },
+    {
+      "id": "sub-tirzepatide",
+      "drug_name": "Mounjaro",
+      "active_substance": "tirzepatide",
+      "atc_code": "A10BX16",
+      "therapeutic_area": "Drugs used in diabetes",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mounjaro (tirzepatide) – Authorised",
+          "indication": "Type 2 diabetes mellitus Mounjaro is indicated for the treatment of adults, adolescents and children aged 10 years and above with insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise  as monotherapy when metformin is considered inappropriate due to intolerance or contraindications in addition to other medicinal products for the treatment of diabetes.  For study results with respect to combinations, effects on glycaemic control and the populations studied, see sections 4.4, 4.5 and 5.1. Weight management Mounjaro is indicated as an adjunct to a reduced-calorie d",
+          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Mounjaro (tirzepatide) – Authorised",
+          "indication": "Type 2 diabetes mellitus Mounjaro is indicated for the treatment of adults, adolescents and children aged 10 years and above with insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise  as monotherapy when metformin is considered inappropriate due to intolerance or contraindications in addition to other medicinal products for the treatment of diabetes.  For study results with respect to combinations, effects on glycaemic control and the populations studied, see sections 4.4, 4.5 and 5.1. Weight management Mounjaro is indicated as an adjunct to a reduced-calorie d",
+          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro"
+        }
+      ]
+    },
+    {
+      "id": "sub-ibrutinib",
+      "drug_name": "Imbruvica",
+      "active_substance": "ibrutinib",
+      "atc_code": "L01EL01",
+      "therapeutic_area": "Antineoplastic agents;Protein kinase inhibitors",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imbruvica (ibrutinib) – Authorised",
+          "indication": "Imbruvica in combination with rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisolone (IMBRUVICA + R-CHOP) alternating with R-DHAP (or R-DHAOx) without Imbruvica, followed by Imbruvica monotherapy, is indicated for the treatment of adult patients with previously untreated mantle cell lymphoma (MCL) who would be eligible for autologous stem cell transplantation (ASCT).Imbruvica as a single agent is indicated for the treatment of adult patients with relapsed or refractory MCL.Imbruvica as a single agent or in combination with rituximab or obinutuzumab or venetoclax is indicated f",
+          "summary": "EMA status: Authorised. MA date: 2014-10-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-07",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imbruvica (ibrutinib) – Authorised",
+          "indication": "Imbruvica in combination with rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisolone (IMBRUVICA + R-CHOP) alternating with R-DHAP (or R-DHAOx) without Imbruvica, followed by Imbruvica monotherapy, is indicated for the treatment of adult patients with previously untreated mantle cell lymphoma (MCL) who would be eligible for autologous stem cell transplantation (ASCT).Imbruvica as a single agent is indicated for the treatment of adult patients with relapsed or refractory MCL.Imbruvica as a single agent or in combination with rituximab or obinutuzumab or venetoclax is indicated f",
+          "summary": "EMA status: Authorised. MA date: 2014-10-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica"
+        }
+      ]
+    },
+    {
+      "id": "sub-fondaparinux-sodium",
+      "drug_name": "Arixtra",
+      "active_substance": "fondaparinux sodium",
+      "atc_code": "B01AX05",
+      "therapeutic_area": "Antithrombotic agents",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Arixtra (fondaparinux sodium) – Authorised",
+          "indication": "1.5-mg/0.3-ml and 2.5-mg/0.5-ml solution for injection Prevention of venous thromboembolic events (VTE) in adults undergoing major orthopaedic surgery of the lower limbs such as hip fracture, major knee surgery or hip-replacement surgery. Prevention of VTE in adults undergoing abdominal surgery who are judged to be at high risk of thromboembolic complications, such as patients undergoing abdominal cancer surgery. Prevention of VTE in adult medical patients who are judged to be at high risk for VTE and who are immobilised due to acute illness such as cardiac insufficiency and / or acute respira",
+          "summary": "EMA status: Authorised. MA date: 2002-03-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arixtra"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Arixtra (fondaparinux sodium) – Authorised",
+          "indication": "1.5-mg/0.3-ml and 2.5-mg/0.5-ml solution for injection Prevention of venous thromboembolic events (VTE) in adults undergoing major orthopaedic surgery of the lower limbs such as hip fracture, major knee surgery or hip-replacement surgery. Prevention of VTE in adults undergoing abdominal surgery who are judged to be at high risk of thromboembolic complications, such as patients undergoing abdominal cancer surgery. Prevention of VTE in adult medical patients who are judged to be at high risk for VTE and who are immobilised due to acute illness such as cardiac insufficiency and / or acute respira",
+          "summary": "EMA status: Authorised. MA date: 2002-03-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arixtra"
+        }
+      ]
+    },
+    {
+      "id": "sub-lurasidone",
+      "drug_name": "Latuda",
+      "active_substance": "lurasidone",
+      "atc_code": "N05AE05",
+      "therapeutic_area": "Psycholeptics",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Latuda (lurasidone) – Authorised",
+          "indication": "Treatment of schizophrenia in adults aged 18 years and over.",
+          "summary": "EMA status: Authorised. MA date: 2014-03-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/latuda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Latuda (lurasidone) – Authorised",
+          "indication": "Treatment of schizophrenia in adults aged 18 years and over.",
+          "summary": "EMA status: Authorised. MA date: 2014-03-21.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/latuda"
+        }
+      ]
+    },
+    {
+      "id": "sub-a-california-07-2009-pdm09-like-strain-a-texas-50-2012-like-strain-b-brisbane-60-2008-like-strain",
+      "drug_name": "Supemtek",
+      "active_substance": "A/California/07/2009 (H1N1)pdm09-like strain (A/California/07/2009);A/Texas/50/2012 (H3N2)-like strain (A/Texas/50/2012);B/Brisbane/60/2008-like strain (B/Brisbane/60/2008)",
+      "atc_code": "J07BB02",
+      "therapeutic_area": "Vaccines",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Supemtek (A/California/07/2009 (H1N1)pdm09-like strain (A/California/07/2009);A/Texas/50/2012 (H3N2)-like strain (A/Texas/50/2012);B/Brisbane/60/2008-like strain (B/Brisbane/60/2008)) – Authorised",
+          "indication": "Supemtek is indicated for active immunisation for the prevention of influenza disease in adults and children from 9 years of age and older.&nbsp;Supemtek should be used in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2026-03-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/supemtek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-04-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Supemtek (A/California/07/2009 (H1N1)pdm09-like strain (A/California/07/2009);A/Texas/50/2012 (H3N2)-like strain (A/Texas/50/2012);B/Brisbane/60/2008-like strain (B/Brisbane/60/2008)) – Authorised",
+          "indication": "Supemtek is indicated for active immunisation for the prevention of influenza disease in adults and children from 9 years of age and older.&nbsp;Supemtek should be used in accordance with official recommendations.",
+          "summary": "EMA status: Authorised. MA date: 2026-03-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/supemtek"
+        }
+      ]
+    },
+    {
+      "id": "sub-tirbanibulin",
+      "drug_name": "Klisyri",
+      "active_substance": "tirbanibulin",
+      "atc_code": "D06BX03",
+      "therapeutic_area": "Antibiotics and chemotherapeutics for dermatological use",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Klisyri (tirbanibulin) – Authorised",
+          "indication": "Klisyri is indicated for the field treatment of non-hyperkeratotic, non-hypertrophic actinic keratosis (Olsen grade 1) of the face or scalp in adults.",
+          "summary": "EMA status: Authorised. MA date: 2021-07-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/klisyri"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Klisyri (tirbanibulin) – Authorised",
+          "indication": "Klisyri is indicated for the field treatment of non-hyperkeratotic, non-hypertrophic actinic keratosis (Olsen grade 1) of the face or scalp in adults.",
+          "summary": "EMA status: Authorised. MA date: 2021-07-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/klisyri"
+        }
+      ]
+    },
+    {
+      "id": "sub-imiglucerase",
+      "drug_name": "Cerezyme",
+      "active_substance": "imiglucerase",
+      "atc_code": "A16AB02",
+      "therapeutic_area": "Other alimentary tract and metabolism products",
+      "latest_date": "2026-12-16",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cerezyme (imiglucerase) – Authorised",
+          "indication": "Cerezyme (imiglucerase) is indicated for use as longterm enzyme replacement therapy in patients with a confirmed diagnosis of non-neuronopathic (Type 1) or chronic neuronopathic (Type 3) Gaucher disease who exhibit clinically significant nonneurological manifestations of the disease. The non-neurological manifestations of Gaucher disease include one or more of the following conditions:  anaemia after exclusion of other causes, such as iron deficiency Thrombocytopenia Bone disease after exclusion of other causes such as Vitamin D deficiency hepatomegaly or splenomegaly",
+          "summary": "EMA status: Authorised. MA date: 1997-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cerezyme"
+        }
+      ]
+    },
+    {
+      "id": "sub-ranibizumab",
+      "drug_name": "Lucentis",
+      "active_substance": "ranibizumab",
+      "atc_code": "S01LA04",
+      "therapeutic_area": "Ophthalmologicals",
+      "latest_date": "2026-12-15",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-15",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-14",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fovlussea (ranibizumab) – Authorised",
+          "indication": "Fovlussea is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-12-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-04",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Lucentis (ranibizumab) – Authorised",
+          "indication": "Lucentis is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to choroidal neovascularisation (CNV) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)",
+          "summary": "EMA status: Authorised. MA date: 2007-01-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lucentis"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Byooviz (ranibizumab) – Authorised",
+          "indication": "Byooviz is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2021-08-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byooviz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-01",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Epruvy (previously Ranibizumab Midas) (ranibizumab) – Authorised",
+          "indication": "Treatment of neovascular (wet) age-related macular degeneration (AMD), visual impairment due to diabetic macular oedema (DME), proliferative diabetic retinopathy (PDR), visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) and visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2024-09-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/epruvy"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-30",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ximluci (ranibizumab) – Authorised",
+          "indication": "Ximluci is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-11-09.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ximluci"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Susvimo (ranibizumab) – Authorised",
+          "indication": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
+          "summary": "EMA status: Authorised. MA date: 2026-09-18.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Vislyfa (ranibizumab) – Authorised",
+          "indication": "Vislyfa is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2026-07-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vislyfa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-31",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranivisio (ranibizumab) – Authorised",
+          "indication": "Ranivisio is indicated in adults for: • The treatment of neovascular (wet) age-related macular degeneration (AMD) • The treatment of visual impairment due to diabetic macular oedema (DME) • The treatment of proliferative diabetic retinopathy (PDR) • The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) • The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2022-08-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranivisio"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rimmyrah (ranibizumab) – Authorised",
+          "indication": "Rimmyrah is indicated in adults for:  The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO)  The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rimmyrah"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rexatilux (ranibizumab) – Authorised",
+          "indication": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+          "summary": "EMA status: Authorised. MA date: 2026-06-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-29",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Ranluspec (ranibizumab) – Authorised",
+          "indication": "Ranluspec is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)&nbsp;",
+          "summary": "EMA status: Authorised. MA date: 2026-02-10.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ranluspec"
+        }
+      ]
+    },
+    {
       "id": "sub-pegfilgrastim",
       "drug_name": "Nylaspeg",
       "active_substance": "pegfilgrastim",
@@ -950,40 +1586,6 @@
           "indication": "Yorvipath is a parathyroid hormone (PTH) replacement therapy indicated for the treatment of adults with chronic hypoparathyroidism",
           "summary": "EMA status: Authorised. MA date: 2023-11-17.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorvipath"
-        }
-      ]
-    },
-    {
-      "id": "sub-olezarsen-sodium",
-      "drug_name": "Tryngolza",
-      "active_substance": "olezarsen sodium",
-      "atc_code": "C10AX",
-      "therapeutic_area": "Lipid modifying agents",
-      "latest_date": "2026-12-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tryngolza (olezarsen sodium) – Authorised",
-          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS). Tryngolza is indicated as an adjunct to diet, in combination with other lipid-lowering therapies, for the treatment of adult patients with severe hypertriglyceridaemia (sHTG, fasting triglyceride levels of ≥ 880 mg/dL [≥ 10 mmol/L]).",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-30",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tryngolza (olezarsen sodium) – Authorised",
-          "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS).&nbsp;",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza"
         }
       ]
     },
@@ -1406,90 +2008,6 @@
           "indication": "DuoPlavin is indicated for the secondary prevention of atherothrombotic events in adult patients already taking both clopidogrel and acetylsalicylic acid (ASA). DuoPlavin is a fixed-dose combination medicinal product for continuation of therapy in:  Non ST segment elevation acute coronary syndrome (unstable angina or non-Q-wave myocardial infarction) including patients undergoing a stent placement following percutaneous coronary intervention (PCI); ST segment elevation acute myocardial infarction (STEMI) in patients undergoing a stent placement) or medically treated patients eligible for throm",
           "summary": "EMA status: Authorised. MA date: 2010-03-14.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duoplavin"
-        }
-      ]
-    },
-    {
-      "id": "sub-teriparatide",
-      "drug_name": "Kauliv",
-      "active_substance": "teriparatide",
-      "atc_code": "H05AA02",
-      "therapeutic_area": "Calcium homeostasis",
-      "latest_date": "2026-12-15",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-15",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sondelbay (teriparatide) – Authorised",
-          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Kauliv (teriparatide) – Authorised",
-          "indication": "Kauliv is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture (see section 5.1). In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2023-01-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kauliv"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-02",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zandoriah (teriparatide) – Authorised",
-          "indication": "Teriparatide is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zandoriah"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Terrosa (teriparatide) – Authorised",
-          "indication": "Terrosa is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2017-01-04.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/terrosa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-04-22",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Movymia (teriparatide) – Authorised",
-          "indication": "Movymia is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non vertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2017-01-11.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/movymia"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-23",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Sondelbay (teriparatide) – Authorised",
-          "indication": "Sondelbay is indicated in adults. Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and non-vertebral fractures but not hip fractures have been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2022-03-24.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sondelbay"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-01-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Forsteo (teriparatide) – Authorised",
-          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fracture. In postmenopausal women, a significant reduction in the incidence of vertebral and nonvertebral fractures but not hip fractures has been demonstrated. Treatment of osteoporosis associated with sustained systemic glucocorticoid therapy in women and men at increased risk for fracture.",
-          "summary": "EMA status: Authorised. MA date: 2003-06-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/forsteo"
         }
       ]
     },
@@ -2442,30 +2960,6 @@
           "indication": "M-M-RVaxPro is indicated for simultaneous vaccination against measles, mumps, and rubella in individuals 12 months or older. For use in measles outbreaks, or for post-exposure vaccination, or for use in previously unvaccinated children older than 12 months who are in contact with susceptible pregnant women, and persons likely to be susceptible to mumps and rubella.",
           "summary": "EMA status: Authorised. MA date: 2006-05-05.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/m-m-rvaxpro"
-        }
-      ]
-    },
-    {
-      "id": "sub-denecimig",
-      "drug_name": "Frehemgo",
-      "active_substance": "denecimig",
-      "atc_code": "B02BX13",
-      "therapeutic_area": "Antihemorrhagics",
-      "latest_date": "2026-12-14",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-14",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Frehemgo (denecimig) – Authorised",
-          "indication": "Frehemgo is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency):  with FVIII inhibitors without FVIII inhibitors who have,  severe disease (FVIII &lt; 1%) moderate disease (FVIII ≥ 1% and ≤ 5%) requiring prophylaxis treatment.    This medicinal product can be used in all age groups.",
-          "summary": "EMA status: Authorised. MA date: 2026-11-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
         }
       ]
     },
@@ -5850,40 +6344,6 @@
       ]
     },
     {
-      "id": "sub-tabelecleucel",
-      "drug_name": "Ebvallo",
-      "active_substance": "tabelecleucel",
-      "atc_code": "",
-      "therapeutic_area": "Lymphoproliferative Disorders",
-      "latest_date": "2026-11-26",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ebvallo (tabelecleucel) – Authorised",
-          "indication": "Ebvallo is indicated as monotherapy for treatment of adult and paediatric patients 2 years of age and older with relapsed or refractory Epstein-Barr virus positive post-transplant lymphoproliferative disease (EBV+ PTLD) who have received at least one prior therapy. For solid organ transplant patients, prior therapy includes chemotherapy unless chemotherapy is inappropriate.",
-          "summary": "EMA status: Authorised. MA date: 2022-12-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-02",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ebvallo (tabelecleucel) – Authorised",
-          "indication": "Ebvallo is indicated as monotherapy for treatment of adult and paediatric patients 2 years of age and older with relapsed or refractory Epstein-Barr virus positive post-transplant lymphoproliferative disease (EBV+ PTLD) who have received at least one prior therapy. For solid organ transplant patients, prior therapy includes chemotherapy unless chemotherapy is inappropriate.",
-          "summary": "EMA status: Authorised. MA date: 2022-12-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo"
-        }
-      ]
-    },
-    {
       "id": "sub-crizotinib",
       "drug_name": "Xalkori",
       "active_substance": "crizotinib",
@@ -8678,30 +9138,6 @@
       ]
     },
     {
-      "id": "sub-talazoparib",
-      "drug_name": "Talzenna",
-      "active_substance": "talazoparib",
-      "atc_code": "L01XK04",
-      "therapeutic_area": "Breast Neoplasms",
-      "latest_date": "2026-11-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Talzenna (talazoparib) – Positive",
-          "indication": "Breast Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/talzenna"
-        }
-      ]
-    },
-    {
       "id": "sub-clesrovimab",
       "drug_name": "Enflonsia",
       "active_substance": "clesrovimab",
@@ -9238,70 +9674,6 @@
           "indication": "Breast Neoplasms",
           "summary": "EMA post-authorisation (Positive).",
           "url": "https://www.ema.europa.eu/en/medicines/human/variation/enhertu-0"
-        }
-      ]
-    },
-    {
-      "id": "sub-tocilizumab",
-      "drug_name": "Tosmova (previously Tocilizumab STADA and Tofidence)",
-      "active_substance": "tocilizumab",
-      "atc_code": "L04AC07",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-11-11",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tosmova (previously Tocilizumab STADA and Tofidence) (tocilizumab) – Authorised",
-          "indication": "Tosmova, in combination with methotrexate (MTX), is indicated for:&nbsp;  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX.&nbsp; the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease- modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.&nbsp;  In these patients, Tosmova can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inapprop",
-          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tocilizumab-stada"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Avtozma (tocilizumab) – Authorised",
-          "indication": "Avtozma, in combination with methotrexate (MTX), is indicated for:  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.  In these patients, Avtozma can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. Avtozma has ",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/avtozma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tuyory (tocilizumab) – Authorised",
-          "indication": "Rheumatoid arthritis (RA) Tuyory, in combination with methotrexate (MTX), is indicated for:- the treatment of severe, active and progressive RA in adults not previously treated with MTX.- the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease- modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.In these patients, Tuyory can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate.Tocilizumab ",
-          "summary": "EMA status: Authorised. MA date: 2026-04-27.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tuyory"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tyenne (tocilizumab) – Authorised",
-          "indication": "Tyenne, in combination with methotrexate (MTX), is indicated for  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists.  In these patients, Tyenne can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. Tocilizumab has",
-          "summary": "EMA status: Authorised. MA date: 2023-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tyenne"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-13",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "RoActemra (tocilizumab) – Authorised",
-          "indication": "RoActemra, in combination with methotrexate (MTX), is indicated for  the treatment of severe, active and progressive rheumatoid arthritis (RA) in adults not previously treated with MTX. the treatment of moderate to severe active RA in adult patients who have either responded inadequately to, or who were intolerant to, previous therapy with one or more disease-modifying anti-rheumatic drugs (DMARDs) or tumour necrosis factor (TNF) antagonists. \tIn these patients, RoActemra can be given as monotherapy in case of intolerance to MTX or where continued treatment with MTX is inappropriate. \tRoActemr",
-          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/roactemra"
         }
       ]
     },
@@ -10455,60 +10827,6 @@
           "indication": "multipelt myelom, andra linjen",
           "summary": "NT-rådet: Avvakta. multipelt myelom, andra linjen",
           "url": "https://samverkanlakemedel.se/download/18.17f2ae711a1a19c73c3333d/1793777914366/Avvakta%20Tecvayli%20vid%20multipelt%20myelom%202L%202026-11-04.pdf"
-        }
-      ]
-    },
-    {
-      "id": "sub-miglustat",
-      "drug_name": "Veanibek (previously Miglustat Gen.Orph)",
-      "active_substance": "miglustat",
-      "atc_code": "A16AX06",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2026-11-03",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Veanibek (previously Miglustat Gen.Orph) (miglustat) – Authorised",
-          "indication": "Miglustat Gen.Orph is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease.&nbsp; Miglustat Gen.Orph may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Miglustat Gen.Orph is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
-          "summary": "EMA status: Authorised. MA date: 2017-11-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veanibek"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-04",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Miglustat Dipharma (miglustat) – Authorised",
-          "indication": "Miglustat Dipharma is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Miglustat Dipharma may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Miglustat Dipharma is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
-          "summary": "EMA status: Authorised. MA date: 2019-02-18.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/miglustat-dipharma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Zavesca (miglustat) – Authorised",
-          "indication": "Zavesca is indicated for the oral treatment of adult patients with mild to moderate type-1 Gaucher disease. Zavesca may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Zavesca is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type-C disease.",
-          "summary": "EMA status: Authorised. MA date: 2002-11-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yargesa (miglustat) – Authorised",
-          "indication": "Yargesa is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Yargesa may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Yargesa is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
-          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yargesa"
         }
       ]
     },
@@ -14215,30 +14533,6 @@
       ]
     },
     {
-      "id": "sub-tirzepatide",
-      "drug_name": "Mounjaro",
-      "active_substance": "tirzepatide",
-      "atc_code": "A10BX16",
-      "therapeutic_area": "Drugs used in diabetes",
-      "latest_date": "2026-10-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Mounjaro (tirzepatide) – Authorised",
-          "indication": "Type 2 diabetes mellitus Mounjaro is indicated for the treatment of adults, adolescents and children aged 10 years and above with insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise  as monotherapy when metformin is considered inappropriate due to intolerance or contraindications in addition to other medicinal products for the treatment of diabetes.  For study results with respect to combinations, effects on glycaemic control and the populations studied, see sections 4.4, 4.5 and 5.1. Weight management Mounjaro is indicated as an adjunct to a reduced-calorie d",
-          "summary": "EMA status: Authorised. MA date: 2022-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro"
-        }
-      ]
-    },
-    {
       "id": "sub-tepotinib-hydrochloride-monohydrate",
       "drug_name": "Tepmetko",
       "active_substance": "tepotinib hydrochloride monohydrate",
@@ -14307,30 +14601,6 @@
           "indication": "Nulibry is indicated for the treatment of patients with molybdenum cofactor deficiency (MoCD) Type A.",
           "summary": "EMA status: Authorised. MA date: 2022-09-15.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nulibry"
-        }
-      ]
-    },
-    {
-      "id": "sub-ibrutinib",
-      "drug_name": "Imbruvica",
-      "active_substance": "ibrutinib",
-      "atc_code": "L01EL01",
-      "therapeutic_area": "Antineoplastic agents;Protein kinase inhibitors",
-      "latest_date": "2026-10-07",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-07",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imbruvica (ibrutinib) – Authorised",
-          "indication": "Imbruvica in combination with rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisolone (IMBRUVICA + R-CHOP) alternating with R-DHAP (or R-DHAOx) without Imbruvica, followed by Imbruvica monotherapy, is indicated for the treatment of adult patients with previously untreated mantle cell lymphoma (MCL) who would be eligible for autologous stem cell transplantation (ASCT).Imbruvica as a single agent is indicated for the treatment of adult patients with relapsed or refractory MCL.Imbruvica as a single agent or in combination with rituximab or obinutuzumab or venetoclax is indicated f",
-          "summary": "EMA status: Authorised. MA date: 2014-10-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imbruvica"
         }
       ]
     },
@@ -18455,30 +18725,6 @@
           "indication": "Abbonate (tranylcypromin) används för att behandla svåra depressiva episoder hos vuxna patienter med allvarlig depressiv sjukdom där lämplig standardbehandling med två antidepressiva medel (inklusive tricykliska antidepressiva medel) och förstärkning med till exempel litium inte har gett önskad effekt. Abbonate i styrkan 20 milligram i förpackning om 90 tabletter får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "summary": "Abbonate (tranylcypromin) används för att behandla svåra depressiva episoder hos vuxna patienter med allvarlig depressiv sjukdom där lämplig standardbehandling med två antidepressiva medel (inklusive tricykliska antidepressiva medel) och förstärkning med till exempel litium inte har gett önskad effekt. Abbonate i styrkan 20 milligram i förpackning om 90 tabletter får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2026-08-19-abbonate-i-styrkan-20-milligram-far-inte-ett-hogre-pris.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-fondaparinux-sodium",
-      "drug_name": "Arixtra",
-      "active_substance": "fondaparinux sodium",
-      "atc_code": "B01AX05",
-      "therapeutic_area": "Antithrombotic agents",
-      "latest_date": "2026-08-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Arixtra (fondaparinux sodium) – Authorised",
-          "indication": "1.5-mg/0.3-ml and 2.5-mg/0.5-ml solution for injection Prevention of venous thromboembolic events (VTE) in adults undergoing major orthopaedic surgery of the lower limbs such as hip fracture, major knee surgery or hip-replacement surgery. Prevention of VTE in adults undergoing abdominal surgery who are judged to be at high risk of thromboembolic complications, such as patients undergoing abdominal cancer surgery. Prevention of VTE in adult medical patients who are judged to be at high risk for VTE and who are immobilised due to acute illness such as cardiac insufficiency and / or acute respira",
-          "summary": "EMA status: Authorised. MA date: 2002-03-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arixtra"
         }
       ]
     },
@@ -24382,30 +24628,6 @@
       ]
     },
     {
-      "id": "sub-lurasidone",
-      "drug_name": "Latuda",
-      "active_substance": "lurasidone",
-      "atc_code": "N05AE05",
-      "therapeutic_area": "Psycholeptics",
-      "latest_date": "2026-05-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-05-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Latuda (lurasidone) – Authorised",
-          "indication": "Treatment of schizophrenia in adults aged 18 years and over.",
-          "summary": "EMA status: Authorised. MA date: 2014-03-21.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/latuda"
-        }
-      ]
-    },
-    {
       "id": "sub-inavolisib",
       "drug_name": "Itovebi",
       "active_substance": "inavolisib",
@@ -25581,30 +25803,6 @@
           "indication": "Hormone replacement therapy (HRT) for oestrogen deficiency symptoms in hysterectomised postmenopausal womenHormone replacement therapy (HRT) for oestrogen deficiency symptoms in non-hysterectomised postmenopausal women with at least 12 months since last menses.",
           "summary": "EMA status: Authorised. MA date: 2026-03-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fylrevy"
-        }
-      ]
-    },
-    {
-      "id": "sub-a-california-07-2009-pdm09-like-strain-a-texas-50-2012-like-strain-b-brisbane-60-2008-like-strain",
-      "drug_name": "Supemtek",
-      "active_substance": "A/California/07/2009 (H1N1)pdm09-like strain (A/California/07/2009);A/Texas/50/2012 (H3N2)-like strain (A/Texas/50/2012);B/Brisbane/60/2008-like strain (B/Brisbane/60/2008)",
-      "atc_code": "J07BB02",
-      "therapeutic_area": "Vaccines",
-      "latest_date": "2026-04-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-04-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Supemtek (A/California/07/2009 (H1N1)pdm09-like strain (A/California/07/2009);A/Texas/50/2012 (H3N2)-like strain (A/Texas/50/2012);B/Brisbane/60/2008-like strain (B/Brisbane/60/2008)) – Authorised",
-          "indication": "Supemtek is indicated for active immunisation for the prevention of influenza disease in adults and children from 9 years of age and older.&nbsp;Supemtek should be used in accordance with official recommendations.",
-          "summary": "EMA status: Authorised. MA date: 2026-03-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/supemtek"
         }
       ]
     },
@@ -27536,30 +27734,6 @@
           "indication": "Rheumatoid arthritisKevzara in combination with methotrexate (MTX) is indicated for the treatment of moderately to severely active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease modifying anti rheumatic drugs (DMARDs). Kevzara can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate.&nbsp;Polymyalgia rheumaticaKevzara is indicated for the treatment of polymyalgia rheumatica (PMR) in adult patients who have had an inadequate response to corticosteroids or who experience a r",
           "summary": "EMA status: Authorised. MA date: 2017-06-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kevzara"
-        }
-      ]
-    },
-    {
-      "id": "sub-tirbanibulin",
-      "drug_name": "Klisyri",
-      "active_substance": "tirbanibulin",
-      "atc_code": "D06BX03",
-      "therapeutic_area": "Antibiotics and chemotherapeutics for dermatological use",
-      "latest_date": "2026-02-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-02-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Klisyri (tirbanibulin) – Authorised",
-          "indication": "Klisyri is indicated for the field treatment of non-hyperkeratotic, non-hypertrophic actinic keratosis (Olsen grade 1) of the face or scalp in adults.",
-          "summary": "EMA status: Authorised. MA date: 2021-07-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/klisyri"
         }
       ]
     },
