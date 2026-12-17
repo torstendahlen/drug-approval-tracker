@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T17:39:12Z",
+  "generated_at": "2026-12-17T00:40:01Z",
   "counts": {
-    "total": 1017,
-    "ema": 848,
-    "tlv": 146,
+    "total": 1014,
+    "ema": 846,
+    "tlv": 145,
     "nt_radet": 49
   },
   "drugs": [
@@ -25997,16 +25997,6 @@
           "indication": "Levetiracetam Sun is indicated as monotherapy in the treatment of partial-onset seizures with or without secondary generalisation in patients from 16 years of age with newly diagnosed epilepsy. Levetiracetam Sun is indicated as adjunctive therapy:  in the treatment of partial-onset seizures with or without secondary generalisation in adults and children from four years of age with epilepsy; in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with juvenile myoclonic epilepsy; in the treatment of primary generalised tonic-clonic seizures in adults and adolescent",
           "summary": "EMA status: Authorised. MA date: 2011-12-14.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/levetiracetam-sun"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Matever (levetiracetam) – Authorised",
-          "indication": "Matever is indicated as monotherapy in the treatment of partial-onset seizures with or without secondary generalisation in patients from 16 years of age with newly diagnosed epilepsy. Matever is indicated as adjunctive therapy:  in the treatment of partial-onset seizures with or without secondary generalisation in adults, children and infants from one month of age with epilepsy; in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with juvenile myoclonic epilepsy; in the treatment of primary generalised tonic-clonic seizures in adults and adolescents from 12 ye",
-          "summary": "EMA status: Authorised. MA date: 2011-10-03.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/matever"
         }
       ]
     },
@@ -30246,78 +30236,6 @@
           "indication": "This medicinal product is for diagnostic use only. Rapiscan is a selective coronary vasodilator for use as a pharmacological stress agent for radionuclide myocardial perfusion imaging (MPI) in adult patients unable to undergo adequate exercise stress.",
           "summary": "EMA status: Authorised. MA date: 2010-09-06.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rapiscan"
-        }
-      ]
-    },
-    {
-      "id": "sub-iloprost",
-      "drug_name": "Ventavis",
-      "active_substance": "iloprost",
-      "atc_code": "B01AC11",
-      "therapeutic_area": "Antithrombotic agents",
-      "latest_date": "2025-12-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Ventavis (iloprost) – Authorised",
-          "indication": "Treatment of patients with primary pulmonary hypertension, classified as New York Heart Association functional class III, to improve exercise capacity and symptoms.",
-          "summary": "EMA status: Authorised. MA date: 2003-09-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ventavis"
-        }
-      ]
-    },
-    {
-      "id": "sub-hydroxocobalamin",
-      "drug_name": "Cyanokit",
-      "active_substance": "hydroxocobalamin",
-      "atc_code": "V03AB33",
-      "therapeutic_area": "All other therapeutic products",
-      "latest_date": "2025-12-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cyanokit (hydroxocobalamin) – Authorised",
-          "indication": "Treatment of known or suspected cyanide poisoning. Cyanokit is to be administered together with appropriate decontamination and supportive measures.",
-          "summary": "EMA status: Authorised. MA date: 2007-11-23.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cyanokit"
-        }
-      ]
-    },
-    {
-      "id": "name-abena",
-      "drug_name": "Abena",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-16",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-16",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Abena Zinc Ointment 20% barriärkräm ingår i läkemedelsförmånerna",
-          "indication": "Abena Zinc Ointment 20% är en barriärkräm avsedd att användas av stomiopererade personer för att skydda huden runt stomin. TLV bedömer att förutsättningarna för subvention är uppfyllda.",
-          "summary": "Abena Zinc Ointment 20% är en barriärkräm avsedd att användas av stomiopererade personer för att skydda huden runt stomin. TLV bedömer att förutsättningarna för subvention är uppfyllda.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-16-abena-zinc-ointment-20-barriarkram-ingar-i-lakemedelsformanerna.html"
         }
       ]
     }
