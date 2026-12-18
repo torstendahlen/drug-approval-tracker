@@ -1,12 +1,200 @@
 {
-  "generated_at": "2026-12-17T22:36:26Z",
+  "generated_at": "2026-12-18T13:28:42Z",
   "counts": {
-    "total": 1016,
-    "ema": 848,
+    "total": 1015,
+    "ema": 846,
     "tlv": 145,
-    "nt_radet": 49
+    "nt_radet": 51
   },
   "drugs": [
+    {
+      "id": "sub-atezolizumab",
+      "drug_name": "Tecentriq",
+      "active_substance": "atezolizumab",
+      "atc_code": "L01XC32",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Tecentriq – Använd inte",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed825/1797591923874/Zepzelca+Tecentriq%202026-12-18.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_drug",
+          "status": "Avvakta",
+          "title": "Tecentriq – Avvakta",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        }
+      ]
+    },
+    {
+      "id": "name-sensura",
+      "drug_name": "SenSura",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio Click 2-delspåse tömbar ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
+          "summary": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-sensura-mio-click-2-delspase-tombar-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-25",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio 1- dels tömbar Convex Flip i fem olika utföranden ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-25-sensura-mio-1--dels-tombar-convex-flip-i-fem-olika-utforanden-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-20",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio 1-dels tömbar Convex Flip ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "summary": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-20-sensura-mio-1-dels-tombar-convex-flip-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura® Mio 1-dels sluten Convex Flip    ingår i högkostnadsskyddet",
+          "indication": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "summary": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-18-sensurar-mio-1-dels-sluten-convex-flip----ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-13",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura® Mio 1-dels sluten Convex Flip ingår i högkostnadsskyddet",
+          "indication": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
+          "summary": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-13-sensurar-mio-1-dels-sluten-convex-flip-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-03-02",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "SenSura Mio 2-delspåse sluten i åtta olika utföranden ingår i läkemedelsförmånerna",
+          "indication": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
+          "summary": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-03-02-sensura-mio-2-delspase-sluten-i-atta-olika-utforanden-ingar-i-lakemedelsformanerna.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-brentuximab-vedotin",
+      "drug_name": "Adcetris",
+      "active_substance": "Brentuximab vedotin",
+      "atc_code": "L01FX05",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Adcetris – Använd inte",
+          "indication": "Hodgkins lymfom",
+          "summary": "NT-rådet: Använd inte. Hodgkins lymfom",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635edb76/1797594651610/Adcetris%20HL%202026-12-18.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Adcetris (Brentuximab vedotin) – Authorised",
+          "indication": "Hodgkin lymphomaAdcetris is indicated for adult patients with previously untreated CD30+ Stage IV Hodgkin lymphoma (HL) in combination with doxorubicin, vinblastine and dacarbazine (AVD).Adcetris is indicated for adult patients with previously untreated CD30+ Stage IIB with risk factors, Stage III or Stage IV HL in combination with etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone (BrECADD).Adcetris is indicated for the treatment of adult patients with CD30+ HL at increased risk of relapse or progression following autologous stem cell transplant (ASCT).Adcetris is indicated ",
+          "summary": "EMA status: Authorised. MA date: 2012-10-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris"
+        }
+      ]
+    },
+    {
+      "id": "sub-lurbinektedin",
+      "drug_name": "Zepzelca",
+      "active_substance": "lurbinektedin",
+      "atc_code": "L01XX69",
+      "therapeutic_area": "Antineoplastic & immunomodulating",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Zepzelca – Använd inte",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed7fe/1797591258487/Zepzelca+Tecentriq%202026-12-18.pdf"
+        }
+      ]
+    },
     {
       "id": "sub-ranibizumab",
       "drug_name": "Lucentis",
@@ -4813,51 +5001,6 @@
       ]
     },
     {
-      "id": "sub-atezolizumab",
-      "drug_name": "Tecentriq",
-      "active_substance": "atezolizumab",
-      "atc_code": "L01XC32",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-12-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tecentriq (atezolizumab) – Authorised",
-          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
-          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_drug",
-          "status": "Avvakta",
-          "title": "Tecentriq – Avvakta",
-          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tecentriq (atezolizumab) – Authorised",
-          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
-          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
-        }
-      ]
-    },
-    {
       "id": "sub-nirmatrelvir-ritonavir",
       "drug_name": "Paxlovid",
       "active_substance": "nirmatrelvir;ritonavir",
@@ -6968,70 +7111,6 @@
           "indication": "Entacapone is indicated as an adjunct to standard preparations of levodopa / benserazide or levodopa / carbidopa for use in adult patients with Parkinson's disease and end-of-dose motor fluctuations, who cannot be stabilised on those combinations.",
           "summary": "EMA status: Authorised. MA date: 1998-09-22.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/comtan"
-        }
-      ]
-    },
-    {
-      "id": "name-sensura",
-      "drug_name": "SenSura",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-11-25",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-11-25",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura Mio 1- dels tömbar Convex Flip i fem olika utföranden ingår i högkostnadsskyddet",
-          "indication": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "summary": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-25-sensura-mio-1--dels-tombar-convex-flip-i-fem-olika-utforanden-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-20",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura Mio 1-dels tömbar Convex Flip ingår i högkostnadsskyddet",
-          "indication": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "summary": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-20-sensura-mio-1-dels-tombar-convex-flip-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-18",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura® Mio 1-dels sluten Convex Flip    ingår i högkostnadsskyddet",
-          "indication": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "summary": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-18-sensurar-mio-1-dels-sluten-convex-flip----ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-13",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura® Mio 1-dels sluten Convex Flip ingår i högkostnadsskyddet",
-          "indication": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
-          "summary": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-13-sensurar-mio-1-dels-sluten-convex-flip-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-03-02",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "SenSura Mio 2-delspåse sluten i åtta olika utföranden ingår i läkemedelsförmånerna",
-          "indication": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
-          "summary": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-03-02-sensura-mio-2-delspase-sluten-i-atta-olika-utforanden-ingar-i-lakemedelsformanerna.html"
         }
       ]
     },
@@ -26653,30 +26732,6 @@
       ]
     },
     {
-      "id": "sub-brentuximab-vedotin",
-      "drug_name": "Adcetris",
-      "active_substance": "Brentuximab vedotin",
-      "atc_code": "L01FX05",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-03-20",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-03-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Adcetris (Brentuximab vedotin) – Authorised",
-          "indication": "Hodgkin lymphomaAdcetris is indicated for adult patients with previously untreated CD30+ Stage IV Hodgkin lymphoma (HL) in combination with doxorubicin, vinblastine and dacarbazine (AVD).Adcetris is indicated for adult patients with previously untreated CD30+ Stage IIB with risk factors, Stage III or Stage IV HL in combination with etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone (BrECADD).Adcetris is indicated for the treatment of adult patients with CD30+ HL at increased risk of relapse or progression following autologous stem cell transplant (ASCT).Adcetris is indicated ",
-          "summary": "EMA status: Authorised. MA date: 2012-10-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris"
-        }
-      ]
-    },
-    {
       "id": "sub-tafasitamab",
       "drug_name": "Minjuvi",
       "active_substance": "tafasitamab",
@@ -30306,54 +30361,6 @@
           "indication": "Nitrofurantoin Alternova (nitrofurantoin), tabletter är ett antibiotikum som används för att behandla nedre urinvägsinfektion (akut cystit). Nitrofurantoin Alternova i styrkan 50 milligram, i en förpackning som innehåller 15 tabletter, får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "summary": "Nitrofurantoin Alternova (nitrofurantoin), tabletter är ett antibiotikum som används för att behandla nedre urinvägsinfektion (akut cystit). Nitrofurantoin Alternova i styrkan 50 milligram, i en förpackning som innehåller 15 tabletter, får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2025-12-18-nitrofurantoin-alternova-tabletter-i-styrkan-50-milligram-far-inte-ett-hogre-pris.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-split-influenza-virus-inactivated-containing-antigen-a-vietnam-1194-2004-like-strain-used",
-      "drug_name": "Adjupanrix (previously Pandemic influenza vaccine (H5N1) (split virion, inactivated, adjuvanted) GlaxoSmithKline Biologicals)",
-      "active_substance": "split influenza virus, inactivated, containing antigen: A/VietNam/1194/2004 (H5N1) like strain used (NIBRG-14)",
-      "atc_code": "J07BB02",
-      "therapeutic_area": "Vaccines",
-      "latest_date": "2025-12-17",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Adjupanrix (previously Pandemic influenza vaccine (H5N1) (split virion, inactivated, adjuvanted) GlaxoSmithKline Biologicals) (split influenza virus, inactivated, containing antigen: A/VietNam/1194/2004 (H5N1) like strain used (NIBRG-14)) – Authorised",
-          "indication": "Prophylaxis of influenza in an officially declared pandemic situation. Pandemic influenza vaccine should be used in accordance with official guidance.",
-          "summary": "EMA status: Authorised. MA date: 2009-10-10.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adjupanrix"
-        }
-      ]
-    },
-    {
-      "id": "sub-regadenoson",
-      "drug_name": "Rapiscan",
-      "active_substance": "regadenoson",
-      "atc_code": "C01EB21",
-      "therapeutic_area": "Cardiac therapy",
-      "latest_date": "2025-12-17",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rapiscan (regadenoson) – Authorised",
-          "indication": "This medicinal product is for diagnostic use only. Rapiscan is a selective coronary vasodilator for use as a pharmacological stress agent for radionuclide myocardial perfusion imaging (MPI) in adult patients unable to undergo adequate exercise stress.",
-          "summary": "EMA status: Authorised. MA date: 2010-09-06.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rapiscan"
         }
       ]
     }
