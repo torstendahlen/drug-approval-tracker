@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T22:35:28Z",
+  "generated_at": "2026-12-19T12:50:59Z",
   "counts": {
-    "total": 1015,
-    "ema": 846,
-    "tlv": 145,
+    "total": 1011,
+    "ema": 843,
+    "tlv": 144,
     "nt_radet": 51
   },
   "drugs": [
@@ -1512,6 +1512,50 @@
           "indication": "Rheumatoid arthritisKevzara in combination with methotrexate (MTX) is indicated for the treatment of moderately to severely active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease modifying anti rheumatic drugs (DMARDs). Kevzara can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate.&nbsp;Polymyalgia rheumaticaKevzara is indicated for the treatment of polymyalgia rheumatica (PMR) in adult patients who have had an inadequate response to corticosteroids or who experience a r",
           "summary": "EMA status: Authorised. MA date: 2017-06-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kevzara"
+        }
+      ]
+    },
+    {
+      "id": "name-nordicmed",
+      "drug_name": "NordicMed",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NordicMed Blodlancett ingår i högkostnadsskyddet",
+          "indication": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-nordicmed-blodlancett-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-27",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NordicMed Pennkanyl ingår i högkostnadsskyddet",
+          "indication": "NordicMed Pennkanyl är pennkanyler för engångsbruk avsedda att användas tillsammans med en injektionspenna för att tillföra kroppen läkemedel genom injektion. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "NordicMed Pennkanyl är pennkanyler för engångsbruk avsedda att användas tillsammans med en injektionspenna för att tillföra kroppen läkemedel genom injektion. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-27-nordicmed-pennkanyl-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-24",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NordicMed Blodlancett ingår i högkostnadsskyddet",
+          "indication": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-24-nordicmed-blodlancett-ingar-i-hogkostnadsskyddet.html"
         }
       ]
     },
@@ -6661,16 +6705,6 @@
           "indication": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
           "summary": "CLEO ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. CLEO ingår i läkemedelsförmånerna från och med den 12 juli 2024. Observera att det finns ett ändringsbeslut fattat 2026-03-25. Se beslut med dnr: 709/2026 . 2024-06-28",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-25-andring-av-marknadsforande-foretag.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-18",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Se beslut med dnr: 3071/2025",
-          "indication": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
-          "summary": "Medcoat ingår i läkemedelsförmånerna TLV bedömer att förutsättningarna för subvention är uppfyllda. Medcoat, ett överdrag för tabletter/kapslar, ingår i läkemedelsförmånerna från och med den 4 december 2023. Observera att det finns ett ändringsbeslut fattat 2025-12-18. Se beslut med dnr: 3071/2025 . 2023-11-20",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/andring-av-marknadsforande-foretag-produktnamn-forpackningstext/arkiv/2026-03-04-andring-av-marknadsforande-foretag.html"
         }
       ]
     },
@@ -6705,40 +6739,6 @@
           "indication": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "summary": "Inolaxol (sterkuliagummi), Vi-Siblin (vitt loppfrö) och Vi-Siblin S (vitt loppfrö) som tillhör läkemedelsgruppen bulkbildande laxermedel och används bland annat vid förstoppning i storleken 100 dospåsar får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2026-11-30-inolaxol-vi-siblin-och-vi-siblin-s-i-storleken-100-dospasar-far-inte-ett-hogre-pris.html"
-        }
-      ]
-    },
-    {
-      "id": "name-nordicmed",
-      "drug_name": "NordicMed",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-11-27",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-11-27",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "NordicMed Pennkanyl ingår i högkostnadsskyddet",
-          "indication": "NordicMed Pennkanyl är pennkanyler för engångsbruk avsedda att användas tillsammans med en injektionspenna för att tillföra kroppen läkemedel genom injektion. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "summary": "NordicMed Pennkanyl är pennkanyler för engångsbruk avsedda att användas tillsammans med en injektionspenna för att tillföra kroppen läkemedel genom injektion. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-27-nordicmed-pennkanyl-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-24",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "NordicMed Blodlancett ingår i högkostnadsskyddet",
-          "indication": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "summary": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-24-nordicmed-blodlancett-ingar-i-hogkostnadsskyddet.html"
         }
       ]
     },
@@ -17855,16 +17855,6 @@
           "indication": "Azacitidine Mylan is indicated for the treatment of adult patients who are not eligible for haematopoietic stem cell transplantation (HSCT) with:  intermediate 2 and high risk myelodysplastic syndromes (MDS) according to the International Prognostic Scoring System (IPSS), chronic myelomonocytic leukaemia (CMML) with 10 29% marrow blasts without myeloproliferative disorder, acute myeloid leukaemia (AML) with 20 30% blasts and multi lineage dysplasia, according to World Health Organisation (WHO) classification, AML with &gt; 30% marrow blasts according to the WHO classification.",
           "summary": "EMA status: Authorised. MA date: 2020-03-27.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/azacitidine-mylan"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Azacitidine Kabi (azacitidine) – Authorised",
-          "indication": "Azacitidine Kabi is indicated for the treatment of adult patients who are not eligible for haematopoietic stem cell transplantation(HSCT) with:  Intermediate-2 and high-risk myelodysplastic syndromes (MDS) according to the international prognostic scoring system (IPSS), Chronic myelomonocytic leukaemia (CMML) with 10-29% marrow blasts without myeloproliferative disorder, Acute myeloid leukaemia (AML) with 20-30% blasts and multi-lineage dysplasia, according to World Health Organization (WHO) classification, AML with &gt; 30% marrow blasts according to the WHO classification.",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/azacitidine-kabi"
         }
       ]
     },
@@ -27961,16 +27951,6 @@
           "indication": "Tandem Mobi 2ml Cartridge är en reservoar (behållare) som fylls med insulin och kopplas till en insulinpump. TLV bedömer att förutsättningarna för subvention är uppfyllda. Tandem Mobi 2ml Cartridge ingår i läkemedelsförmånerna från och med den 24 februari 2026.",
           "summary": "Tandem Mobi 2ml Cartridge är en reservoar (behållare) som fylls med insulin och kopplas till en insulinpump. TLV bedömer att förutsättningarna för subvention är uppfyllda. Tandem Mobi 2ml Cartridge ingår i läkemedelsförmånerna från och med den 24 februari 2026.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-02-10-tandem-mobi-2ml-cartridge-insulinreservoar-ingar-i-lakemedelsformanerna.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-18",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "Tandem AutoSoft 90 ingår i läkemedelsförmånerna",
-          "indication": "Tandem AutoSoft 90 är en infusionsenhet som kombinerar ett infusionshjälpmedel i form av en appliceringsenhet/inserter med ett infusionsset och är avsedd för personer med typ 1-diabetes som använder insulin.",
-          "summary": "Tandem AutoSoft 90 är en infusionsenhet som kombinerar ett infusionshjälpmedel i form av en appliceringsenhet/inserter med ett infusionsset och är avsedd för personer med typ 1-diabetes som använder insulin.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-18-tandem-autosoft-90-ingar-i-lakemedelsformanerna.html"
         }
       ]
     },
@@ -30435,102 +30415,6 @@
           "indication": "SenSura Mio 1-dels tömbar stomipåse (XXL) är ett tömbart endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
           "summary": "SenSura Mio 1-dels tömbar stomipåse (XXL) är ett tömbart endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-19-sensura-mio-1-dels-tombar-stomipase-xxl-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-rotavirus-serotype-g1-rotavirus-serotype-g2-rotavirus-serotype-g3-rotavirus-serotype-g4-rotavirus-serotype-p1",
-      "drug_name": "RotaTeq",
-      "active_substance": "rotavirus serotype G1;rotavirus serotype G2;rotavirus serotype G3;rotavirus serotype G4;rotavirus serotype P1",
-      "atc_code": "J07BH02",
-      "therapeutic_area": "Vaccines;Viral vaccines",
-      "latest_date": "2025-12-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "RotaTeq (rotavirus serotype G1;rotavirus serotype G2;rotavirus serotype G3;rotavirus serotype G4;rotavirus serotype P1) – Authorised",
-          "indication": "RotaTeq is indicated for the active immunisation of infants from the age of six weeks to 32 weeks for prevention of gastroenteritis due to rotavirus infection. RotaTeq is to be used on the basis of official recommendations.",
-          "summary": "EMA status: Authorised. MA date: 2006-06-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rotateq"
-        }
-      ]
-    },
-    {
-      "id": "sub-ganirelix",
-      "drug_name": "Orgalutran",
-      "active_substance": "ganirelix",
-      "atc_code": "H01CC01",
-      "therapeutic_area": "Pituitary and hypothalamic hormones and analogues",
-      "latest_date": "2025-12-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Orgalutran (ganirelix) – Authorised",
-          "indication": "The prevention of premature luteinising-hormone surges in women undergoing controlled ovarian hyperstimulation for assisted reproduction techniques. In clinical studies, Orgalutran was used with recombinant human follicle-stimulating hormone or corifollitropin alfa, the sustained follicle stimulant.",
-          "summary": "EMA status: Authorised. MA date: 2000-05-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/orgalutran"
-        }
-      ]
-    },
-    {
-      "id": "sub-canagliflozin",
-      "drug_name": "Invokana",
-      "active_substance": "canagliflozin",
-      "atc_code": "A10BK02",
-      "therapeutic_area": "Drugs used in diabetes",
-      "latest_date": "2025-12-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Invokana (canagliflozin) – Authorised",
-          "indication": "Invokana is indicated for the treatment of adults and children aged 10 years and older with insufficiently controlled type 2 diabetes mellitus as an adjunct to diet and exercise:&nbsp;  as monotherapy when metformin is considered inappropriate due to intolerance or contraindications in addition to other medicinal products for the treatment of diabetes.  For study results with respect to combination of therapies, effects on glycaemic control, cardiovascular and renal events, and the populations studied, see sections 4.4, 4.5 and 5.1.",
-          "summary": "EMA status: Authorised. MA date: 2013-11-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/invokana"
-        }
-      ]
-    },
-    {
-      "id": "name-nitrofurantoin",
-      "drug_name": "Nitrofurantoin",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-18",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-18",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Nitrofurantoin Alternova, tabletter i styrkan 50 milligram får inte ett högre pris",
-          "indication": "Nitrofurantoin Alternova (nitrofurantoin), tabletter är ett antibiotikum som används för att behandla nedre urinvägsinfektion (akut cystit). Nitrofurantoin Alternova i styrkan 50 milligram, i en förpackning som innehåller 15 tabletter, får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
-          "summary": "Nitrofurantoin Alternova (nitrofurantoin), tabletter är ett antibiotikum som används för att behandla nedre urinvägsinfektion (akut cystit). Nitrofurantoin Alternova i styrkan 50 milligram, i en förpackning som innehåller 15 tabletter, får inte ett högre pris. Villkoren för prishöjning är inte uppfyllda.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-avslag/arkiv/2025-12-18-nitrofurantoin-alternova-tabletter-i-styrkan-50-milligram-far-inte-ett-hogre-pris.html"
         }
       ]
     }
