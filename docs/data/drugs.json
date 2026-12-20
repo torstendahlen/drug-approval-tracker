@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T21:47:01Z",
+  "generated_at": "2026-12-20T12:56:12Z",
   "counts": {
-    "total": 1011,
-    "ema": 843,
-    "tlv": 144,
+    "total": 1004,
+    "ema": 837,
+    "tlv": 143,
     "nt_radet": 51
   },
   "drugs": [
@@ -2430,16 +2430,6 @@
           "indication": "Zavesca is indicated for the oral treatment of adult patients with mild to moderate type-1 Gaucher disease. Zavesca may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Zavesca is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type-C disease.",
           "summary": "EMA status: Authorised. MA date: 2002-11-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zavesca"
-        },
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yargesa (miglustat) – Authorised",
-          "indication": "Yargesa is indicated for the oral treatment of adult patients with mild to moderate type 1 Gaucher disease. Yargesa may be used only in the treatment of patients for whom enzyme replacement therapy is unsuitable. Yargesa is indicated for the treatment of progressive neurological manifestations in adult patients and paediatric patients with Niemann-Pick type C disease.",
-          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yargesa"
         }
       ]
     },
@@ -10376,16 +10366,6 @@
           "indication": "Blincyto is indicated as monotherapy for the treatment of adults with CD19 positive relapsed or refractory B‑cell precursor acute lymphoblastic leukaemia (ALL). Patients with Philadelphia chromosome-positive B-cell precursor ALL should have failed treatment with at least 2 tyrosine kinase inhibitors (TKIs) and have no alternative treatment options. Blincyto is indicated as monotherapy for the treatment of adults with Philadelphia chromosome-negative CD19 positive B-cell precursor ALL in first or second complete remission with minimal residual disease (MRD) greater than or equal to 0.1%. Blincy",
           "summary": "EMA status: Authorised. MA date: 2015-11-23.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blincyto"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2025-12-19",
-          "update_type": "new_drug",
-          "status": "Bör användas",
-          "title": "Blincyto – Bör användas",
-          "indication": "akut lymfatisk leukemi hos vuxna, konsolideringsbehandling",
-          "summary": "NT-rådet: Bör användas. akut lymfatisk leukemi hos vuxna, konsolideringsbehandling",
-          "url": "https://samverkanlakemedel.se/download/18.17a7d84219b31ce44d8323d/1766123479177/Blincyto%20konsolidering%20ALL%202025-12-19.pdf"
         }
       ]
     },
@@ -30237,184 +30217,6 @@
           "indication": "Fruzaqla (frukintinib) är avsett för att behandla patienter med cancer i tjocktarmen eller i ändtarmen som har spridit sig till andra delar av kroppen och som redan har fått annan etablerad behandling. Fruzaqla ingår i högkostnadsskyddet från och med 1 januari 2026.",
           "summary": "Fruzaqla (frukintinib) är avsett för att behandla patienter med cancer i tjocktarmen eller i ändtarmen som har spridit sig till andra delar av kroppen och som redan har fått annan etablerad behandling. Fruzaqla ingår i högkostnadsskyddet från och med 1 januari 2026.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2025-12-22-fruzaqla-ingar-i-hogkostnadsskyddet.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-nilotinib",
-      "drug_name": "Tasigna",
-      "active_substance": "nilotinib",
-      "atc_code": "L01EA03",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tasigna (nilotinib) – Authorised",
-          "indication": "Tasigna is indicated for the treatment of:  adult and paediatric patients with newly diagnosed Philadelphia chromosome positive chronic myelogenous leukaemia (CML) in the chronic phase, paediatric patients with Philadelphia chromosome positive CML in chronic phase with resistance or intolerance to prior therapy including imatinib.  Tasigna is indicated for the treatment of:  adult and paediatric patients with newly diagnosed Philadelphia chromosome positive chronic myelogenous leukaemia (CML) in the chronic phase, adult patients with chronic phase and accelerated phase Philadelphia chromosome ",
-          "summary": "EMA status: Authorised. MA date: 2007-11-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tasigna"
-        }
-      ]
-    },
-    {
-      "id": "sub-iptacopan-hydrochloride-monohydrate",
-      "drug_name": "Fabhalta",
-      "active_substance": "iptacopan hydrochloride monohydrate",
-      "atc_code": "L04A",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fabhalta (iptacopan hydrochloride monohydrate) – Authorised",
-          "indication": "Paroxysmal nocturnal haemoglobinuria Fabhalta is indicated as monotherapy in the treatment of adult patients with paroxysmal nocturnal haemoglobinuria (PNH) who have haemolytic anaemia. Complement 3 glomerulopathy Fabhalta is indicated for the treatment of adult patients with complement 3 glomerulopathy (C3G) in combination with a renin-angiotensin system (RAS) inhibitor, or in patients who are RAS-inhibitor intolerant, or for whom a RAS inhibitor is contraindicated (see section 5.1).",
-          "summary": "EMA status: Authorised. MA date: 2024-05-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fabhalta"
-        }
-      ]
-    },
-    {
-      "id": "sub-diflunisal",
-      "drug_name": "Attrogy",
-      "active_substance": "diflunisal",
-      "atc_code": "N02BA11",
-      "therapeutic_area": "Other analgesics and antipyretics;Salicylic acid and derivatives",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Attrogy (diflunisal) – Authorised",
-          "indication": "Attrogy is indicated for the treatment of hereditary transthyretin-mediated amyloidosis (ATTRv) in adult patients with stage 1 or stage 2 polyneuropathy.",
-          "summary": "EMA status: Authorised. MA date: 2025-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/attrogy"
-        }
-      ]
-    },
-    {
-      "id": "sub-agalsidase-alfa",
-      "drug_name": "Replagal",
-      "active_substance": "agalsidase alfa",
-      "atc_code": "A16AB03",
-      "therapeutic_area": "Other alimentary tract and metabolism products",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Replagal (agalsidase alfa) – Authorised",
-          "indication": "Replagal is indicated for long-term enzyme-replacement therapy in patients with a confirmed diagnosis of Fabry disease (?-galactosidase-A deficiency).",
-          "summary": "EMA status: Authorised. MA date: 2001-08-03.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/replagal"
-        }
-      ]
-    },
-    {
-      "id": "sub-basiliximab",
-      "drug_name": "Simulect",
-      "active_substance": "basiliximab",
-      "atc_code": "L04AC02",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Simulect (basiliximab) – Authorised",
-          "indication": "Simulect is indicated for the prophylaxis of acute organ rejection in de-novo allogeneic renal transplantation in adult and paediatric patients (1-17 years). It is to be used concomitantly with ciclosporin for microemulsion- and corticosteroid-based immunosuppression, in patients with panel reactive antibodies less than 80%, or in a triple maintenance immunosuppressive regimen containing ciclosporin for microemulsion, corticosteroids and either azathioprine or mycophenolate mofetil.",
-          "summary": "EMA status: Authorised. MA date: 1998-10-09.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/simulect"
-        }
-      ]
-    },
-    {
-      "id": "sub-methylthioninium-chloride",
-      "drug_name": "Methylthioninium chloride Proveblue",
-      "active_substance": "methylthioninium chloride",
-      "atc_code": "V03AB17",
-      "therapeutic_area": "All other therapeutic products",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2025-12-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Methylthioninium chloride Proveblue (methylthioninium chloride) – Authorised",
-          "indication": "Acute symptomatic treatment of medicinal and chemical products- induced methaemoglobinaemia. Methylthioninium chloride Proveblue is indicated in adults, children and adolescents (aged 0 to 17 years old).",
-          "summary": "EMA status: Authorised. MA date: 2011-05-06.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/methylthioninium-chloride-proveblue"
-        }
-      ]
-    },
-    {
-      "id": "sub-xxl",
-      "drug_name": "SenSura Mio 1-dels sluten stomipåse",
-      "active_substance": "XXL",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-19",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-19",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "SenSura Mio 1-dels sluten stomipåse (XXL), ingår i läkemedelsförmånerna",
-          "indication": "SenSura Mio 1-dels sluten stomipåse (XXL) är ett slutet endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
-          "summary": "SenSura Mio 1-dels sluten stomipåse (XXL) är ett slutet endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-19-sensura-mio-1-dels-sluten-stomipase-xxl-ingar-i-lakemedelsformanerna.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2025-12-19",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "SenSura Mio 1-dels tömbar stomipåse (XXL), ingår i läkemedelsförmånerna",
-          "indication": "SenSura Mio 1-dels tömbar stomipåse (XXL) är ett tömbart endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
-          "summary": "SenSura Mio 1-dels tömbar stomipåse (XXL) är ett tömbart endelsbandage med plan hudskyddsplatta och uppklippbart hål. Hålet i hudskyddsplattan kan klippas upp till en diameter på 100 millimeter vilket gör att det passar för personer med stor stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2025-12-19-sensura-mio-1-dels-tombar-stomipase-xxl-ingar-i-lakemedelsformanerna.html"
         }
       ]
     }
