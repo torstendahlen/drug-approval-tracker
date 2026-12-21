@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-20T21:59:05Z",
+  "generated_at": "2026-12-21T16:23:02Z",
   "counts": {
-    "total": 1004,
+    "total": 1006,
     "ema": 837,
-    "tlv": 143,
+    "tlv": 145,
     "nt_radet": 51
   },
   "drugs": [
+    {
+      "id": "name-orserdu",
+      "drug_name": "Orserdu",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-21",
+          "update_type": "other",
+          "status": "Avslag / Ej subvention",
+          "title": "Orserdu ingår inte i högkostnadsskyddet",
+          "indication": "Orserdu (elacestrant) för behandling av vuxna patienter med spridd bröstcancer som fått sjukdomen tillbaka efter en omgång behandling, ingår inte i högkostnadsskyddet. Orserdu är en typ av hormonell (endokrin) behandling och verkar genom att binda till och förstöra den muterade östrogenreceptorn och bekämpar på så sätt cancern. Beslutet fattades den 17 december 2026.",
+          "summary": "Orserdu (elacestrant) för behandling av vuxna patienter med spridd bröstcancer som fått sjukdomen tillbaka efter en omgång behandling, ingår inte i högkostnadsskyddet. Orserdu är en typ av hormonell (endokrin) behandling och verkar genom att binda till och förstöra den muterade östrogenreceptorn och bekämpar på så sätt cancern. Beslutet fattades den 17 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/avslag-och-uteslutningar/arkiv/2026-12-21-orserdu-ingar-inte-i-hogkostnadsskyddet.html"
+        }
+      ]
+    },
+    {
+      "id": "name-koselugo",
+      "drug_name": "Koselugo",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-21",
+          "update_type": "other",
+          "status": "Begränsad subvention",
+          "title": "Koselugo ingår i högkostnadsskyddet med begränsning",
+          "indication": "Koselugo (selumetinib), som behandlar plexiforma neurofibrom hos barn och vuxna med neurofibromatos typ 1, ett tumörsyndrom som påverkar framför allt huden, nervsystemet och skelettet, ingår i högkostnadsskyddet med begränsning. Begränsningen gäller patienter som tidigare har behandlats med läkemedel som innehåller den aktiva substansen trametinib där sjukdomen bedöms vara särskilt allvarlig samt ha en mycket stor påverkan på livskvaliteten. Besl",
+          "summary": "Koselugo (selumetinib), som behandlar plexiforma neurofibrom hos barn och vuxna med neurofibromatos typ 1, ett tumörsyndrom som påverkar framför allt huden, nervsystemet och skelettet, ingår i högkostnadsskyddet med begränsning. Begränsningen gäller patienter som tidigare har behandlats med läkemedel som innehåller den aktiva substansen trametinib där sjukdomen bedöms vara särskilt allvarlig samt ha en mycket stor påverkan på livskvaliteten. Besl",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2026-12-21-koselugo-ingar-i-hogkostnadsskyddet-med-begransning.html"
+        }
+      ]
+    },
     {
       "id": "sub-atezolizumab",
       "drug_name": "Tecentriq",
@@ -1536,6 +1584,16 @@
           "indication": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
           "summary": "NordicMed Blodlancett är sterila lansetter avsedda för engångsbruk tillsammans med en blodprovstagare. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
           "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-nordicmed-blodlancett-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-12-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "NordicMed Safety Blodlancett ingår i högkostnadsskyddet",
+          "indication": "NordicMed Blodlancett är sterila lansetter för engångsbruk. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "NordicMed Blodlancett är sterila lansetter för engångsbruk. Lansetter används för att göra ett ytligt stick i huden, oftast i fingret, för att samla in en liten droppe blod. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-nordicmed-safety-blodlancett-ingar-i-hogkostnadsskyddet.html"
         },
         {
           "source": "TLV",
