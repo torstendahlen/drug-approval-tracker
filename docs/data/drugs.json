@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:23:02Z",
+  "generated_at": "2026-12-22T01:04:03Z",
   "counts": {
     "total": 1006,
     "ema": 837,
@@ -56,205 +56,27 @@
       ]
     },
     {
-      "id": "sub-atezolizumab",
-      "drug_name": "Tecentriq",
-      "active_substance": "atezolizumab",
-      "atc_code": "L01XC32",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2026-12-18",
-          "update_type": "new_drug",
-          "status": "Använd inte",
-          "title": "Tecentriq – Använd inte",
-          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed825/1797591923874/Zepzelca+Tecentriq%202026-12-18.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tecentriq (atezolizumab) – Authorised",
-          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
-          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_drug",
-          "status": "Avvakta",
-          "title": "Tecentriq – Avvakta",
-          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-07-21",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tecentriq (atezolizumab) – Authorised",
-          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
-          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
-        }
-      ]
-    },
-    {
-      "id": "name-sensura",
-      "drug_name": "SenSura",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2026-12-18",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura Mio Click 2-delspåse tömbar ingår i högkostnadsskyddet",
-          "indication": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
-          "summary": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-sensura-mio-click-2-delspase-tombar-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-25",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura Mio 1- dels tömbar Convex Flip i fem olika utföranden ingår i högkostnadsskyddet",
-          "indication": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "summary": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-25-sensura-mio-1--dels-tombar-convex-flip-i-fem-olika-utforanden-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-20",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura Mio 1-dels tömbar Convex Flip ingår i högkostnadsskyddet",
-          "indication": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "summary": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-20-sensura-mio-1-dels-tombar-convex-flip-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-18",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura® Mio 1-dels sluten Convex Flip    ingår i högkostnadsskyddet",
-          "indication": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "summary": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-18-sensurar-mio-1-dels-sluten-convex-flip----ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-11-13",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "SenSura® Mio 1-dels sluten Convex Flip ingår i högkostnadsskyddet",
-          "indication": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
-          "summary": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-13-sensurar-mio-1-dels-sluten-convex-flip-ingar-i-hogkostnadsskyddet.html"
-        },
-        {
-          "source": "TLV",
-          "date": "2026-03-02",
-          "update_type": "new_drug",
-          "status": "Ingår i förmånen",
-          "title": "SenSura Mio 2-delspåse sluten i åtta olika utföranden ingår i läkemedelsförmånerna",
-          "indication": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
-          "summary": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
-          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-03-02-sensura-mio-2-delspase-sluten-i-atta-olika-utforanden-ingar-i-lakemedelsformanerna.html"
-        }
-      ]
-    },
-    {
-      "id": "sub-brentuximab-vedotin",
-      "drug_name": "Adcetris",
-      "active_substance": "Brentuximab vedotin",
-      "atc_code": "L01FX05",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2026-12-18",
-          "update_type": "new_drug",
-          "status": "Använd inte",
-          "title": "Adcetris – Använd inte",
-          "indication": "Hodgkins lymfom",
-          "summary": "NT-rådet: Använd inte. Hodgkins lymfom",
-          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635edb76/1797594651610/Adcetris%20HL%202026-12-18.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-03-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Adcetris (Brentuximab vedotin) – Authorised",
-          "indication": "Hodgkin lymphomaAdcetris is indicated for adult patients with previously untreated CD30+ Stage IV Hodgkin lymphoma (HL) in combination with doxorubicin, vinblastine and dacarbazine (AVD).Adcetris is indicated for adult patients with previously untreated CD30+ Stage IIB with risk factors, Stage III or Stage IV HL in combination with etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone (BrECADD).Adcetris is indicated for the treatment of adult patients with CD30+ HL at increased risk of relapse or progression following autologous stem cell transplant (ASCT).Adcetris is indicated ",
-          "summary": "EMA status: Authorised. MA date: 2012-10-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris"
-        }
-      ]
-    },
-    {
-      "id": "sub-lurbinektedin",
-      "drug_name": "Zepzelca",
-      "active_substance": "lurbinektedin",
-      "atc_code": "L01XX69",
-      "therapeutic_area": "Antineoplastic & immunomodulating",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2026-12-18",
-          "update_type": "new_drug",
-          "status": "Använd inte",
-          "title": "Zepzelca – Använd inte",
-          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
-          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed7fe/1797591258487/Zepzelca+Tecentriq%202026-12-18.pdf"
-        }
-      ]
-    },
-    {
       "id": "sub-denosumab",
       "drug_name": "Bildyos",
       "active_substance": "denosumab",
       "atc_code": "M05BX04",
       "therapeutic_area": "Drugs for treatment of bone diseases",
-      "latest_date": "2026-12-18",
+      "latest_date": "2026-12-21",
       "latest_update_type": "new_indication",
       "sources_present": [
         "EMA"
       ],
       "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stoboclo (denosumab) – Authorised",
+          "indication": "Treatment of osteoporosis in postmenopausal women and in men at increased risk of fractures. In postmenopausal women denosumab significantly reduces the risk of vertebral, non-vertebral and hip fractures.Treatment of bone loss associated with hormone ablation in men with prostate cancer at increased risk of fractures. In men with prostate cancer receiving hormone ablation, denosumab significantly reduces the risk of vertebral fractures.Treatment of bone loss associated with long-term systemic glucocorticoid therapy in adult patients at increased risk of fracture.",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stoboclo"
+        },
         {
           "source": "EMA",
           "date": "2026-12-18",
@@ -658,6 +480,700 @@
       ]
     },
     {
+      "id": "sub-ustekinumab",
+      "drug_name": "Yesintek",
+      "active_substance": "ustekinumab",
+      "atc_code": "L04AC05",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fymskina (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp; Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.&nbsp; Paediatric Crohn's Disease&nbsp; Fymskina is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy. Ulcerative colitis&nbsp; Fymskina is indicated for t",
+          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stelara (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
+          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imuldosa (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.  Paediatric Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic th",
+          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp;  Paediatric plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or photothera",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yesintek (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-26",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Yesintek (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
+          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-19",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usrenty (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usr",
+          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usrenty"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Fymskina (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp; Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.&nbsp; Paediatric Crohn's Disease&nbsp; Fymskina is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy. Ulcerative colitis&nbsp; Fymskina is indicated for t",
+          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-09",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Wezenla (ustekinumab) – Authorised",
+          "indication": "Crohn’s diseaseWezenla is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Pediatric Crohn's diseaseWezenla is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.Plaque psoriasisWeze",
+          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wezenla"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Otulfi (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, and who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA)Otul",
+          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/otulfi"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-27",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Pyzchiva (ustekinumab) – Authorised",
+          "indication": "Crohn’s DiseasePyzchiva is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.Plaque psoriasisPyzchiva is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A) (s",
+          "summary": "EMA status: Authorised. MA date: 2024-04-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pyzchiva"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Imuldosa (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Paediatric Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy",
+          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Stelara (ustekinumab) – Authorised",
+          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
+          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Steqeyma (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
+          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-06",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usymro (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usym",
+          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usymro"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Uzpruvo (ustekinumab) – Authorised",
+          "indication": "Plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).Paediatric plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.Psoriatic arthritis (PsA)Uzpruvo,",
+          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/uzpruvo"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-11",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Usgena (ustekinumab) – Authorised",
+          "indication": "Crohn’s Disease  Usgena is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Ulcerative colitis  Usgena is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.  Plaque psoriasis  Usgena is indicated for the treatment of moderate to severe plaque ps",
+          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usgena"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-06-25",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Stelara (ustekinumab) – Positive",
+          "indication": "Psoriasis;Arthritis, Psoriatic;Crohn Disease;Colitis, Ulcerative",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
+        }
+      ]
+    },
+    {
+      "id": "sub-sars-cov-2-virus-recombinant-spike-protein-receptor-binding-domain-fusion-dimer-produced-by-recombinant-dna-technology-using-a-plasmid-expression-vector-in-a-cho-cell-line",
+      "drug_name": "Bimervax",
+      "active_substance": "SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line",
+      "atc_code": "J07BN",
+      "therapeutic_area": "Vaccines",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bimervax (SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line) – Authorised",
+          "indication": "Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations. Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations. Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individ",
+          "summary": "EMA status: Authorised. MA date: 2023-03-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-18",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bimervax (SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line) – Authorised",
+          "indication": "Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations. Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations. Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individ",
+          "summary": "EMA status: Authorised. MA date: 2023-03-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-03",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Bimervax (SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line) – Authorised",
+          "indication": "Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations. Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations. Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individ",
+          "summary": "EMA status: Authorised. MA date: 2023-03-30.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax"
+        }
+      ]
+    },
+    {
+      "id": "sub-secukinumab",
+      "drug_name": "Cosentyx",
+      "active_substance": "secukinumab",
+      "atc_code": "L04AC10",
+      "therapeutic_area": "Arthritis, Psoriatic;Psoriasis;Spondylitis, Ankylosing",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cosentyx (secukinumab) – Authorised",
+          "indication": "Adult plaque psoriasis Cosentyx is indicated for the treatment of moderate to severe plaque psoriasis in adults who are candidates for systemic therapy. Paediatric plaque psoriasis Cosentyx is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescents from the age of 6 years who are candidates for systemic therapy. Adult hidradenitis suppurativa (HS) Cosentyx is indicated for the treatment of active moderate to severe hidradenitis suppurativa (acne inversa) in adults with an inadequate response to conventional systemic HS therapy. Adolescent hidradenitis sup",
+          "summary": "EMA status: Authorised. MA date: 2015-01-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-12",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Cosentyx (secukinumab) – Positive",
+          "indication": "Arthritis, Psoriatic;Psoriasis;Spondylitis, Ankylosing",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/cosentyx"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-05",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Cosentyx (secukinumab) – Authorised",
+          "indication": "Plaque psoriasis Cosentyx is indicated for the treatment of moderate to severe plaque psoriasis in adults and children from the age of 6 years old who are candidates for systemic therapy. Hidradenitis suppurativa (HS) Cosentyx is indicated for the treatment of active moderate to severe hidradenitis suppurativa (acne inversa) in adults with an inadequate response to conventional systemic HS therapy. Psoriatic arthritis Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients when the response to previous disease mo",
+          "summary": "EMA status: Authorised. MA date: 2015-01-14.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx"
+        }
+      ]
+    },
+    {
+      "id": "sub-thiotepa",
+      "drug_name": "Thiotepa Riemser",
+      "active_substance": "thiotepa",
+      "atc_code": "L01AC01",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tepadina (thiotepa) – Authorised",
+          "indication": "TEPADINA is indicated, in combination with other chemotherapy medicinal products:- with or without total body irradiation (TBI), as conditioning treatment prior to allogeneic or autologous haematopoietic progenitor cell transplantation (HPCT) in haematological diseases in adult and paediatric patients;- when high dose chemotherapy with HPCT support is appropriate for the treatment of solid tumours in adult and paediatric patients.",
+          "summary": "EMA status: Authorised. MA date: 2010-03-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-07",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Thiotepa Riemser (thiotepa) – Authorised",
+          "indication": "Thiotepa Riemser is indicated, in combination with other chemotherapy medicinal products:  with or without total body irradiation (TBI), as conditioning treatment prior to allogeneic or autologous haematopoietic progenitor cell transplantation (HPCT) in haematological diseases in adult and paediatric patients; when high dose chemotherapy with HPCT support is appropriate for the treatment of solid tumours in adult and paediatric patients.  Thiotepa Riemser is indicated, in combination with other chemotherapy medicinal products:  with or without total body irradiation (TBI), as conditioning trea",
+          "summary": "EMA status: Authorised. MA date: 2021-03-26.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/thiotepa-riemser"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-02-24",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tepadina (thiotepa) – Authorised",
+          "indication": "TEPADINA is indicated, in combination with other chemotherapy medicinal products:- with or without total body irradiation (TBI), as conditioning treatment prior to allogeneic or autologous haematopoietic progenitor cell transplantation (HPCT) in haematological diseases in adult and paediatric patients;- when high dose chemotherapy with HPCT support is appropriate for the treatment of solid tumours in adult and paediatric patients.",
+          "summary": "EMA status: Authorised. MA date: 2010-03-15.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina"
+        }
+      ]
+    },
+    {
+      "id": "sub-radamts13",
+      "drug_name": "Adzynma",
+      "active_substance": "rADAMTS13",
+      "atc_code": "B01AD13",
+      "therapeutic_area": "Antithrombotic agents;Enzymes",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Adzynma (rADAMTS13) – Authorised",
+          "indication": "Treatment of congenital thrombotic thrombocytopenic purpura (cTTP) due to ADAMTS13 deficiency",
+          "summary": "EMA status: Authorised. MA date: 2024-08-01.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-10-02",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Adzynma (rADAMTS13) – Authorised",
+          "indication": "Treatment of congenital thrombotic thrombocytopenic purpura (cTTP) due to ADAMTS13 deficiency",
+          "summary": "EMA status: Authorised. MA date: 2024-08-01.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma"
+        }
+      ]
+    },
+    {
+      "id": "sub-tofacitinib",
+      "drug_name": "Xeljanz",
+      "active_substance": "tofacitinib",
+      "atc_code": "L04AF01",
+      "therapeutic_area": "Immunosuppressants",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xeljanz (tofacitinib) – Authorised",
+          "indication": "Rheumatoid arthritisTofacitinib in combination with methotrexate (MTX) is indicated for the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying antirheumatic drugs (DMARDs) (see section 5.1). Tofacitinib can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate (see sections 4.4 and 4.5). Psoriatic arthritisTofacitinib in combination with MTX is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who ",
+          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-10",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Xeljanz (tofacitinib) – Authorised",
+          "indication": "Rheumatoid arthritisTofacitinib in combination with methotrexate (MTX) is indicated for the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying antirheumatic drugs (DMARDs) (see section 5.1). Tofacitinib can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate (see sections 4.4 and 4.5). Psoriatic arthritisTofacitinib in combination with MTX is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who ",
+          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz"
+        }
+      ]
+    },
+    {
+      "id": "sub-darunavir-cobicistat",
+      "drug_name": "Rezolsta",
+      "active_substance": "darunavir;cobicistat",
+      "atc_code": "J05AR14",
+      "therapeutic_area": "Antivirals for systemic use;Antivirals for treatment of HIV infections, combinations",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rezolsta (darunavir;cobicistat) – Authorised",
+          "indication": "Rezolsta is indicated, in combination with other antiretroviral medicinal products, for the treatment of human immunodeficiency virus 1 (HIV 1) infection in adults and paediatric patients (aged 6 years and older, weighing at least 25 kg).&nbsp; Genotypic testing should guide the use of Rezolsta.",
+          "summary": "EMA status: Authorised. MA date: 2014-11-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezolsta"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Rezolsta (darunavir;cobicistat) – Authorised",
+          "indication": "Rezolsta is indicated, in combination with other antiretroviral medicinal products, for the treatment of human immunodeficiency virus 1 (HIV 1) infection in adults and paediatric patients (aged 6 years and older, weighing at least 25 kg).&nbsp; Genotypic testing should guide the use of Rezolsta.",
+          "summary": "EMA status: Authorised. MA date: 2014-11-19.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezolsta"
+        }
+      ]
+    },
+    {
+      "id": "sub-edotreotide",
+      "drug_name": "SomaKit TOC",
+      "active_substance": "edotreotide",
+      "atc_code": "V09IX",
+      "therapeutic_area": "Diagnostic radiopharmaceuticals",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "SomaKit TOC (edotreotide) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only. After radiolabelling with gallium (68Ga) chloride solution, the solution of gallium (68Ga) edotreotide obtained is indicated for Positron Emission Tomography (PET) imaging of somatostatin receptor overexpression in adult patients with confirmed or suspected well-differentiated gastro-enteropancreatic neuroendocrine tumours (GEP-NET) for localizing primary tumours and their metastases.",
+          "summary": "EMA status: Authorised. MA date: 2016-12-08.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-08-28",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "SomaKit TOC (edotreotide) – Authorised",
+          "indication": "This medicinal product is for diagnostic use only. After radiolabelling with gallium (68Ga) chloride solution, the solution of gallium (68Ga) edotreotide obtained is indicated for Positron Emission Tomography (PET) imaging of somatostatin receptor overexpression in adult patients with confirmed or suspected well-differentiated gastro-enteropancreatic neuroendocrine tumours (GEP-NET) for localizing primary tumours and their metastases.",
+          "summary": "EMA status: Authorised. MA date: 2016-12-08.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc"
+        }
+      ]
+    },
+    {
+      "id": "sub-daridorexant-hydrochloride",
+      "drug_name": "Quviviq",
+      "active_substance": "daridorexant hydrochloride",
+      "atc_code": "N05CJ03",
+      "therapeutic_area": "Psycholeptics",
+      "latest_date": "2026-12-21",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA"
+      ],
+      "events": [
+        {
+          "source": "EMA",
+          "date": "2026-12-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Quviviq (daridorexant hydrochloride) – Authorised",
+          "indication": "Quviviq is indicated for the treatment of adult patients with insomnia characterised by symptoms present for at least 3 months and considerable impact on daytime functioning.",
+          "summary": "EMA status: Authorised. MA date: 2022-04-29.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quviviq"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-12",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Quviviq (daridorexant hydrochloride) – Authorised",
+          "indication": "Quviviq is indicated for the treatment of adult patients with insomnia characterised by symptoms present for at least 3 months and considerable impact on daytime functioning.",
+          "summary": "EMA status: Authorised. MA date: 2022-04-29.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quviviq"
+        }
+      ]
+    },
+    {
+      "id": "sub-atezolizumab",
+      "drug_name": "Tecentriq",
+      "active_substance": "atezolizumab",
+      "atc_code": "L01XC32",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Tecentriq – Använd inte",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed825/1797591923874/Zepzelca+Tecentriq%202026-12-18.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-08",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_drug",
+          "status": "Avvakta",
+          "title": "Tecentriq – Avvakta",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Avvakta. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d9/1787834174327/Avvakta%20Zepzelca%20vid%20sm%C3%A5cellig%20lungcnacer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-07-21",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Tecentriq (atezolizumab) – Authorised",
+          "indication": "Urothelial carcinoma&nbsp;Tecentriq as monotherapy is indicated for the treatment of adult patients with locally advanced or metastatic urothelial carcinoma (UC):  after prior platinum containing chemotherapy, or who are considered cisplatin ineligible, and whose tumours have a PD-L1 expression ≥ 5% (see section 5.1).  Early-stage non-small cell lung cancer (NSCLC)&nbsp;Tecentriq as monotherapy is indicated as adjuvant treatment following complete resection and platinum-based chemotherapy for adult patients with NSCLC with a high risk of recurrence whose tumours have PD-L1 expression on ≥ 50% ",
+          "summary": "EMA status: Authorised. MA date: 2017-09-20.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq"
+        }
+      ]
+    },
+    {
+      "id": "name-sensura",
+      "drug_name": "SenSura",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio Click 2-delspåse tömbar ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
+          "summary": "SenSura Mio Click 2-delspåse tömbar är en stomipåse med låsring och del av ett tvådelsförband i ett stomisystem. Ansökt produkt är avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 januari 2027.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-18-sensura-mio-click-2-delspase-tombar-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-25",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio 1- dels tömbar Convex Flip i fem olika utföranden ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "summary": "SenSura Mio 1- dels tömbar Convex Flip är uppklippbara och tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 7 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-25-sensura-mio-1--dels-tombar-convex-flip-i-fem-olika-utforanden-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-20",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura Mio 1-dels tömbar Convex Flip ingår i högkostnadsskyddet",
+          "indication": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "summary": "SenSura Mio 1-dels tömbar Convex Flip är tömbara endelsbandage med en konvex hudskyddsplatta avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-20-sensura-mio-1-dels-tombar-convex-flip-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-18",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura® Mio 1-dels sluten Convex Flip    ingår i högkostnadsskyddet",
+          "indication": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "summary": "SenSura® Mio 1-dels sluten Convex Flip är slutna endelsbandage med konvex hudskyddsplatta och förstansat hål avsedd för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 1 december 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-18-sensurar-mio-1-dels-sluten-convex-flip----ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-11-13",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "SenSura® Mio 1-dels sluten Convex Flip ingår i högkostnadsskyddet",
+          "indication": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
+          "summary": "SenSura® Mio 1-dels sluten Convex Flip är endelsbandage med konvex hudskyddsplattan avsedda för personer med stomi. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 24 november 2026.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-11-13-sensurar-mio-1-dels-sluten-convex-flip-ingar-i-hogkostnadsskyddet.html"
+        },
+        {
+          "source": "TLV",
+          "date": "2026-03-02",
+          "update_type": "new_drug",
+          "status": "Ingår i förmånen",
+          "title": "SenSura Mio 2-delspåse sluten i åtta olika utföranden ingår i läkemedelsförmånerna",
+          "indication": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
+          "summary": "SenSura Mio 2-delspåse sluten är ett slutet tvådelsbandage med kopplingsring. Stomibandaget består av en sluten stomipåse och en hudskyddsplatta som kopplas ihop med en kopplingsring.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-03-02-sensura-mio-2-delspase-sluten-i-atta-olika-utforanden-ingar-i-lakemedelsformanerna.html"
+        }
+      ]
+    },
+    {
+      "id": "sub-brentuximab-vedotin",
+      "drug_name": "Adcetris",
+      "active_substance": "Brentuximab vedotin",
+      "atc_code": "L01FX05",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Adcetris – Använd inte",
+          "indication": "Hodgkins lymfom",
+          "summary": "NT-rådet: Använd inte. Hodgkins lymfom",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635edb76/1797594651610/Adcetris%20HL%202026-12-18.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-03-20",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Adcetris (Brentuximab vedotin) – Authorised",
+          "indication": "Hodgkin lymphomaAdcetris is indicated for adult patients with previously untreated CD30+ Stage IV Hodgkin lymphoma (HL) in combination with doxorubicin, vinblastine and dacarbazine (AVD).Adcetris is indicated for adult patients with previously untreated CD30+ Stage IIB with risk factors, Stage III or Stage IV HL in combination with etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone (BrECADD).Adcetris is indicated for the treatment of adult patients with CD30+ HL at increased risk of relapse or progression following autologous stem cell transplant (ASCT).Adcetris is indicated ",
+          "summary": "EMA status: Authorised. MA date: 2012-10-25.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcetris"
+        }
+      ]
+    },
+    {
+      "id": "sub-lurbinektedin",
+      "drug_name": "Zepzelca",
+      "active_substance": "lurbinektedin",
+      "atc_code": "L01XX69",
+      "therapeutic_area": "Antineoplastic & immunomodulating",
+      "latest_date": "2026-12-18",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-18",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Zepzelca – Använd inte",
+          "indication": "lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "summary": "NT-rådet: Använd inte. lungcancer, småcellig, kombination Zepzelca och Tecentriq",
+          "url": "https://samverkanlakemedel.se/download/18.7efd6a531a27a4a635ed7fe/1797591258487/Zepzelca+Tecentriq%202026-12-18.pdf"
+        }
+      ]
+    },
+    {
       "id": "sub-insulin-icodec-semaglutide",
       "drug_name": "Kyinsu",
       "active_substance": "insulin icodec;semaglutide",
@@ -890,200 +1406,6 @@
       ]
     },
     {
-      "id": "sub-ustekinumab",
-      "drug_name": "Yesintek",
-      "active_substance": "ustekinumab",
-      "atc_code": "L04AC05",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Stelara (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
-          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imuldosa (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.  Paediatric Crohn’s Disease&nbsp;  Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic th",
-          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp;  Paediatric plaque psoriasis&nbsp;&nbsp;  Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or photothera",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yesintek (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-26",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Yesintek (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis  Yesintek is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.  Psoriatic arthritis (Ps",
-          "summary": "EMA status: Authorised. MA date: 2025-02-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yesintek"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-19",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Usrenty (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasis Usrenty is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usr",
-          "summary": "EMA status: Authorised. MA date: 2025-09-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usrenty"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Fymskina (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease&nbsp; Fymskina is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.&nbsp; Paediatric Crohn's Disease&nbsp; Fymskina is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients weighing at least 40 kg, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy. Ulcerative colitis&nbsp; Fymskina is indicated for t",
-          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fymskina"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-09",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Wezenla (ustekinumab) – Authorised",
-          "indication": "Crohn’s diseaseWezenla is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Pediatric Crohn's diseaseWezenla is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.Plaque psoriasisWeze",
-          "summary": "EMA status: Authorised. MA date: 2024-06-20.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wezenla"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Otulfi (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A). Paediatric plaque psoriasisOtulfi is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, and who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA)Otul",
-          "summary": "EMA status: Authorised. MA date: 2024-09-25.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/otulfi"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-27",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Pyzchiva (ustekinumab) – Authorised",
-          "indication": "Crohn’s DiseasePyzchiva is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies.Plaque psoriasisPyzchiva is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A) (s",
-          "summary": "EMA status: Authorised. MA date: 2024-04-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pyzchiva"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-20",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Imuldosa (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist or have medical contraindications to such therapies. Paediatric Crohn’s Disease&nbsp;Imuldosa is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy",
-          "summary": "EMA status: Authorised. MA date: 2024-12-12.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imuldosa"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Stelara (ustekinumab) – Authorised",
-          "indication": "Adult Crohn’s Disease  Stelara is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Paediatric Crohn's Disease  Stelara is indicated for the treatment of moderately to severely active Crohn’s disease in paediatric patients from the age of 2 years and older, who have had an inadequate response to, or were intolerant to either conventional or biologic therapy.  Adult ulcerative colitis  Stelara is indicated for the tre",
-          "summary": "EMA status: Authorised. MA date: 2009-01-16.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Steqeyma (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).&nbsp; Paediatric plaque psoriasis&nbsp;&nbsp;Steqeyma is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.",
-          "summary": "EMA status: Authorised. MA date: 2024-08-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/steqeyma"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-10-06",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Usymro (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).  Paediatric plaque psoriasis Usymro is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies. Psoriatic arthritis (PsA) Usym",
-          "summary": "EMA status: Authorised. MA date: 2025-08-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usymro"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Uzpruvo (ustekinumab) – Authorised",
-          "indication": "Plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in adults who failed to respond to, or who have a contraindication to, or are intolerant to other systemic therapies including ciclosporin, methotrexate (MTX) or PUVA (psoralen and ultraviolet A).Paediatric plaque psoriasisUzpruvo is indicated for the treatment of moderate to severe plaque psoriasis in children and adolescent patients from the age of 6 years and older, who are inadequately controlled by, or are intolerant to, other systemic therapies or phototherapies.Psoriatic arthritis (PsA)Uzpruvo,",
-          "summary": "EMA status: Authorised. MA date: 2024-01-05.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/uzpruvo"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-08-11",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Usgena (ustekinumab) – Authorised",
-          "indication": "Crohn’s Disease  Usgena is indicated for the treatment of adult patients with moderately to severely active Crohn’s disease who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a TNFα antagonist.  Ulcerative colitis  Usgena is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis who have had an inadequate response with, lost response to, or were intolerant to either conventional therapy or a biologic.  Plaque psoriasis  Usgena is indicated for the treatment of moderate to severe plaque ps",
-          "summary": "EMA status: Authorised. MA date: 2025-11-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/usgena"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-06-25",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Stelara (ustekinumab) – Positive",
-          "indication": "Psoriasis;Arthritis, Psoriatic;Crohn Disease;Colitis, Ulcerative",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
-        }
-      ]
-    },
-    {
       "id": "sub-lenacapavir-sodium",
       "drug_name": "Sunlenca",
       "active_substance": "lenacapavir sodium",
@@ -1154,40 +1476,6 @@
           "indication": "Sunlenca injection, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen (see sections 4.2 and 5.1). Sunlenca tablet, in combination with other antiretroviral(s), is indicated for the treatment of adults with multidrug resistant HIV 1 infection for whom it is otherwise not possible to construct a suppressive anti viral regimen, for oral loading prior to administration of long-acting lenacapavir injection (see sections 4.2 and 5.1).",
           "summary": "EMA status: Authorised. MA date: 2022-08-17.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sunlenca"
-        }
-      ]
-    },
-    {
-      "id": "sub-sars-cov-2-virus-recombinant-spike-protein-receptor-binding-domain-fusion-dimer-produced-by-recombinant-dna-technology-using-a-plasmid-expression-vector-in-a-cho-cell-line",
-      "drug_name": "Bimervax",
-      "active_substance": "SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line",
-      "atc_code": "J07BN",
-      "therapeutic_area": "Vaccines",
-      "latest_date": "2026-12-18",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-18",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bimervax (SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line) – Authorised",
-          "indication": "Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations. Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations. Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individ",
-          "summary": "EMA status: Authorised. MA date: 2023-03-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-12-03",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Bimervax (SARS-CoV-2 virus recombinant spike (S) protein receptor binding domain (RBD) fusion dimer produced by recombinant DNA technology using a plasmid expression vector in a CHO cell line) – Authorised",
-          "indication": "Bimervax is indicated as a booster for active immunisation to prevent COVID-19 in individuals 12 years of age and older who have previously received a mRNA COVID-19 vaccine (see sections 4.2 and 5.1). The use of this vaccine should be in accordance with official recommendations. Bimervax XBB.1.16 is indicated for active immunisation to prevent COVID-19 caused by SARSCoV-2 in individuals 12 years of age and older. The use of this vaccine should be in accordance with official recommendations. Bimervax LP.8.1 is indicated for active immunisation to prevent COVID-19 caused by SARS CoV-2 in individ",
-          "summary": "EMA status: Authorised. MA date: 2023-03-30.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimervax"
         }
       ]
     },
@@ -9785,40 +10073,6 @@
       ]
     },
     {
-      "id": "sub-secukinumab",
-      "drug_name": "Cosentyx",
-      "active_substance": "secukinumab",
-      "atc_code": "L04AC10",
-      "therapeutic_area": "Arthritis, Psoriatic;Psoriasis;Spondylitis, Ankylosing",
-      "latest_date": "2026-11-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-12",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Cosentyx (secukinumab) – Positive",
-          "indication": "Arthritis, Psoriatic;Psoriasis;Spondylitis, Ankylosing",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/cosentyx"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-05",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Cosentyx (secukinumab) – Authorised",
-          "indication": "Plaque psoriasis Cosentyx is indicated for the treatment of moderate to severe plaque psoriasis in adults and children from the age of 6 years old who are candidates for systemic therapy. Hidradenitis suppurativa (HS) Cosentyx is indicated for the treatment of active moderate to severe hidradenitis suppurativa (acne inversa) in adults with an inadequate response to conventional systemic HS therapy. Psoriatic arthritis Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients when the response to previous disease mo",
-          "summary": "EMA status: Authorised. MA date: 2015-01-14.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx"
-        }
-      ]
-    },
-    {
       "id": "sub-ertugliflozin-l-pyroglutamic-acid",
       "drug_name": "Steglatro",
       "active_substance": "ertugliflozin l-pyroglutamic acid",
@@ -15392,40 +15646,6 @@
       ]
     },
     {
-      "id": "sub-thiotepa",
-      "drug_name": "Thiotepa Riemser",
-      "active_substance": "thiotepa",
-      "atc_code": "L01AC01",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-10-07",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-07",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Thiotepa Riemser (thiotepa) – Authorised",
-          "indication": "Thiotepa Riemser is indicated, in combination with other chemotherapy medicinal products:  with or without total body irradiation (TBI), as conditioning treatment prior to allogeneic or autologous haematopoietic progenitor cell transplantation (HPCT) in haematological diseases in adult and paediatric patients; when high dose chemotherapy with HPCT support is appropriate for the treatment of solid tumours in adult and paediatric patients.  Thiotepa Riemser is indicated, in combination with other chemotherapy medicinal products:  with or without total body irradiation (TBI), as conditioning trea",
-          "summary": "EMA status: Authorised. MA date: 2021-03-26.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/thiotepa-riemser"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-02-24",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Tepadina (thiotepa) – Authorised",
-          "indication": "TEPADINA is indicated, in combination with other chemotherapy medicinal products:- with or without total body irradiation (TBI), as conditioning treatment prior to allogeneic or autologous haematopoietic progenitor cell transplantation (HPCT) in haematological diseases in adult and paediatric patients;- when high dose chemotherapy with HPCT support is appropriate for the treatment of solid tumours in adult and paediatric patients.",
-          "summary": "EMA status: Authorised. MA date: 2010-03-15.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tepadina"
-        }
-      ]
-    },
-    {
       "id": "sub-afamelanotide",
       "drug_name": "Scenesse",
       "active_substance": "afamelanotide",
@@ -15804,30 +16024,6 @@
           "indication": "For the treatment of adults and children with diabetes mellitus who require insulin for the maintenance of normal glucose homeostasis. Liprolog is also indicated for the initial stabilisation of diabetes mellitus.",
           "summary": "EMA status: Authorised. MA date: 2001-08-01.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/liprolog"
-        }
-      ]
-    },
-    {
-      "id": "sub-radamts13",
-      "drug_name": "Adzynma",
-      "active_substance": "rADAMTS13",
-      "atc_code": "B01AD13",
-      "therapeutic_area": "Antithrombotic agents;Enzymes",
-      "latest_date": "2026-10-02",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-10-02",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Adzynma (rADAMTS13) – Authorised",
-          "indication": "Treatment of congenital thrombotic thrombocytopenic purpura (cTTP) due to ADAMTS13 deficiency",
-          "summary": "EMA status: Authorised. MA date: 2024-08-01.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adzynma"
         }
       ]
     },
@@ -17459,30 +17655,6 @@
       ]
     },
     {
-      "id": "sub-tofacitinib",
-      "drug_name": "Xeljanz",
-      "active_substance": "tofacitinib",
-      "atc_code": "L04AF01",
-      "therapeutic_area": "Immunosuppressants",
-      "latest_date": "2026-09-10",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-10",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Xeljanz (tofacitinib) – Authorised",
-          "indication": "Rheumatoid arthritisTofacitinib in combination with methotrexate (MTX) is indicated for the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying antirheumatic drugs (DMARDs) (see section 5.1). Tofacitinib can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate (see sections 4.4 and 4.5). Psoriatic arthritisTofacitinib in combination with MTX is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who ",
-          "summary": "EMA status: Authorised. MA date: 2017-03-22.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xeljanz"
-        }
-      ]
-    },
-    {
       "id": "sub-zoledronic-acid",
       "drug_name": "Zoledronic acid Mylan",
       "active_substance": "zoledronic acid",
@@ -17787,30 +17959,6 @@
           "indication": "Kavigale is indicated for the pre-exposure prophylaxis of COVID-19 in adults and adolescents 12 years of age and older weighing at least 40 kg and who are immunocompromised due to a medical condition or receipt of immunosuppressive treatments.Kavigale should be used in accordance with official recommendations where available and based on information on the activity of sipavibart against presently circulating viral variants (see sections 4.4 and 5.1).",
           "summary": "EMA status: Authorised. MA date: 2025-01-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kavigale"
-        }
-      ]
-    },
-    {
-      "id": "sub-darunavir-cobicistat",
-      "drug_name": "Rezolsta",
-      "active_substance": "darunavir;cobicistat",
-      "atc_code": "J05AR14",
-      "therapeutic_area": "Antivirals for systemic use;Antivirals for treatment of HIV infections, combinations",
-      "latest_date": "2026-09-08",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-09-08",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Rezolsta (darunavir;cobicistat) – Authorised",
-          "indication": "Rezolsta is indicated, in combination with other antiretroviral medicinal products, for the treatment of human immunodeficiency virus 1 (HIV 1) infection in adults and paediatric patients (aged 6 years and older, weighing at least 25 kg).&nbsp; Genotypic testing should guide the use of Rezolsta.",
-          "summary": "EMA status: Authorised. MA date: 2014-11-19.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezolsta"
         }
       ]
     },
@@ -18225,30 +18373,6 @@
           "indication": "Prophylaxis of influenza in adults 50 years of age and older. Aujemflu should be used in accordance with official recommendations.",
           "summary": "EMA status: Authorised. MA date: 2026-08-20.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aujemflu"
-        }
-      ]
-    },
-    {
-      "id": "sub-edotreotide",
-      "drug_name": "SomaKit TOC",
-      "active_substance": "edotreotide",
-      "atc_code": "V09IX",
-      "therapeutic_area": "Diagnostic radiopharmaceuticals",
-      "latest_date": "2026-08-28",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-08-28",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "SomaKit TOC (edotreotide) – Authorised",
-          "indication": "This medicinal product is for diagnostic use only. After radiolabelling with gallium (68Ga) chloride solution, the solution of gallium (68Ga) edotreotide obtained is indicated for Positron Emission Tomography (PET) imaging of somatostatin receptor overexpression in adult patients with confirmed or suspected well-differentiated gastro-enteropancreatic neuroendocrine tumours (GEP-NET) for localizing primary tumours and their metastases.",
-          "summary": "EMA status: Authorised. MA date: 2016-12-08.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc"
         }
       ]
     },
@@ -27153,30 +27277,6 @@
           "indication": "Multiple myelomaLenalidomide Krka as monotherapy is indicated for the maintenance treatment of adult patients with newly diagnosed multiple myeloma who have undergone autologous stem cell transplantation. Lenalidomide Krka as combination therapy with dexamethasone, or bortezomib and dexamethasone, or melphalan and prednisone (see section 4.2) is indicated for the treatment of adult patients with previously untreated multiple myeloma who are not eligible for transplant. Lenalidomide Krka in combination with dexamethasone is indicated for the treatment of multiple myeloma in adult patients who h",
           "summary": "EMA status: Authorised. MA date: 2021-02-11.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lenalidomide-krka"
-        }
-      ]
-    },
-    {
-      "id": "sub-daridorexant-hydrochloride",
-      "drug_name": "Quviviq",
-      "active_substance": "daridorexant hydrochloride",
-      "atc_code": "N05CJ03",
-      "therapeutic_area": "Psycholeptics",
-      "latest_date": "2026-03-12",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-03-12",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Quviviq (daridorexant hydrochloride) – Authorised",
-          "indication": "Quviviq is indicated for the treatment of adult patients with insomnia characterised by symptoms present for at least 3 months and considerable impact on daytime functioning.",
-          "summary": "EMA status: Authorised. MA date: 2022-04-29.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/quviviq"
         }
       ]
     },
