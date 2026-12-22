@@ -1,12 +1,200 @@
 {
-  "generated_at": "2026-12-22T01:04:03Z",
+  "generated_at": "2026-12-22T14:41:42Z",
   "counts": {
-    "total": 1006,
+    "total": 1007,
     "ema": 837,
     "tlv": 145,
-    "nt_radet": 51
+    "nt_radet": 52
   },
   "drugs": [
+    {
+      "id": "sub-pembrolizumab",
+      "drug_name": "Keytruda",
+      "active_substance": "pembrolizumab",
+      "atc_code": "L01FF02",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-22",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-22",
+          "update_type": "new_indication",
+          "status": "Bör användas",
+          "title": "Keytruda – Bör användas",
+          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "summary": "NT-rådet: Bör användas. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "url": "https://samverkanlakemedel.se/download/18.5d783feb1a2984b27bd4348/1797934719507/Padcev%20+%20Keytruda%20perioperativt%20urinbl%C3%A5secancer%202026-12-22.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-12-10",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-17",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Keytruda (pembrolizumab) – Authorised",
+          "indication": "Melanoma Keytruda as monotherapy is indicated for the treatment of adults and adolescents aged 12 years and older with advanced (unresectable or metastatic) melanoma. Keytruda&nbsp;as monotherapy is indicated for the adjuvant treatment of adults and adolescents aged 12 years and older with Stage IIB, IIC, or with Stage III melanoma and lymph node involvement who have undergone complete resection. Non small cell lung carcinoma (NSCLC) Keytruda, in combination with platinum-containing chemotherapy as neoadjuvant treatment, and then continued as monotherapy as adjuvant treatment, is indicated for",
+          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-09-17",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-2"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_drug",
+          "status": "Avvakta",
+          "title": "Keytruda – Avvakta",
+          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13cf/1787833563674/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Keytruda (pembrolizumab) – Positive",
+          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-1"
+        }
+      ]
+    },
+    {
+      "id": "sub-enfortumab-vedotin",
+      "drug_name": "Padcev",
+      "active_substance": "Enfortumab vedotin",
+      "atc_code": "L01FX13",
+      "therapeutic_area": "Antineoplastic agents",
+      "latest_date": "2026-12-22",
+      "latest_update_type": "new_indication",
+      "sources_present": [
+        "EMA",
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-22",
+          "update_type": "new_indication",
+          "status": "Bör användas",
+          "title": "Padcev – Bör användas",
+          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "summary": "NT-rådet: Bör användas. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "url": "https://samverkanlakemedel.se/download/18.5d783feb1a2984b27bd4346/1797934521085/Padcev%20+%20Keytruda%20perioperativt%20urinbl%C3%A5secancer%202026-12-22.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-11-16",
+          "update_type": "new_indication",
+          "status": "Authorised",
+          "title": "Padcev (Enfortumab vedotin) – Authorised",
+          "indication": "Muscle invasive bladder cancer (MIBC) Padcev, in combination with pembrolizumab, as neoadjuvant treatment and then continued after radical cystectomy as adjuvant treatment, is indicated for the treatment of adult patients with resectable muscle invasive bladder cancer (MIBC). Unresectable or metastatic urothelial cancer Padcev, in combination with pembrolizumab, is indicated for the first-line treatment of adult patients with unresectable or metastatic urothelial cancer who are eligible for platinum-containing chemotherapy.&nbsp; Locally advanced or metastatic urothelial cancer Padcev as monot",
+          "summary": "EMA status: Authorised. MA date: 2022-04-13.",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/padcev"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-08-27",
+          "update_type": "new_indication",
+          "status": "Avvakta",
+          "title": "Padcev – Avvakta",
+          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
+          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d5/1787833736126/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
+        },
+        {
+          "source": "EMA",
+          "date": "2026-05-21",
+          "update_type": "new_indication",
+          "status": "Positive",
+          "title": "Padcev (Enfortumab vedotin) – Positive",
+          "indication": "Carcinoma, Transitional Cell;Urologic Neoplasms",
+          "summary": "EMA post-authorisation (Positive).",
+          "url": "https://www.ema.europa.eu/en/medicines/human/variation/padcev"
+        }
+      ]
+    },
+    {
+      "id": "sub-eladokagen-exuparvovek",
+      "drug_name": "Upstaza",
+      "active_substance": "eladokagen-exuparvovek",
+      "atc_code": "A16AB26",
+      "therapeutic_area": "Alimentary tract & metabolism",
+      "latest_date": "2026-12-22",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-22",
+          "update_type": "new_drug",
+          "status": "Bör användas",
+          "title": "Upstaza – Bör användas",
+          "indication": "AADC-brist",
+          "summary": "NT-rådet: Bör användas. AADC-brist",
+          "url": "https://samverkanlakemedel.se/download/18.5d783feb1a2984b27bd44ef/1797935486942/Upstaza%20%202026-12-22.pdf"
+        },
+        {
+          "source": "NT_RADET",
+          "date": "2026-10-22",
+          "update_type": "new_drug",
+          "status": "Bör användas",
+          "title": "Upstaza – Bör användas",
+          "indication": "AADC-brist",
+          "summary": "NT-rådet: Bör användas. AADC-brist",
+          "url": "https://samverkanlakemedel.se/download/18.17886fe21a161f16de1b2b/1792655116668/Upstaza%202026-10-22.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sub-elosulfas-alfa",
+      "drug_name": "Vimizim",
+      "active_substance": "elosulfas alfa",
+      "atc_code": "A16AB12",
+      "therapeutic_area": "Alimentary tract & metabolism",
+      "latest_date": "2026-12-22",
+      "latest_update_type": "new_drug",
+      "sources_present": [
+        "NT_RADET"
+      ],
+      "events": [
+        {
+          "source": "NT_RADET",
+          "date": "2026-12-22",
+          "update_type": "new_drug",
+          "status": "Använd inte",
+          "title": "Vimizim – Använd inte",
+          "indication": "mukopolysackaridos typ IVA",
+          "summary": "NT-rådet: Använd inte. mukopolysackaridos typ IVA",
+          "url": "https://samverkanlakemedel.se/download/18.5d783feb1a2984b27bd4173/1797931333241/Vimizim%202026-12-22.pdf"
+        }
+      ]
+    },
     {
       "id": "name-orserdu",
       "drug_name": "Orserdu",
@@ -4810,71 +4998,6 @@
       ]
     },
     {
-      "id": "sub-pembrolizumab",
-      "drug_name": "Keytruda",
-      "active_substance": "pembrolizumab",
-      "atc_code": "L01FF02",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-12-10",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-12-10",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Keytruda (pembrolizumab) – Positive",
-          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-11-17",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Keytruda (pembrolizumab) – Authorised",
-          "indication": "Melanoma Keytruda as monotherapy is indicated for the treatment of adults and adolescents aged 12 years and older with advanced (unresectable or metastatic) melanoma. Keytruda&nbsp;as monotherapy is indicated for the adjuvant treatment of adults and adolescents aged 12 years and older with Stage IIB, IIC, or with Stage III melanoma and lymph node involvement who have undergone complete resection. Non small cell lung carcinoma (NSCLC) Keytruda, in combination with platinum-containing chemotherapy as neoadjuvant treatment, and then continued as monotherapy as adjuvant treatment, is indicated for",
-          "summary": "EMA status: Authorised. MA date: 2015-07-17.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-09-17",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Keytruda (pembrolizumab) – Positive",
-          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-2"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_drug",
-          "status": "Avvakta",
-          "title": "Keytruda – Avvakta",
-          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13cf/1787833563674/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-21",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Keytruda (pembrolizumab) – Positive",
-          "indication": "Melanoma;Hodgkin Disease;Carcinoma, Renal Cell;Carcinoma, Non-Small-Cell Lung;Carcinoma, Transitional Cell;Squamous Cell Carcinoma of Head and Neck;Urologic Neoplasms;Endometrial Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/keytruda-1"
-        }
-      ]
-    },
-    {
       "id": "sub-obinutuzumab",
       "drug_name": "Gazyvaro",
       "active_substance": "obinutuzumab",
@@ -9622,51 +9745,6 @@
       ]
     },
     {
-      "id": "sub-enfortumab-vedotin",
-      "drug_name": "Padcev",
-      "active_substance": "Enfortumab vedotin",
-      "atc_code": "L01FX13",
-      "therapeutic_area": "Antineoplastic agents",
-      "latest_date": "2026-11-16",
-      "latest_update_type": "new_indication",
-      "sources_present": [
-        "EMA",
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "EMA",
-          "date": "2026-11-16",
-          "update_type": "new_indication",
-          "status": "Authorised",
-          "title": "Padcev (Enfortumab vedotin) – Authorised",
-          "indication": "Muscle invasive bladder cancer (MIBC) Padcev, in combination with pembrolizumab, as neoadjuvant treatment and then continued after radical cystectomy as adjuvant treatment, is indicated for the treatment of adult patients with resectable muscle invasive bladder cancer (MIBC). Unresectable or metastatic urothelial cancer Padcev, in combination with pembrolizumab, is indicated for the first-line treatment of adult patients with unresectable or metastatic urothelial cancer who are eligible for platinum-containing chemotherapy.&nbsp; Locally advanced or metastatic urothelial cancer Padcev as monot",
-          "summary": "EMA status: Authorised. MA date: 2022-04-13.",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/padcev"
-        },
-        {
-          "source": "NT_RADET",
-          "date": "2026-08-27",
-          "update_type": "new_indication",
-          "status": "Avvakta",
-          "title": "Padcev – Avvakta",
-          "indication": "urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "summary": "NT-rådet: Avvakta. urotelialcancer, muskelinvasiv, perioperativt, kombination Padcev och Keytruda",
-          "url": "https://samverkanlakemedel.se/download/18.628deecb1a0421f757a13d5/1787833736126/Avvakta%20Padcev%20i%20kombination%20med%20Keytruda%20perioperativt%20vid%20urinbl%C3%A5secancer%202026-08-27.pdf"
-        },
-        {
-          "source": "EMA",
-          "date": "2026-05-21",
-          "update_type": "new_indication",
-          "status": "Positive",
-          "title": "Padcev (Enfortumab vedotin) – Positive",
-          "indication": "Carcinoma, Transitional Cell;Urologic Neoplasms",
-          "summary": "EMA post-authorisation (Positive).",
-          "url": "https://www.ema.europa.eu/en/medicines/human/variation/padcev"
-        }
-      ]
-    },
-    {
       "id": "sub-donanemab",
       "drug_name": "Kisunla",
       "active_substance": "donanemab",
@@ -13276,30 +13354,6 @@
           "indication": "Kygevvi is indicated for the treatment of paediatric and adult patients with genetically confirmed thymidine kinase 2 deficiency (TK2d) with an age of symptom onset on or before 12 years.",
           "summary": "EMA status: Authorised. MA date: 2026-03-26.",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kygevvi"
-        }
-      ]
-    },
-    {
-      "id": "sub-eladokagen-exuparvovek",
-      "drug_name": "Upstaza",
-      "active_substance": "eladokagen-exuparvovek",
-      "atc_code": "A16AB26",
-      "therapeutic_area": "Alimentary tract & metabolism",
-      "latest_date": "2026-10-22",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "NT_RADET"
-      ],
-      "events": [
-        {
-          "source": "NT_RADET",
-          "date": "2026-10-22",
-          "update_type": "new_drug",
-          "status": "Bör användas",
-          "title": "Upstaza – Bör användas",
-          "indication": "AADC-brist",
-          "summary": "NT-rådet: Bör användas. AADC-brist",
-          "url": "https://samverkanlakemedel.se/download/18.17886fe21a161f16de1b2b/1792655116668/Upstaza%202026-10-22.pdf"
         }
       ]
     },
