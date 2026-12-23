@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-22T23:36:54Z",
+  "generated_at": "2026-12-23T14:28:36Z",
   "counts": {
-    "total": 1007,
+    "total": 1006,
     "ema": 837,
-    "tlv": 145,
+    "tlv": 144,
     "nt_radet": 52
   },
   "drugs": [
+    {
+      "id": "name-sapphire",
+      "drug_name": "Sapphire",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-23",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-23",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Sapphire, administrationsset 403, microbore med spike ingår i högkostnadsskyddet",
+          "indication": "Sapphire, administrationsset 403, microbore med spike är ett engångsset avsett för administrering av läkemedel intravenöst tillsammans med Sapphire infusionspump. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2027.",
+          "summary": "Sapphire, administrationsset 403, microbore med spike är ett engångsset avsett för administrering av läkemedel intravenöst tillsammans med Sapphire infusionspump. TLV bedömer att förutsättningarna för att ingå i högkostnadsskyddet är uppfyllda. Beslutet gäller från och med den 8 januari 2027.",
+          "url": "https://www.tlv.se/beslut/beslut-forbrukningsartiklar/generell-subvention/arkiv/2026-12-23-sapphire-administrationsset-403-microbore-med-spike-ingar-i-hogkostnadsskyddet.html"
+        }
+      ]
+    },
     {
       "id": "sub-pembrolizumab",
       "drug_name": "Keytruda",
@@ -30381,54 +30405,6 @@
           "indication": "Denbrayce (denosumab), som används vid olika typer av skelettcancer, ingår i högkostnadsskyddet från och med den 23 december 2025.",
           "summary": "Denbrayce (denosumab), som används vid olika typer av skelettcancer, ingår i högkostnadsskyddet från och med den 23 december 2025.",
           "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2025-12-23-denbrayce-ingar-i-hogkostnadsskyddet.html"
-        }
-      ]
-    },
-    {
-      "id": "name-lamzede",
-      "drug_name": "Lamzede",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-22",
-      "latest_update_type": "new_drug",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-22",
-          "update_type": "new_drug",
-          "status": "Begränsad subvention",
-          "title": "Lamzede ingår i högkostnadsskyddet med begränsning",
-          "indication": "Lamzede (velmanas alfa) för behandling av icke-neurologiska symtom hos patienter med lindrig till medelsvår alfa-mannosidos ingår i högkostnadsskyddet med begränsning. Icke-neurologiska symtom är symptom som inte beror på sjukdoms påverkan på hjärnan och ryggmärgen. Begränsningen innebär att läkemedlet endast subventioneras för patienter som påbörjar behandling med Lamzede före 18 års ålder, samt för vuxna som fortsätter en behandling som inletts",
-          "summary": "Lamzede (velmanas alfa) för behandling av icke-neurologiska symtom hos patienter med lindrig till medelsvår alfa-mannosidos ingår i högkostnadsskyddet med begränsning. Icke-neurologiska symtom är symptom som inte beror på sjukdoms påverkan på hjärnan och ryggmärgen. Begränsningen innebär att läkemedlet endast subventioneras för patienter som påbörjar behandling med Lamzede före 18 års ålder, samt för vuxna som fortsätter en behandling som inletts",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/begransad-subvention/arkiv/2025-12-22-lamzede-ingar-i-hogkostnadsskyddet-med-begransning.html"
-        }
-      ]
-    },
-    {
-      "id": "name-fruzaqla",
-      "drug_name": "Fruzaqla",
-      "active_substance": "",
-      "atc_code": "",
-      "therapeutic_area": "Other / Unclassified",
-      "latest_date": "2025-12-22",
-      "latest_update_type": "other",
-      "sources_present": [
-        "TLV"
-      ],
-      "events": [
-        {
-          "source": "TLV",
-          "date": "2025-12-22",
-          "update_type": "other",
-          "status": "TLV Beslut",
-          "title": "Fruzaqla ingår i högkostnadsskyddet",
-          "indication": "Fruzaqla (frukintinib) är avsett för att behandla patienter med cancer i tjocktarmen eller i ändtarmen som har spridit sig till andra delar av kroppen och som redan har fått annan etablerad behandling. Fruzaqla ingår i högkostnadsskyddet från och med 1 januari 2026.",
-          "summary": "Fruzaqla (frukintinib) är avsett för att behandla patienter med cancer i tjocktarmen eller i ändtarmen som har spridit sig till andra delar av kroppen och som redan har fått annan etablerad behandling. Fruzaqla ingår i högkostnadsskyddet från och med 1 januari 2026.",
-          "url": "https://www.tlv.se/beslut/beslut-lakemedel/generell-subvention/arkiv/2025-12-22-fruzaqla-ingar-i-hogkostnadsskyddet.html"
         }
       ]
     }
