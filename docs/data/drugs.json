@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-30T00:02:41Z",
+  "generated_at": "2026-12-30T14:45:59Z",
   "counts": {
-    "total": 996,
+    "total": 997,
     "ema": 837,
-    "tlv": 134,
+    "tlv": 135,
     "nt_radet": 52
   },
   "drugs": [
+    {
+      "id": "name-temgesic",
+      "drug_name": "Temgesic",
+      "active_substance": "",
+      "atc_code": "",
+      "therapeutic_area": "Other / Unclassified",
+      "latest_date": "2026-12-30",
+      "latest_update_type": "other",
+      "sources_present": [
+        "TLV"
+      ],
+      "events": [
+        {
+          "source": "TLV",
+          "date": "2026-12-30",
+          "update_type": "other",
+          "status": "TLV Beslut",
+          "title": "Temgesic, injektionsvätska, får ett högre pris",
+          "indication": "Temgesic (buprenorfin), injektionsvätska, är ett opioidläkemedel som är avsett för att lindra smärta som uppstår efter en operation (postoperativ smärta). Temgesic, injektionsvätska får ett högre pris från och med 1 januari 2027.",
+          "summary": "Temgesic (buprenorfin), injektionsvätska, är ett opioidläkemedel som är avsett för att lindra smärta som uppstår efter en operation (postoperativ smärta). Temgesic, injektionsvätska får ett högre pris från och med 1 januari 2027.",
+          "url": "https://www.tlv.se/beslut/beslut-lakemedel/prishojning-bifall/arkiv/2026-12-30-temgesic-injektionsvatska-far-ett-hogre-pris.html"
+        }
+      ]
+    },
     {
       "id": "name-sapphire",
       "drug_name": "Sapphire",
